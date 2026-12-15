@@ -1,6 +1,6 @@
 # Modélisation 3D complète — Stylo Caméra A3+ v3 (Option C · `08570`)
 
-Assemblage 3D paramétrique complet du **Stylo-Cam A3+ v3 Option C** (**`155,5 mm`** de long, profil ovale ergonomique **`13,8 × 15,4 mm`** avec méplat anti-roulement, parois **1,15 mm** résine SLA non métallique) intégrant le PCB **A3+ v3** (`92,0 × 9,0 / 10,5 mm`, antenne céramique soudée `2450AT18A100`, PCM 1-puce `XB5352A`, IMU `QMI8658C`, rail `3,0 V` + ferrite `AVDD`) à l'échelle millimétrique.
+Assemblage 3D paramétrique complet du **Stylo-Cam A3+ v3 Option C** (**`155,5 mm`** de long, profil ergonomique arrondi **`13,8 × 15,4 mm`, rayon `3,5 mm`** anti-roulement façon Lamy/Apple Pencil, parois **1,15 mm** résine SLA non métallique) intégrant le PCB **A3+ v3** (`92,0 × 9,0 / 10,5 mm`, antenne céramique soudée `2450AT18A100`, PCM 1-puce `XB5352A`, IMU `QMI8658C`, rail `3,0 V` + ferrite `AVDD`) à l'échelle millimétrique. Le port USB-C est **100 % invisible stylo fermé** (logé dans la chambre étanche du cône avant) et dégagé de `+2,0 mm` dès qu'on retire le cône avant.
 
 ## Fichiers générés
 

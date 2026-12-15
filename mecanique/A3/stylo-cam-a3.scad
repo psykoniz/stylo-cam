@@ -62,15 +62,17 @@ LED_STAT_Y    = -3.50;
 
 // ============================================================================
 // Profils 2D de section (plan YZ : x2d -> +Y, y2d -> +Z)
+// Profil ergonomique arrondi ("squircle" type Lamy/Apple Pencil, 13.8 x 15.4 mm, R=3.5)
+// -> degage +0.47 mm autour des coins superieurs du port USB-C (100 % invisible ferme !)
 // ============================================================================
+CORNER_R = 3.50;
+
 module outer_profile_2d(shrink = 0) {
     w = BARREL_W - 2 * shrink;
     h = BARREL_H - 2 * shrink;
-    difference() {
-        scale([w / 2, h / 2]) circle(r = 1);
-        // Meplat ergonomique anti-roulement sur le dessous
-        translate([0, -h / 2 - 4.6 + 0.45]) square([w + 4, 10], center = true);
-    }
+    r = max(0.5, CORNER_R - shrink);
+    offset(r = r)
+        square([w - 2 * r, h - 2 * r], center = true);
 }
 
 module inner_cavity_2d() {
@@ -100,22 +102,25 @@ module part_front_cone() {
             extrude_x(X_TIP_END, X_JOINT) outer_profile_2d(0);
             // Manchon male rigide de 9 mm (X = 50..59) reprenant la flexion en ecriture
             extrude_x(X_JOINT, X_JOINT + SPIGOT_LEN) outer_profile_2d(WALL + CLEARANCE);
-            // 2 ergots de verrouillage baionnette sur les flancs du manchon
+            // 2 ergots de verrouillage baionnette internes (sur paroi laterale plane Y = +/-5.65)
             for (sy = [-1, 1]) {
-                translate([X_JOINT + 5.5, sy * (INNER_W / 2 - 0.05), -2.8])
-                    rotate([90, 0, 0]) cylinder(d = 1.4, h = 1.1, center = true);
+                translate([X_JOINT + 5.5, sy * (INNER_W / 2 - 0.10), -2.5])
+                    rotate([90, 0, 0]) cylinder(d = 1.3, h = 0.8, center = true);
             }
         }
 
         // Alesage coaxial pour la recharge D1 mini (X = -1..45.5)
         translate([-1, 0, 0]) rotate([0, 90, 0]) cylinder(d = D1_D + 0.25, h = 46.8);
 
-        // Chambre avant logeant la tete USB-C qui depasse de +2 mm (X = 46.5..60)
-        extrude_x(46.5, X_JOINT + SPIGOT_LEN + 1.0) outer_profile_2d(WALL + 1.25);
+        // Chambre interne fermee dans le cone avant (X = 46.5..50.2) logeant la tete USB-C (+2 mm)
+        // Paroi exterieure 100 % fermee et continue -> port USB-C totalement INVISIBLE stylo ferme !
+        extrude_x(46.5, X_JOINT + 0.2) inner_cavity_2d();
+        // Evidement interne du manchon (X = 50.0..60.0)
+        extrude_x(X_JOINT, X_JOINT + SPIGOT_LEN + 1.0) outer_profile_2d(WALL + 1.25);
 
-        // Degagement superieur dans le manchon pour laisser passer le PCB + USB-C + SW2 sans frottement
-        translate([47.5, -5.6, PCB_Z - 0.4])
-            cube([SPIGOT_LEN + 4.0, 11.2, 6.5]);
+        // Degagement superieur UNIQUEMENT dans le manchon (X >= X_JOINT, cache dans le corps principal)
+        translate([X_JOINT + 0.05, -5.4, PCB_Z - 0.4])
+            cube([SPIGOT_LEN + 1.5, 10.8, 5.5]);
 
         // 2 logements aimants neodyme Ø 2x2 mm sur la face d'appui
         for (sy = [-1, 1]) {
@@ -146,10 +151,10 @@ module part_main_barrel() {
         // Cavite interne principale
         extrude_x(X_JOINT - 0.5, X_REAR_JOINT + 0.5) inner_cavity_2d();
 
-        // Rainures internes de verrouillage baionnette (entree axiale + encoche)
+        // Rainures internes de verrouillage baionnette (profondeur 0.45 mm dans paroi 1.15 mm -> 100 % invisible)
         for (sy = [-1, 1]) {
-            translate([X_JOINT - 0.2, sy * (INNER_W / 2 - 0.3), -2.8])
-                cube([6.5, 1.4, 1.7], center = false);
+            translate([X_JOINT - 0.2, sy * (INNER_W / 2 + 0.05) - 0.40, -2.5 - 0.85])
+                cube([6.5, 0.80, 1.7], center = false);
         }
 
         // Logements femelles aimants
@@ -336,9 +341,9 @@ module hw_camera_ov5640() {
     }
     // Nappe FPC Kapton sortant du cote +Y de J4 -> pli origami 45 deg dans le canal +Y -> capteur arriere
     color([0.82, 0.45, 0.10]) {
-        translate([123.6, 1.9, PCB_Z + PCB_THK + 0.5]) cube([12.0, 2.4, 0.20]);
-        translate([132.5, 4.1, PCB_Z + PCB_THK - 1.5]) cube([13.5, 0.22, 6.2]);
-        translate([145.8, -3.2, -1.2]) cube([0.22, 7.5, 4.8]);
+        translate([123.6, 1.9, PCB_Z + PCB_THK + 0.5]) cube([12.0, 2.2, 0.20]);
+        translate([132.5, 3.9, -1.0]) cube([13.5, 0.22, 5.4]);
+        translate([145.8, -3.2, -1.2]) cube([0.22, 7.3, 4.8]);
         translate([145.8, -3.2, -1.2]) cube([3.1, 6.4, 0.22]);
     }
     // Micro-LED blanche de visee dans son puits collimate
