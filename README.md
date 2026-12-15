@@ -15,6 +15,7 @@ Conception électronique (KiCad 10) et mécanique d'un **stylo caméra au format
 
 ## Modélisation 3D & vues mécaniques
 
+- **Rendu studio stylo classique rond (USB-C invisible)** : [a3-stylo-classique-rond.jpg](docs/visuels/a3-stylo-classique-rond.jpg)
 - **Assemblage 3D complet & STL imprimables SLA (OpenSCAD + KiCad STEP/GLB)** : [mecanique/A3/README.md](mecanique/A3/README.md) · [stylo-cam-a3.scad](mecanique/A3/stylo-cam-a3.scad) · [pcb-a3.step](mecanique/A3/pcb-a3.step)
 - **Coupe longitudinale A3 Slim** : [a3-coupe-longitudinale.jpg](docs/visuels/a3-coupe-longitudinale.jpg)
 - **Gros plan électronique A3 Slim** : [a3-electronique-eclatee.jpg](docs/visuels/a3-electronique-eclatee.jpg)
