@@ -12,7 +12,7 @@ Assemblage 3D paramétrique complet du **Stylo-Cam A3+ v3 Option C — Design St
 | [stylo-cam-a3-coupe.stl](stylo-cam-a3-coupe.stl) | **STL** | Coupe longitudinale montrant l'empilement réel `08570` + rails PCB + antenne céramique `ANT1` + bouton `SW1` centré + OV5640 AF + puits LED de visée. |
 | [stylo-cam-a3-eclate.stl](stylo-cam-a3-eclate.stl) | **STL** | Vue éclatée 3D interactive de toutes les pièces (sans câble coaxial U.FL). |
 | [boitier-1-cone-avant.stl](boitier-1-cone-avant.stl) | **STL imprimable SLA** | Cône avant + alésage recharge encre D1 (`Ø 2,55 mm`) + manchon rigide `9 mm` + baïonnette + aimants (`2× Ø 2×2 mm`). |
-| [boitier-2-corps-principal.stl](boitier-2-corps-principal.stl) | **STL imprimable SLA** | Corps principal (résine SLA non métallique) + rails PCB (`+Y` interrompu avant `J4`), berceaux `08570`, cheminée `SW1`, accès `SW2`, conduit LED `D1`, clip décalé. |
+| [boitier-2-corps-principal.stl](boitier-2-corps-principal.stl) | **STL imprimable SLA** | Corps principal rond (résine SLA non métallique), rails PCB (`+Y` interrompu avant `J4`), berceaux `08570`, cheminée `SW1`, encoche pour clip ressort acier amovible, aucun trou `SW2` visible à l'extérieur. |
 | [boitier-3-embout-camera.stl](boitier-3-embout-camera.stl) | **STL imprimable SLA** | Embout arrière + logement `OV5640 AF` (`8,75 × 8,75 mm`) + épaulement vitre (`Ø 9,2 mm`) + puits collimaté LED de visée. |
 | [boitier-4-bouton.stl](boitier-4-bouton.stl) | **STL imprimable SLA** | Touche bouton poussoir `SW1` centrée et guidée avec collerette anti-éjection interne. |
 
@@ -22,6 +22,7 @@ Assemblage 3D paramétrique complet du **Stylo-Cam A3+ v3 Option C — Design St
 - **Zéro câble RF interne** : l'antenne céramique `2450AT18A100` (`ANT1`) est soudée sur la bordure `+Y` du PCB à **`16,6 mm`** du bouton `SW1` (aucun désaccord RF par le pouce) et **`8,5 mm`** devant le clip, sous paroi résine SLA libre.
 - **Port USB-C dégagé (+2,0 mm)** : l'embase HRO `TYPE-C-31-M-12` dépasse de `2,0 mm` devant le joint du corps principal → accepte n'importe quel câble USB-C une fois ouvert.
 - **Joint rigide en écriture** : manchon mâle **9,0 mm** + **verrouillage baïonnette** (2 ergots/rainures) + 2 paires d'aimants néodyme `Ø 2 × 2 mm`.
-- **Bouton `SW1` centré (`Y = 0`) + RESET `SW2`** : touche centrée (`X = 82,5 mm`, `27,5 mm` devant le clip) guidée par une cheminée interne de 1,8 mm + trou d'épingle d'accès au bouton `SW2` RESET juste derrière l'USB-C.
+- **Bouton `SW1` centré (`Y = 0`) & `SW2` RESET caché** : touche centrée discrète guidée par une cheminée interne ; le bouton `SW2` RESET n'a plus aucun trou visible sur l'extérieur (accessible à l'intérieur du raccord dès que le cône avant est ouvert).
+- **Clip de poche métal amovible** : au lieu d'un clip résine SLA cassant, une encoche (`3,2 × 1,1 mm`) sous la bague chromée arrière accueille un vrai clip ressort en acier (récupéré sur un stylo à 1 €) verrouillé par l'embout arrière.
 - **Canal latéral FPC `+Y`** : rail PCB côté `+Y` interrompu avant `J4` et connecteur décalé vers `-Y` pour laisser un couloir libre au pli origami 45° de la nappe caméra **50–75 mm**.
 - **Imprimabilité** : les 4 pièces de boîtier sont orientées à la verticale pour impression **résine SLA** (type JLCPCB Black Resin / Imagine Black, ~5–8 € pièce).

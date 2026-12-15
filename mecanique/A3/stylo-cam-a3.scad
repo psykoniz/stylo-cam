@@ -122,26 +122,30 @@ module part_front_cone() {
 }
 
 // ============================================================================
-// PIECE 2 : Corps principal rond classique (X = 50..144.5) + clip courbe + SW1
+// PIECE 2 : Corps principal rond classique (X = 50..144.5) + fente clip metal + SW1
+//   - Aucun trou RESET SW2 visible a l'exterieur (accessible cone avant ouvert)
+//   - Encoche arriere pour clip ressort en acier amovible (verrouille par l'embout arriere)
 // ============================================================================
-module classic_clip() {
-    // Clip de poche metallique courbe et effile (X = 110..143)
+module hw_metal_clip() {
+    // Clip de poche ressort en acier inox/chrome amovible (recupere ou decoupe, zero casse SLA)
     color([0.78, 0.80, 0.84]) {
-        // Pied d'ancrage arriere (X = 138..143)
+        // Patte d'ancrage interne glissee dans la fente sous la bague arriere
+        translate([142.8, 0, D_REAR / 2 - 0.35]) cube([3.4, 2.8, 0.75], center = true);
+        // Coude de sortie arriere
         hull() {
-            translate([142.0, 0, D_REAR / 2 - 0.3]) cube([3.2, 3.0, 1.2], center = true);
-            translate([139.5, 0, D_REAR / 2 + 1.4]) cube([4.0, 2.8, 0.8], center = true);
+            translate([141.8, 0, D_REAR / 2 - 0.1]) cube([1.8, 2.8, 0.8], center = true);
+            translate([139.5, 0, D_REAR / 2 + 1.4]) cube([3.6, 2.8, 0.75], center = true);
         }
         // Lame courbe elastique effilee vers l'avant (X = 110..140)
         hull() {
-            translate([139.5, 0, D_REAR / 2 + 1.5]) cube([2.5, 2.8, 0.75], center = true);
-            translate([124.0, 0, D_MAIN / 2 + 1.4]) cube([2.5, 2.4, 0.70], center = true);
+            translate([139.5, 0, D_REAR / 2 + 1.45]) cube([2.5, 2.8, 0.70], center = true);
+            translate([124.0, 0, D_MAIN / 2 + 1.35]) cube([2.5, 2.4, 0.65], center = true);
         }
         hull() {
-            translate([124.0, 0, D_MAIN / 2 + 1.4]) cube([2.5, 2.4, 0.70], center = true);
-            translate([111.0, 0, D_MAIN / 2 + 1.0]) rotate([0, 90, 0]) cylinder(d = 1.6, h = 1.2, center = true);
+            translate([124.0, 0, D_MAIN / 2 + 1.35]) cube([2.5, 2.4, 0.65], center = true);
+            translate([111.0, 0, D_MAIN / 2 + 0.95]) rotate([0, 90, 0]) cylinder(d = 1.5, h = 1.2, center = true);
         }
-        // Boule d'appui douce a l'extremite du clip (classique stylo)
+        // Boule d'appui douce a l'extremite du clip
         translate([110.5, 0, D_MAIN / 2 + 0.45])
             sphere(d = 1.9);
     }
@@ -149,19 +153,19 @@ module classic_clip() {
 
 module part_main_barrel() {
     difference() {
-        union() {
-            // Tube cylindrique rond (X = 50..118) puis affinement doux vers l'arriere (118..144.5)
-            color([0.16, 0.20, 0.28]) {
-                cyl_x(X_JOINT, X_TAPER_START, D_MAIN, D_MAIN);
-                cyl_x(X_TAPER_START, X_REAR_JOINT, D_MAIN, D_REAR);
-            }
-            // Clip de poche classique courbe (chrome)
-            classic_clip();
+        // Tube cylindrique rond (X = 50..118) puis affinement doux vers l'arriere (118..144.5)
+        color([0.16, 0.20, 0.28]) {
+            cyl_x(X_JOINT, X_TAPER_START, D_MAIN, D_MAIN);
+            cyl_x(X_TAPER_START, X_REAR_JOINT, D_MAIN, D_REAR);
         }
 
         // Cavite interne cylindrique + effilee
         cyl_x(X_JOINT - 0.5, X_TAPER_START, INNER_D_MAIN, INNER_D_MAIN);
         cyl_x(X_TAPER_START - 0.05, X_REAR_JOINT + 0.5, INNER_D_MAIN, INNER_D_REAR);
+
+        // Encoche d'ancrage pour clip ressort metallique amovible (verrouille par l'embout arriere)
+        translate([X_REAR_JOINT - 3.6, -1.6, D_REAR / 2 - 1.1])
+            cube([4.0, 3.2, 1.6]);
 
         // Rainures internes de verrouillage baionnette (profondeur 0.45 mm dans paroi 1.05 mm -> 100 % invisible)
         for (sy = [-1, 1]) {
@@ -175,13 +179,9 @@ module part_main_barrel() {
                 rotate([0, 90, 0]) cylinder(d = MAG_D + 0.15, h = MAG_H + 0.25);
         }
 
-        // Ouverture bouton poussoir SW1 discret centre sur Y = 0
+        // Ouverture bouton poussoir SW1 discret centre sur Y = 0 (SW2 RESET reste 100 % cache dedans !)
         translate([SW1_X, SW1_Y, D_MAIN / 2 - 2.6])
             cylinder(d = 3.6, h = 5.0);
-
-        // Micro-trou discret d'acces epingle pour RESET SW2
-        translate([SW2_X, SW2_Y, D_MAIN / 2 - 2.2])
-            cylinder(d = 1.4, h = 4.5);
 
         // Micro-trou conduit lumineux LED statut D1
         translate([LED_STAT_X, LED_STAT_Y, D_MAIN / 2 - 2.2])
@@ -377,6 +377,7 @@ module full_assembly(exp = 0) {
     translate([-exp * 1.4, 0, 0]) part_front_cone();
     translate([-exp * 0.8, 0, 0]) hw_d1_refill();
     translate([0, 0, 0])          part_main_barrel();
+    translate([0, 0,  exp * 0.7]) hw_metal_clip();
     translate([0, 0,  exp * 0.6]) part_button_cap();
     translate([0, 0,  exp * 0.3]) hw_pcb_a3();
     translate([0, 0, -exp * 0.5]) hw_battery_08570();
@@ -400,6 +401,7 @@ if (MODE == 0) {
         }
         translate([-5, -20, -20]) cube([175, 20, 40]);
     }
+    hw_metal_clip();
     hw_d1_refill();
     hw_pcb_a3();
     hw_battery_08570();
