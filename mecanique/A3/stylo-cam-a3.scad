@@ -31,7 +31,7 @@ X_CONE_END    = 25.0;    // Fin du cone ergonomique
 X_PCB_START   = 48.0;    // Debut PCB A3+ v3 (tete USB-C depasse de +2.0 mm devant X_JOINT)
 X_JOINT       = 50.0;    // Plan de separation corps avant / corps principal (cache par bague chromee)
 SPIGOT_LEN    = 9.0;     // Manchon d'emboitement rigide 9 mm + baionnette + aimants
-PCB_LEN       = 92.0;    // Longueur exacte PCB A3+ v3 (stylo-cam-a3.kicad_pcb)
+PCB_LEN       = 93.2;    // Longueur exacte PCB A3+ v3 4 couches route 100% (stylo-cam-a3.kicad_pcb)
 PCB_THK       = 0.80;    // Epaisseur FR-4 4 couches
 PCB_W_MAIN    = 9.00;    // Largeur nominale PCB
 PCB_Z         = 1.30;    // Cote Z face inferieure PCB (USB-C top = 5.30 mm -> r = 6.95 < 7.05 mm !)
@@ -308,24 +308,24 @@ module hw_pcb_a3() {
         color([0.15, 0.85, 0.35])
         translate([33.7, -3.9, PCB_THK]) cube([1.6, 0.8, 0.8]);
 
-        // U4 ESP32-S3-PICO-1 + ANT1 ceramique 2450AT18A100 + U8 QMI8658C
+        // U4 ESP32-S3-PICO-1 + ANT1 ceramique 2450AT18A100 + U8 QMI8658C (couloir fanout +1.2 mm)
         color([0.12, 0.13, 0.15])
         translate([39.95, -3.5, PCB_THK]) cube([7.0, 7.0, 0.95]);
         color([0.92, 0.90, 0.84])
-        translate([49.5, 2.4, PCB_THK]) cube([3.2, 1.6, 1.3]);
+        translate([50.7, 2.4, PCB_THK]) cube([3.2, 1.6, 1.3]);
         color([0.18, 0.19, 0.22])
-        translate([49.2, -3.95, PCB_THK]) cube([3.0, 2.5, 0.9]);
+        translate([50.4, -3.70, PCB_THK]) cube([3.0, 2.5, 0.9]);
 
         // U5 (3.0V), U6 (1.5V), Q3
         color([0.15, 0.16, 0.18]) {
-            translate([54.3,  1.70, PCB_THK]) cube([3.0, 1.7, 1.1]);
-            translate([55.6, -3.50, PCB_THK]) cube([3.0, 1.7, 1.1]);
-            translate([61.65,-3.50, PCB_THK]) cube([3.0, 1.5, 1.0]);
+            translate([55.5,  1.70, PCB_THK]) cube([3.0, 1.7, 1.1]);
+            translate([56.8, -3.50, PCB_THK]) cube([3.0, 1.7, 1.1]);
+            translate([62.85,-3.50, PCB_THK]) cube([3.0, 1.5, 1.0]);
         }
 
         // J4 FPC 24p decale -Y
         color([0.92, 0.92, 0.90])
-        translate([71.95, -2.7, PCB_THK]) cube([19.4, 4.6, 1.9]);
+        translate([73.15, -2.7, PCB_THK]) cube([19.4, 4.6, 1.9]);
     }
 }
 

@@ -1,16 +1,17 @@
 # Stylo caméra — révision A3+ v3 Option C (`08570` 330 mAh · OV5640 5 MP AF · XB5352A · QMI8658C · Antenne céramique)
 
-**Révision A3+ v3 validée (ERC = 0, DRC géométrique = 0, parité schéma/PCB = 0). Routage cuivre à terminer.**
+**Révision A3+ v3 100 % routée en 4 couches (ERC = 0 · DRC = 0 erreur · 0 piste ouverte · 0 *via-in-pad* · parité = 0). Dossier de fabrication usine prêt !**
 
-- [Projet KiCad](stylo-cam-a3.kicad_pro) · [Schéma](stylo-cam-a3.kicad_sch) · [PCB](stylo-cam-a3.kicad_pcb)
-- [Vue d'implantation](implantation-a3.svg) · [Nomenclature chiffrée](nomenclature-a3.csv) · [Architecture & limites](architecture-et-limites.md)
+- [Projet KiCad](stylo-cam-a3.kicad_pro) · [Schéma](stylo-cam-a3.kicad_sch) · [PCB 4 couches routé](stylo-cam-a3.kicad_pcb)
+- **Dossier fabrication usine** : [Gerbers 4L + Perçages ZIP](fabrication/stylo-cam-a3-gerbers-4L.zip) · [BOM JLCPCB](fabrication/BOM-JLCPCB-a3.csv) · [CPL JLCPCB](fabrication/CPL-JLCPCB-a3.csv)
+- [Vue d'implantation & routage 4L](implantation-a3.svg) · [Nomenclature chiffrée](nomenclature-a3.csv) · [Architecture & limites](architecture-et-limites.md)
 - [Rapport DRC](verification-pcb-a3.json) · [Rapport ERC](verification-schema-a3.json)
 
-## Configuration figée — A3+ v3 Option C (`08570`, 92,0 × 9,0 / 10,5 mm)
+## Configuration figée — A3+ v3 Option C (`08570`, 93,2 × 9,0 / 10,5 mm, 4 couches 0,80 mm)
 
 | Bloc | Choix A3+ v3 Option C | Détail clé |
 |---|---|---|
-| **PCB** | **92,0 × 9,0 mm** (élargissement local **10,5 mm** sur 8,5 mm pour l'USB-C) | **100 % CMS simple face (Top)** — `SW1` centré `Y = 0` à **16,6 mm** de l'antenne RF, `SW2` RESET derrière l'USB-C, canal `+Y` dégagé devant `J4` pour le pli origami 45° FPC. |
+| **PCB 4 couches** | **93,2 × 9,0 mm** (`10,5 mm` sur 8,5 mm pour l'USB-C), **ép. `0,80 mm`**, **`F.Cu / In1.Cu GND / In2.Cu +3V3 / B.Cu`** | **100 % CMS simple face (Top)** — `1 001` pistes, `134` vias (`0,40 / 0,20 mm`, **0 *via-in-pad***), zone *keep-out* RF 4 couches sous `ANT1`, canal `+Y` dégagé devant `J4`. |
 | **USB-C & ESD** | **HRO `TYPE-C-31-M-12` (`J1`, `C165948` Preferred Extended = 0 $ frais)** + `USBLC6-2SC6` (`U1`) | Empreinte native KiCad 10 (jeu perçage `0,395 mm > 0,25 mm`), 0 erreur DRC, dépasse de `+2 mm` au raccord. |
 | **Batterie** | **Cylindrique `08570`** (`Ø 8 × 57 mm`, **280–350 mAh** high-drain 5C) | **~2 000 à 2 500 scans BLE** / charge (~1–2 semaines d'usage), faible ESR anti-*brownout*. |
 | **Protection PCM 1-puce** | **`XB5352A` (`U7`, `C154943`, SOT-23-5)** + `R17 = 1 kΩ` + `C16 = 100 nF` | Remplace `DW01A` + `FS8205A` (TSSOP-8) + `R18` : MOSFETs intégrés (~45 mΩ), protection sur-charge/sur-décharge/court-circuit/thermique en 1 seule puce SOT-23-5. |
@@ -21,12 +22,12 @@
 | **Bouton & Visée** | **`SW1` (`B3U-1000P`) centré sur `Y = 0`** (`GPIO1` RTC + `R25 = 1 kΩ` ESD) + **`SW2` RESET** + **`Q3` (`AO3400A`) + `J5`** (LED blanche déportée) | Clic centré anti-basculement, redémarrage physique accessible à l'avant, halo de visée + AF. |
 | **Caméra arrière** | **`OV5640 5 MP Autofocus`** (`8,5 × 8,5 mm`, nappe 50–75 mm sur `J4`) | `U5` **`RT9013-30GB` (`3,0 V`, `C3031664`)** respectant strictement `VIH ≤ DOVDD + 0,3 V` avec l'ESP32-S3 `3,3 V` + **perle ferrite `FB1` (`BLM15AG121SN1D`, Basic `C1015`) + `C20 = 10 µF`** isolant `CAM_AVDD` du bruit numérique/AF + `U6` **`RT9013-15GB` (`1,50 V`)** séquencé par RC 1 ms (`R12/C18`). |
 
-## Vérifications KiCad 10
+## Vérifications KiCad 10 (Fabrication Ready)
 
 - **ERC schéma** : **0 erreur, 0 avertissement** ([verification-schema-a3.json](verification-schema-a3.json)).
 - **Parité schéma ↔ PCB** : **0 écart** (**73 empreintes** dont 2 DNP RF `C21`/`C22`, **87 réseaux**).
-- **DRC géométrique** : **0 court-circuit, 0 chevauchement de courtyards, 0 erreur de perçage/bord** ([verification-pcb-a3.json](verification-pcb-a3.json)).
-- **Reste à faire** : passer le PCB en 4 couches (`0,8–1,0 mm`), router les **177 connexions** (avec zone de keep-out cuivre sous/autour de `ANT1` et sans *via-in-pad*), nettoyer la sérigraphie et exporter le pack usine (Gerber + perçages + BOM + CPL) pour comparer **NextPCB**, **JLCPCB** et **Seeed Fusion**.
+- **DRC complet 4 couches** : **0 erreur**, **0 connexion non routée (177/177)**, **0 *via-in-pad***, 4 avertissements cosmétiques mineurs de sérigraphie bord USB-C ([verification-pcb-a3.json](verification-pcb-a3.json)).
+- **Dossier de fabrication prêt à charger (JLCPCB / NextPCB / Seeed Fusion)** : [stylo-cam-a3-gerbers-4L.zip](fabrication/stylo-cam-a3-gerbers-4L.zip) + [BOM-JLCPCB-a3.csv](fabrication/BOM-JLCPCB-a3.csv) + [CPL-JLCPCB-a3.csv](fabrication/CPL-JLCPCB-a3.csv). *(Vérifier les orientations CPL dans l'aperçu 3D JLCPCB/NextPCB et le sens des contacts de la nappe OV5640 AF avant paiement final.)*
 
 ## Coût estimé détaillé (2 prototypes complets livrés en France, TTC)
 
