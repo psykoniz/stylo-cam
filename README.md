@@ -13,8 +13,9 @@ Conception électronique (KiCad 10) et mécanique d'un **stylo caméra au format
 | **A2** | 72,05 × 14,55 mm | USB-C corrigé, 19 connexions restantes (format marqueur Ø 17–18 mm) | Travail A2 | [electronique/A2/README.md](electronique/A2/README.md) |
 | **A3 Slim** *(active)* | **70,0 × 9,0 mm** (`10,5 mm` USB-C) | **Sans NAND ni socle**, **OV5640 5 MP AF** au bout arrière, USB-C interne, bouton scan `SW1`, Basic Parts JLCPCB | **ERC = 0 · DRC géom. = 0** (routage à faire) | [electronique/A3/README.md](electronique/A3/README.md) |
 
-## Vues mécaniques & comparatif
+## Modélisation 3D & vues mécaniques
 
+- **Assemblage 3D complet & STL imprimables SLA (OpenSCAD + KiCad STEP/GLB)** : [mecanique/A3/README.md](mecanique/A3/README.md) · [stylo-cam-a3.scad](mecanique/A3/stylo-cam-a3.scad) · [pcb-a3.step](mecanique/A3/pcb-a3.step)
 - **Coupe longitudinale A3 Slim** : [a3-coupe-longitudinale.jpg](docs/visuels/a3-coupe-longitudinale.jpg)
 - **Gros plan électronique A3 Slim** : [a3-electronique-eclatee.jpg](docs/visuels/a3-electronique-eclatee.jpg)
 - **Comparatif visuel des 3 pistes** : [Option 1 (Clip ~20 €)](docs/visuels/comparatif-option1-clip.jpg) · [Option 2 (Slim A3)](docs/visuels/comparatif-option2-slim.jpg) · [Option 3 (Marqueur A2)](docs/visuels/comparatif-option3-marqueur.jpg)
