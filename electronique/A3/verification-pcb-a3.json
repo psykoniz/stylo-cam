@@ -1,727 +1,871 @@
 ** Drc report for stylo-cam-a3.kicad_pcb **
-** Created on 2026-12-15T18:58:34 **
+** Created on 2026-12-15T21:48:01 **
 ** Report includes: Errors, Warnings **
 
-** Found 158 DRC violations **
+** Found 194 DRC violations **
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: configuration des contraintes de la sérigraphie; warning
     @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(143.9000 mm, 75.2400 mm): Reference field of C9
+    @(136.6000 mm, 75.2400 mm): Reference field of C5
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: configuration des contraintes de la sérigraphie; warning
     @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(110.4000 mm, 75.2300 mm): Reference field of R1
+    @(115.3000 mm, 75.2300 mm): Reference field of R1
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: configuration des contraintes de la sérigraphie; warning
     @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(171.9000 mm, 75.1400 mm): Reference field of C18
+    @(170.5000 mm, 75.2300 mm): Reference field of R13
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: configuration des contraintes de la sérigraphie; warning
     @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(162.0000 mm, 75.2300 mm): Reference field of R3
+    @(153.5000 mm, 75.0700 mm): Reference field of D1
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: configuration des contraintes de la sérigraphie; warning
     @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(182.8000 mm, 75.1300 mm): Reference field of R15
+    @(149.7000 mm, 75.2400 mm): Reference field of C17
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: configuration des contraintes de la sérigraphie; warning
     @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(169.7000 mm, 75.1400 mm): Reference field of C15
+    @(147.2000 mm, 75.2400 mm): Reference field of C9
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: configuration des contraintes de la sérigraphie; warning
     @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(112.6000 mm, 75.2300 mm): Reference field of R24
+    @(127.5000 mm, 76.0520 mm): Reference field of TP4
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: configuration des contraintes de la sérigraphie; warning
     @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(133.4000 mm, 75.2400 mm): Reference field of C5
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: configuration des contraintes de la sérigraphie; warning
-    @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(180.7000 mm, 75.1300 mm): Reference field of R14
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: configuration des contraintes de la sérigraphie; warning
-    @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(176.3000 mm, 75.1300 mm): Reference field of R12
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: configuration des contraintes de la sérigraphie; warning
-    @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(167.5000 mm, 75.1400 mm): Reference field of C13
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: configuration des contraintes de la sérigraphie; warning
-    @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(178.5000 mm, 75.1300 mm): Reference field of R13
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: configuration des contraintes de la sérigraphie; warning
-    @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(146.3000 mm, 75.2300 mm): Reference field of R10
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: configuration des contraintes de la sérigraphie; warning
-    @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(174.1000 mm, 75.1300 mm): Reference field of R11
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: configuration des contraintes de la sérigraphie; warning
-    @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(122.0000 mm, 76.0520 mm): Reference field of TP1
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: configuration des contraintes de la sérigraphie; warning
-    @(109.0000 mm, 75.5000 mm): Segment on Edge.Cuts
-    @(124.5000 mm, 76.0520 mm): Reference field of TP4
+    @(125.0000 mm, 76.0520 mm): Reference field of TP1
 [text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,6500 mm)
     Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
-    @(142.8200 mm, 80.0000 mm): Reference field of U4
+    @(146.1200 mm, 80.0000 mm): Reference field of U4
+[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,6500 mm)
+    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
+    @(118.5000 mm, 78.4500 mm): Reference field of J2
 [text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,6000 mm)
     Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
-    @(181.5000 mm, 81.3500 mm): Reference field of J5
-[text_height]: Hauteur de texte hors de plage (configuration des contraintes du PCB hauteur de texte sur sérigraphie hauteur min 0,8000 mm; réel 0,6500 mm)
-    Rule: configuration des contraintes du PCB hauteur de texte sur sérigraphie; warning
-    @(115.0000 mm, 78.4500 mm): Reference field of J2
+    @(190.0000 mm, 78.6500 mm): Reference field of J5
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(143.9000 mm, 76.6300 mm): Reference field of R6
-    @(143.7922 mm, 76.7600 mm): Segment of C9 on F.Silkscreen
+    @(152.0150 mm, 77.2350 mm): Segment of D1 on F.Silkscreen
+    @(153.5000 mm, 77.5000 mm): Reference field of SW1
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(143.7464 mm, 77.4200 mm): Segment of R6 on F.Silkscreen
-    @(143.9000 mm, 78.0400 mm): Reference field of C10
+    @(161.0000 mm, 77.7000 mm): Reference field of U5
+    @(160.4000 mm, 78.5300 mm): Segment of U8 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(143.9000 mm, 79.4300 mm): Reference field of R7
-    @(142.8200 mm, 80.0000 mm): Reference field of U4
+    @(154.7000 mm, 81.0300 mm): Reference field of R25
+    @(155.6000 mm, 81.9000 mm): Reference field of J3
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(143.7464 mm, 78.1800 mm): Segment of R6 on F.Silkscreen
-    @(143.9000 mm, 78.0400 mm): Reference field of C10
+    @(154.7000 mm, 82.4300 mm): Reference field of R10
+    @(155.6000 mm, 81.9000 mm): Reference field of J3
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(143.9000 mm, 79.4300 mm): Reference field of R7
-    @(143.7922 mm, 78.8400 mm): Segment of C10 on F.Silkscreen
+    @(164.9600 mm, 78.6100 mm): Segment of U5 on F.Silkscreen
+    @(164.9000 mm, 77.7000 mm): Reference field of Q3
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(142.8200 mm, 80.0000 mm): Reference field of U4
-    @(143.9000 mm, 80.8300 mm): Reference field of R8
+    @(164.9000 mm, 77.7000 mm): Reference field of Q3
+    @(164.9600 mm, 76.7900 mm): Segment of U5 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(143.9000 mm, 80.8300 mm): Reference field of R8
-    @(143.7464 mm, 80.9800 mm): Segment of R7 on F.Silkscreen
+    @(166.9200 mm, 79.0000 mm): Polygon of Q3 on F.Silkscreen
+    @(167.3000 mm, 79.5300 mm): Reference field of R11
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(127.1000 mm, 77.3700 mm): Reference field of D3
-    @(125.4900 mm, 77.5500 mm): Segment of D2 on F.Silkscreen
+    @(167.3000 mm, 80.9300 mm): Reference field of R12
+    @(167.1464 mm, 80.3200 mm): Segment of R11 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(125.6150 mm, 79.5350 mm): Segment of D3 on F.Silkscreen
-    @(127.1000 mm, 79.2700 mm): Reference field of C1
+    @(170.5000 mm, 78.0300 mm): Reference field of R15
+    @(170.3464 mm, 77.4200 mm): Segment of R14 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(121.0000 mm, 77.7000 mm): Reference field of Q1
-    @(121.1100 mm, 77.6900 mm): Segment of Q2 on F.Silkscreen
+    @(170.3464 mm, 78.1800 mm): Segment of R14 on F.Silkscreen
+    @(170.5000 mm, 78.0300 mm): Reference field of R15
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(121.0000 mm, 82.2000 mm): Reference field of U3
-    @(121.1100 mm, 77.6900 mm): Segment of Q2 on F.Silkscreen
+    @(167.3000 mm, 80.9300 mm): Reference field of R12
+    @(167.1464 mm, 81.0800 mm): Segment of R11 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(112.6000 mm, 82.4300 mm): Reference field of R17
-    @(113.1000 mm, 82.2000 mm): Reference field of U7
+    @(167.3000 mm, 82.3400 mm): Reference field of C18
+    @(167.1464 mm, 81.7200 mm): Segment of R12 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(113.1000 mm, 77.7000 mm): Reference field of U2
-    @(112.4464 mm, 76.7800 mm): Segment of R24 on F.Silkscreen
+    @(167.3000 mm, 82.3400 mm): Reference field of C18
+    @(167.1464 mm, 82.4800 mm): Segment of R12 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(113.9400 mm, 83.1100 mm): Segment of U7 on F.Silkscreen
-    @(112.6000 mm, 82.4300 mm): Reference field of R17
+    @(170.3922 mm, 82.3600 mm): Segment of C13 on F.Silkscreen
+    @(170.5000 mm, 82.2400 mm): Reference field of C15
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(121.0000 mm, 82.2000 mm): Reference field of U3
-    @(121.1100 mm, 82.3100 mm): Segment of Q2 on F.Silkscreen
+    @(170.3922 mm, 81.6400 mm): Segment of C13 on F.Silkscreen
+    @(170.5000 mm, 82.2400 mm): Reference field of C15
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(133.4000 mm, 76.6400 mm): Reference field of C7
-    @(133.2922 mm, 76.0400 mm): Segment of C5 on F.Silkscreen
+    @(170.5000 mm, 80.8400 mm): Reference field of C13
+    @(170.3464 mm, 80.2200 mm): Segment of R16 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(133.2922 mm, 78.1600 mm): Segment of C7 on F.Silkscreen
-    @(133.4000 mm, 78.0400 mm): Reference field of C8
+    @(170.3464 mm, 80.9800 mm): Segment of R16 on F.Silkscreen
+    @(170.5000 mm, 80.8400 mm): Reference field of C13
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(133.2464 mm, 81.6200 mm): Segment of R18 on F.Silkscreen
-    @(133.4000 mm, 82.2300 mm): Reference field of R19
+    @(170.5000 mm, 79.4300 mm): Reference field of R16
+    @(170.3464 mm, 78.8200 mm): Segment of R15 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(133.2464 mm, 82.3800 mm): Segment of R18 on F.Silkscreen
-    @(133.4000 mm, 82.2300 mm): Reference field of R19
+    @(170.5000 mm, 79.4300 mm): Reference field of R16
+    @(170.3464 mm, 79.5800 mm): Segment of R15 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(130.3594 mm, 82.0100 mm): Segment of C12 on F.Silkscreen
-    @(130.5000 mm, 81.8700 mm): Reference field of C14
+    @(147.0922 mm, 76.7600 mm): Segment of C9 on F.Silkscreen
+    @(147.2000 mm, 76.6300 mm): Reference field of R6
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(130.5000 mm, 80.0700 mm): Reference field of C12
-    @(130.3594 mm, 80.3100 mm): Segment of C6 on F.Silkscreen
+    @(149.7000 mm, 76.6400 mm): Reference field of C19
+    @(149.5922 mm, 76.7600 mm): Segment of C17 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(133.2922 mm, 80.2400 mm): Segment of C16 on F.Silkscreen
-    @(133.4000 mm, 80.8300 mm): Reference field of R18
+    @(149.5922 mm, 76.0400 mm): Segment of C17 on F.Silkscreen
+    @(149.7000 mm, 76.6400 mm): Reference field of C19
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(133.2922 mm, 80.9600 mm): Segment of C16 on F.Silkscreen
-    @(133.4000 mm, 80.8300 mm): Reference field of R18
+    @(149.5922 mm, 77.4400 mm): Segment of C19 on F.Silkscreen
+    @(149.7000 mm, 78.0300 mm): Reference field of R23
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(130.5000 mm, 76.6700 mm): Reference field of C4
-    @(130.3594 mm, 76.9100 mm): Segment of C3 on F.Silkscreen
+    @(147.2000 mm, 78.0400 mm): Reference field of C10
+    @(149.7000 mm, 78.0300 mm): Reference field of R23
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(133.2922 mm, 78.8400 mm): Segment of C8 on F.Silkscreen
-    @(133.4000 mm, 79.4400 mm): Reference field of C16
+    @(149.5922 mm, 78.1600 mm): Segment of C19 on F.Silkscreen
+    @(149.7000 mm, 78.0300 mm): Reference field of R23
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(133.2922 mm, 79.5600 mm): Segment of C8 on F.Silkscreen
-    @(133.4000 mm, 79.4400 mm): Reference field of C16
+    @(147.2000 mm, 78.0400 mm): Reference field of C10
+    @(147.0464 mm, 77.4200 mm): Segment of R6 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(130.3594 mm, 78.6100 mm): Segment of C4 on F.Silkscreen
-    @(130.5000 mm, 78.3700 mm): Reference field of C6
+    @(147.0464 mm, 78.1800 mm): Segment of R6 on F.Silkscreen
+    @(147.2000 mm, 78.0400 mm): Reference field of C10
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(156.5000 mm, 78.5300 mm): Segment of U8 on F.Silkscreen
-    @(156.6000 mm, 77.7000 mm): Reference field of U5
+    @(164.9100 mm, 76.7900 mm): Segment of U5 on F.Silkscreen
+    @(164.9000 mm, 77.7000 mm): Reference field of Q3
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(154.9000 mm, 78.6300 mm): Reference field of R21
-    @(156.5000 mm, 78.7500 mm): Segment of U8 on F.Silkscreen
+    @(149.5464 mm, 78.8200 mm): Segment of R23 on F.Silkscreen
+    @(149.7000 mm, 79.4300 mm): Reference field of R24
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(154.9000 mm, 79.9000 mm): Reference field of Q3
-    @(154.7464 mm, 79.4200 mm): Segment of R21 on F.Silkscreen
+    @(149.5464 mm, 79.5800 mm): Segment of R23 on F.Silkscreen
+    @(149.7000 mm, 79.4300 mm): Reference field of R24
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(154.9000 mm, 79.9000 mm): Reference field of Q3
-    @(154.7464 mm, 80.1800 mm): Segment of R21 on F.Silkscreen
+    @(149.7000 mm, 80.8300 mm): Reference field of R21
+    @(149.5464 mm, 80.2200 mm): Segment of R24 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(154.9000 mm, 78.6300 mm): Reference field of R21
-    @(153.3000 mm, 78.7500 mm): Segment of U8 on F.Silkscreen
+    @(149.5464 mm, 80.9800 mm): Segment of R24 on F.Silkscreen
+    @(149.7000 mm, 80.8300 mm): Reference field of R21
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(162.0000 mm, 78.0300 mm): Reference field of R5
-    @(161.8464 mm, 77.4200 mm): Segment of R4 on F.Silkscreen
+    @(147.2000 mm, 79.4300 mm): Reference field of R7
+    @(147.0922 mm, 78.8400 mm): Segment of C10 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(161.8464 mm, 76.7800 mm): Segment of R3 on F.Silkscreen
-    @(162.0000 mm, 76.6300 mm): Reference field of R4
+    @(147.0464 mm, 80.9800 mm): Segment of R7 on F.Silkscreen
+    @(147.2000 mm, 80.8300 mm): Reference field of R8
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(161.8464 mm, 78.8200 mm): Segment of R5 on F.Silkscreen
-    @(162.0000 mm, 79.4300 mm): Reference field of R16
+    @(147.0464 mm, 81.6200 mm): Segment of R8 on F.Silkscreen
+    @(147.2000 mm, 82.2300 mm): Reference field of R20
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(161.8464 mm, 79.5800 mm): Segment of R5 on F.Silkscreen
-    @(162.0000 mm, 79.4300 mm): Reference field of R16
+    @(149.7000 mm, 82.2300 mm): Reference field of R22
+    @(147.2000 mm, 82.2300 mm): Reference field of R20
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(161.8464 mm, 80.2200 mm): Segment of R16 on F.Silkscreen
-    @(162.0000 mm, 80.8300 mm): Reference field of R22
+    @(149.7000 mm, 82.2300 mm): Reference field of R22
+    @(152.3000 mm, 82.4400 mm): Reference field of C11
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(161.8464 mm, 80.9800 mm): Segment of R16 on F.Silkscreen
-    @(162.0000 mm, 80.8300 mm): Reference field of R22
+    @(149.7000 mm, 82.2300 mm): Reference field of R22
+    @(149.5464 mm, 81.6200 mm): Segment of R21 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(171.9000 mm, 75.1400 mm): Reference field of C18
-    @(169.7000 mm, 75.1400 mm): Reference field of C15
+    @(149.7000 mm, 82.2300 mm): Reference field of R22
+    @(149.5464 mm, 82.3800 mm): Segment of R21 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(167.5000 mm, 75.1400 mm): Reference field of C13
-    @(169.7000 mm, 75.1400 mm): Reference field of C15
+    @(147.0464 mm, 82.3800 mm): Segment of R8 on F.Silkscreen
+    @(147.2000 mm, 82.2300 mm): Reference field of R20
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.3000 mm, 76.6400 mm): Reference field of C11
-    @(146.1464 mm, 76.7800 mm): Segment of R10 on F.Silkscreen
+    @(170.3464 mm, 76.0200 mm): Segment of R13 on F.Silkscreen
+    @(170.5000 mm, 76.6300 mm): Reference field of R14
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.3000 mm, 76.6400 mm): Reference field of C11
-    @(146.1464 mm, 76.0200 mm): Segment of R10 on F.Silkscreen
+    @(170.3464 mm, 76.7800 mm): Segment of R13 on F.Silkscreen
+    @(170.5000 mm, 76.6300 mm): Reference field of R14
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.1922 mm, 77.4400 mm): Segment of C11 on F.Silkscreen
-    @(146.3000 mm, 78.0300 mm): Reference field of R20
+    @(151.8500 mm, 81.4000 mm): Segment of SW1 on F.Silkscreen
+    @(154.7000 mm, 81.0300 mm): Reference field of R25
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.3000 mm, 78.0300 mm): Reference field of R20
-    @(143.9000 mm, 78.0400 mm): Reference field of C10
+    @(151.8500 mm, 81.4000 mm): Segment of SW1 on F.Silkscreen
+    @(155.6000 mm, 81.9000 mm): Reference field of J3
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.3000 mm, 78.0300 mm): Reference field of R20
-    @(146.1922 mm, 78.1600 mm): Segment of C11 on F.Silkscreen
+    @(152.3000 mm, 81.0300 mm): Reference field of R9
+    @(151.8500 mm, 81.4000 mm): Segment of SW1 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.3000 mm, 79.4400 mm): Reference field of C17
-    @(146.1464 mm, 78.8200 mm): Segment of R20 on F.Silkscreen
+    @(155.1500 mm, 81.4000 mm): Segment of SW1 on F.Silkscreen
+    @(155.6000 mm, 81.9000 mm): Reference field of J3
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(171.9000 mm, 75.1400 mm): Reference field of C18
-    @(174.1000 mm, 75.1300 mm): Reference field of R11
+    @(154.7000 mm, 82.4300 mm): Reference field of R10
+    @(154.5464 mm, 81.8200 mm): Segment of R25 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(178.5000 mm, 75.1300 mm): Reference field of R13
-    @(180.7000 mm, 75.1300 mm): Reference field of R14
+    @(154.5464 mm, 82.5800 mm): Segment of R25 on F.Silkscreen
+    @(154.7000 mm, 82.4300 mm): Reference field of R10
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(182.8000 mm, 75.1300 mm): Reference field of R15
-    @(180.7000 mm, 75.1300 mm): Reference field of R14
+    @(152.3000 mm, 82.4400 mm): Reference field of C11
+    @(152.1464 mm, 82.5800 mm): Segment of R9 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(174.1000 mm, 75.1300 mm): Reference field of R11
-    @(176.3000 mm, 75.1300 mm): Reference field of R12
+    @(152.3000 mm, 82.4400 mm): Reference field of C11
+    @(152.1464 mm, 81.8200 mm): Segment of R9 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(178.5000 mm, 75.1300 mm): Reference field of R13
-    @(176.3000 mm, 75.1300 mm): Reference field of R12
+    @(154.7000 mm, 82.4300 mm): Reference field of R10
+    @(152.3000 mm, 82.4400 mm): Reference field of C11
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(173.4000 mm, 76.7500 mm): Reference field of J4
-    @(173.9464 mm, 76.6800 mm): Segment of R11 on F.Silkscreen
+    @(152.3000 mm, 81.0300 mm): Reference field of R9
+    @(151.8500 mm, 81.1000 mm): Segment of SW1 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.3000 mm, 80.8400 mm): Reference field of C19
-    @(146.1922 mm, 80.2400 mm): Segment of C17 on F.Silkscreen
+    @(136.6000 mm, 80.8300 mm): Reference field of R4
+    @(136.4464 mm, 80.9800 mm): Segment of R3 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.1922 mm, 80.9600 mm): Segment of C17 on F.Silkscreen
-    @(146.3000 mm, 80.8400 mm): Reference field of C19
+    @(136.6000 mm, 82.2300 mm): Reference field of R19
+    @(136.4464 mm, 81.6200 mm): Segment of R4 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.1464 mm, 79.5800 mm): Segment of R20 on F.Silkscreen
-    @(146.3000 mm, 79.4400 mm): Reference field of C17
+    @(136.6000 mm, 82.2300 mm): Reference field of R19
+    @(136.4464 mm, 82.3800 mm): Segment of R4 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.3000 mm, 82.2300 mm): Reference field of R23
-    @(146.1922 mm, 81.6400 mm): Segment of C19 on F.Silkscreen
+    @(128.7150 mm, 79.5350 mm): Segment of D3 on F.Silkscreen
+    @(130.2000 mm, 79.2700 mm): Reference field of C1
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.3000 mm, 82.2300 mm): Reference field of R23
-    @(147.0000 mm, 81.9000 mm): Reference field of J3
+    @(133.5594 mm, 82.0100 mm): Segment of C12 on F.Silkscreen
+    @(133.7000 mm, 81.8700 mm): Reference field of C14
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.3000 mm, 82.2300 mm): Reference field of R23
-    @(146.1922 mm, 82.3600 mm): Segment of C19 on F.Silkscreen
+    @(133.5594 mm, 80.3100 mm): Segment of C6 on F.Silkscreen
+    @(133.7000 mm, 80.0700 mm): Reference field of C12
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(146.3000 mm, 80.8400 mm): Reference field of C19
-    @(147.0000 mm, 81.9000 mm): Reference field of J3
+    @(136.6000 mm, 79.4300 mm): Reference field of R3
+    @(136.4922 mm, 78.8400 mm): Segment of C8 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(147.0000 mm, 81.9000 mm): Reference field of J3
-    @(146.1922 mm, 81.6400 mm): Segment of C19 on F.Silkscreen
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(133.4000 mm, 78.0400 mm): Reference field of C8
-    @(133.8800 mm, 77.8000 mm): Pad 2 [/GND] of C7 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(143.9000 mm, 76.6300 mm): Reference field of R6
-    @(143.4200 mm, 76.4000 mm): Pad 1 [/+3V3] of C9 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(143.9000 mm, 76.6300 mm): Reference field of R6
-    @(144.3800 mm, 76.4000 mm): Pad 2 [/GND] of C9 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(143.9000 mm, 78.0400 mm): Reference field of C10
-    @(143.3900 mm, 77.8000 mm): Pad 1 [/+3V3] of R6 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(143.9000 mm, 79.4300 mm): Reference field of R7
-    @(143.4200 mm, 79.2000 mm): Pad 1 [/ESP_EN] of C10 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(143.9000 mm, 79.4300 mm): Reference field of R7
-    @(144.3800 mm, 79.2000 mm): Pad 2 [/GND] of C10 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(142.8200 mm, 80.0000 mm): Reference field of U4
-    @(143.3900 mm, 80.6000 mm): Pad 1 [/+3V3] of R7 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(143.9000 mm, 80.8300 mm): Reference field of R8
-    @(143.3900 mm, 80.6000 mm): Pad 1 [/+3V3] of R7 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(143.9000 mm, 82.2300 mm): Reference field of R9
-    @(143.3900 mm, 82.0000 mm): Pad 1 [/RF_ANT] of R8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(143.9000 mm, 82.2300 mm): Reference field of R9
-    @(144.4100 mm, 82.0000 mm): Pad 2 [/RF_UFL] of R8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(143.9000 mm, 80.8300 mm): Reference field of R8
-    @(144.4100 mm, 80.6000 mm): Pad 2 [/BOOT_N] of R7 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(127.1000 mm, 77.3700 mm): Reference field of D3
-    @(126.0500 mm, 76.7000 mm): Pad 1 [/VSYS] of D2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(127.1000 mm, 77.3700 mm): Reference field of D3
-    @(128.1500 mm, 76.7000 mm): Pad 2 [/VBUS] of D2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(127.1000 mm, 81.1700 mm): Reference field of C2
-    @(126.3250 mm, 80.7000 mm): Pad 1 [/VBUS] of C1 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(127.1000 mm, 79.2700 mm): Reference field of C1
-    @(126.3125 mm, 78.8000 mm): Pad 1 [/CHG_N] of D3 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(127.1000 mm, 81.1700 mm): Reference field of C2
-    @(127.8750 mm, 80.7000 mm): Pad 2 [/GND] of C1 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(130.5000 mm, 80.0700 mm): Reference field of C12
-    @(129.7250 mm, 79.8000 mm): Pad 1 [/+3V3] of C6 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(130.5000 mm, 81.8700 mm): Reference field of C14
-    @(129.7250 mm, 81.5000 mm): Pad 1 [/CAM_2V8] of C12 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(127.1000 mm, 79.2700 mm): Reference field of C1
-    @(127.8875 mm, 78.8000 mm): Pad 2 [/CHG_LED_A] of D3 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
+    @(136.4922 mm, 78.1600 mm): Segment of C7 on F.Silkscreen
+    @(136.6000 mm, 78.0400 mm): Reference field of C8
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(136.6000 mm, 76.6400 mm): Reference field of C7
+    @(136.4922 mm, 76.0400 mm): Segment of C5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(146.1200 mm, 80.0000 mm): Reference field of U4
+    @(147.2000 mm, 80.8300 mm): Reference field of R8
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(147.2000 mm, 79.4300 mm): Reference field of R7
+    @(146.1200 mm, 80.0000 mm): Reference field of U4
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(115.3000 mm, 79.4300 mm): Reference field of R17
+    @(116.9900 mm, 79.1500 mm): Polygon of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(116.1000 mm, 77.7000 mm): Reference field of U2
+    @(115.3000 mm, 78.0300 mm): Reference field of R5
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(115.3000 mm, 76.6300 mm): Reference field of R2
+    @(116.1000 mm, 77.7000 mm): Reference field of U2
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(115.1464 mm, 77.4200 mm): Segment of R2 on F.Silkscreen
+    @(115.3000 mm, 78.0300 mm): Reference field of R5
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(124.0000 mm, 77.7000 mm): Reference field of Q1
+    @(124.0100 mm, 77.6900 mm): Segment of Q2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(124.0000 mm, 82.2000 mm): Reference field of U3
+    @(124.0100 mm, 82.3100 mm): Segment of Q2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(124.0000 mm, 82.2000 mm): Reference field of U3
+    @(124.0100 mm, 77.6900 mm): Segment of Q2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(115.1464 mm, 78.8200 mm): Segment of R5 on F.Silkscreen
+    @(115.3000 mm, 79.4300 mm): Reference field of R17
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(115.3000 mm, 79.4300 mm): Reference field of R17
+    @(115.1464 mm, 79.5800 mm): Segment of R5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(115.1464 mm, 80.2200 mm): Segment of R17 on F.Silkscreen
+    @(115.3000 mm, 80.8300 mm): Reference field of R18
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(115.3000 mm, 80.8300 mm): Reference field of R18
+    @(115.1464 mm, 80.9800 mm): Segment of R17 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(110.0500 mm, 80.4900 mm): Polygon of U1 on F.Silkscreen
     @(109.4500 mm, 80.0000 mm): Reference field of J1
-    @(110.0625 mm, 80.0000 mm): Pad 2 [/GND] of U1 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(121.0000 mm, 77.7000 mm): Reference field of Q1
-    @(120.4750 mm, 77.1375 mm): Pad 5 [/DW_OC] of Q2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(117.0500 mm, 80.0000 mm): Reference field of Q2
-    @(116.4500 mm, 78.8375 mm): Pad 3 [/VBAT] of U2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(117.0500 mm, 80.0000 mm): Reference field of Q2
-    @(116.4500 mm, 81.0625 mm): Pad 4 [unconnected-(U7-TD-Pad4)] of U7 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(121.0000 mm, 82.2000 mm): Reference field of U3
-    @(120.4750 mm, 82.8625 mm): Pad 4 [/DW_OD] of Q2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(133.4000 mm, 76.6400 mm): Reference field of C7
-    @(133.8800 mm, 76.4000 mm): Pad 2 [/GND] of C5 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(133.4000 mm, 82.2300 mm): Reference field of R19
-    @(132.8900 mm, 82.0000 mm): Pad 1 [/DW_CS] of R18 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(133.4000 mm, 82.2300 mm): Reference field of R19
-    @(133.9100 mm, 82.0000 mm): Pad 2 [/GND] of R18 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(130.5000 mm, 81.8700 mm): Reference field of C14
-    @(131.2750 mm, 81.5000 mm): Pad 2 [/GND] of C12 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(133.4000 mm, 80.8300 mm): Reference field of R18
-    @(132.9200 mm, 80.6000 mm): Pad 1 [/DW_VCC] of C16 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(130.5000 mm, 80.0700 mm): Reference field of C12
-    @(131.2750 mm, 79.8000 mm): Pad 2 [/GND] of C6 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(133.4000 mm, 80.8300 mm): Reference field of R18
-    @(133.8800 mm, 80.6000 mm): Pad 2 [/BAT_N] of C16 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(133.4000 mm, 79.4400 mm): Reference field of C16
-    @(133.8800 mm, 79.2000 mm): Pad 2 [/GND] of C8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(133.4000 mm, 78.0400 mm): Reference field of C8
-    @(132.9200 mm, 77.8000 mm): Pad 1 [/+3V3] of C7 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(130.5000 mm, 76.6700 mm): Reference field of C4
-    @(129.7250 mm, 76.4000 mm): Pad 1 [/VSYS] of C3 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(130.5000 mm, 76.6700 mm): Reference field of C4
-    @(131.2750 mm, 76.4000 mm): Pad 2 [/GND] of C3 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(133.4000 mm, 76.6400 mm): Reference field of C7
-    @(132.9200 mm, 76.4000 mm): Pad 1 [/+3V3] of C5 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(133.4000 mm, 79.4400 mm): Reference field of C16
-    @(132.9200 mm, 79.2000 mm): Pad 1 [/+3V3] of C8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(130.5000 mm, 78.3700 mm): Reference field of C6
-    @(129.7250 mm, 78.1000 mm): Pad 1 [/+3V3] of C4 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(130.5000 mm, 78.3700 mm): Reference field of C6
-    @(131.2750 mm, 78.1000 mm): Pad 2 [/GND] of C4 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(162.0000 mm, 78.0300 mm): Reference field of R5
-    @(161.4900 mm, 77.8000 mm): Pad 1 [/VBUS] of R4 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(162.0000 mm, 80.8300 mm): Reference field of R22
-    @(161.4900 mm, 80.6000 mm): Pad 1 [/CAM_XCLK_M] of R16 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(162.0000 mm, 79.4300 mm): Reference field of R16
-    @(161.4900 mm, 79.2000 mm): Pad 1 [/VBUS] of R5 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(156.6000 mm, 82.2000 mm): Reference field of U6
-    @(155.8375 mm, 82.3000 mm): Pad 3 [/LED_AIM_K] of Q3 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(156.6000 mm, 77.7000 mm): Reference field of U5
-    @(156.1625 mm, 77.1500 mm): Pad 10 [unconnected-(U8-NC-Pad10)] of U8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(156.6000 mm, 77.7000 mm): Reference field of U5
-    @(156.1625 mm, 77.6500 mm): Pad 9 [unconnected-(U8-INT2-Pad9)] of U8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(154.9000 mm, 78.6300 mm): Reference field of R21
-    @(154.9000 mm, 78.4125 mm): Pad 6 [/GND] of U8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(154.9000 mm, 78.6300 mm): Reference field of R21
-    @(155.4000 mm, 78.4125 mm): Pad 7 [/GND] of U8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(154.9000 mm, 78.6300 mm): Reference field of R21
-    @(156.1625 mm, 78.1500 mm): Pad 8 [/+3V3] of U8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(154.9000 mm, 79.9000 mm): Reference field of Q3
-    @(155.4100 mm, 79.8000 mm): Pad 2 [/LED_AIM_A] of R21 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(154.9000 mm, 78.6300 mm): Reference field of R21
-    @(153.6375 mm, 78.1500 mm): Pad 4 [/IMU_INT1] of U8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(154.9000 mm, 78.6300 mm): Reference field of R21
-    @(154.4000 mm, 78.4125 mm): Pad 5 [/+3V3] of U8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(154.9000 mm, 79.9000 mm): Reference field of Q3
-    @(154.3900 mm, 79.8000 mm): Pad 1 [/VSYS] of R21 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(162.0000 mm, 78.0300 mm): Reference field of R5
-    @(162.5100 mm, 77.8000 mm): Pad 2 [/CHG_LED_A] of R4 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(162.0000 mm, 76.6300 mm): Reference field of R4
-    @(162.5100 mm, 76.4000 mm): Pad 2 [/GND] of R3 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(162.0000 mm, 76.6300 mm): Reference field of R4
-    @(161.4900 mm, 76.4000 mm): Pad 1 [/CHG_PROG] of R3 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(162.0000 mm, 80.8300 mm): Reference field of R22
-    @(162.5100 mm, 80.6000 mm): Pad 2 [/CAM_XCLK] of R16 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(162.0000 mm, 79.4300 mm): Reference field of R16
-    @(162.5100 mm, 79.2000 mm): Pad 2 [/GND] of R5 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(146.3000 mm, 76.6400 mm): Reference field of C11
-    @(145.7900 mm, 76.4000 mm): Pad 1 [/LED_STAT] of R10 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(146.3000 mm, 76.6400 mm): Reference field of C11
-    @(146.8100 mm, 76.4000 mm): Pad 2 [/LED_STAT_A] of R10 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(146.3000 mm, 78.0300 mm): Reference field of R20
-    @(145.8200 mm, 77.8000 mm): Pad 1 [/BTN_CAP] of C11 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(143.9000 mm, 78.0400 mm): Reference field of C10
-    @(144.4100 mm, 77.8000 mm): Pad 2 [/ESP_EN] of R6 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(146.3000 mm, 78.0300 mm): Reference field of R20
-    @(146.7800 mm, 77.8000 mm): Pad 2 [/GND] of C11 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(173.4000 mm, 76.7500 mm): Reference field of J4
-    @(173.5900 mm, 76.3000 mm): Pad 1 [/CAM_2V8_EN] of R11 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(146.3000 mm, 79.4400 mm): Reference field of C17
-    @(145.7900 mm, 79.2000 mm): Pad 1 [/VBAT_ADC] of R20 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(146.3000 mm, 80.8400 mm): Reference field of C19
-    @(145.8200 mm, 80.6000 mm): Pad 1 [/VBAT_ADC] of C17 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(146.3000 mm, 79.4400 mm): Reference field of C17
-    @(146.8100 mm, 79.2000 mm): Pad 2 [/GND] of R20 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(146.3000 mm, 82.2300 mm): Reference field of R23
-    @(145.8200 mm, 82.0000 mm): Pad 1 [/+3V3] of C19 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(146.3000 mm, 82.2300 mm): Reference field of R23
-    @(146.7800 mm, 82.0000 mm): Pad 2 [/GND] of C19 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(146.3000 mm, 80.8400 mm): Reference field of C19
-    @(146.7800 mm, 80.6000 mm): Pad 2 [/GND] of C17 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(147.0000 mm, 81.9000 mm): Reference field of J3
-    @(146.7800 mm, 82.0000 mm): Pad 2 [/GND] of C19 on F.Cu
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(124.5000 mm, 78.5520 mm): Reference field of TP5
-    @(124.5000 mm, 77.5000 mm): Circle of TP4 on B.Silkscreen
+    @(115.3000 mm, 82.2400 mm): Reference field of C16
+    @(115.1464 mm, 82.3800 mm): Segment of R18 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(122.0000 mm, 78.5520 mm): Reference field of TP2
-    @(124.5000 mm, 78.5520 mm): Reference field of TP5
+    @(115.3000 mm, 82.2400 mm): Reference field of C16
+    @(115.1464 mm, 81.6200 mm): Segment of R18 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(124.5000 mm, 80.0000 mm): Circle of TP5 on B.Silkscreen
-    @(124.5000 mm, 81.0520 mm): Reference field of TP6
+    @(116.1000 mm, 82.2000 mm): Reference field of U7
+    @(115.3000 mm, 82.2400 mm): Reference field of C16
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(122.0000 mm, 77.5000 mm): Circle of TP1 on B.Silkscreen
-    @(122.0000 mm, 78.5520 mm): Reference field of TP2
+    @(116.1000 mm, 82.2000 mm): Reference field of U7
+    @(115.1464 mm, 82.3800 mm): Segment of R18 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: configuration des contraintes de la sérigraphie; warning
-    @(122.0000 mm, 81.0520 mm): Reference field of TP3
-    @(122.0000 mm, 80.0000 mm): Circle of TP2 on B.Silkscreen
+    @(116.1000 mm, 82.2000 mm): Reference field of U7
+    @(115.3000 mm, 80.8300 mm): Reference field of R18
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(116.1000 mm, 82.2000 mm): Reference field of U7
+    @(115.1464 mm, 81.6200 mm): Segment of R18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(133.7000 mm, 76.6700 mm): Reference field of C4
+    @(133.5594 mm, 76.9100 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(133.7000 mm, 78.3700 mm): Reference field of C6
+    @(133.5594 mm, 78.6100 mm): Segment of C4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(130.2000 mm, 77.3700 mm): Reference field of D3
+    @(128.5900 mm, 77.5500 mm): Segment of D2 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(122.0000 mm, 78.5520 mm): Reference field of TP2
-    @(122.0000 mm, 77.5000 mm): Pad 1 [/+3V3] of TP1 on B.Cu
+    @(153.5000 mm, 77.5000 mm): Reference field of SW1
+    @(154.2875 mm, 76.5000 mm): Pad 2 [/LED_STAT_A] of D1 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(122.0000 mm, 81.0520 mm): Reference field of TP3
-    @(122.0000 mm, 80.0000 mm): Pad 1 [/BOOT_N] of TP2 on B.Cu
+    @(161.0000 mm, 77.7000 mm): Reference field of U5
+    @(160.0625 mm, 77.1500 mm): Pad 10 [unconnected-(U8-NC-Pad10)] of U8 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(124.5000 mm, 78.5520 mm): Reference field of TP5
-    @(124.5000 mm, 77.5000 mm): Pad 1 [/UART_TX] of TP4 on B.Cu
+    @(161.0000 mm, 82.2000 mm): Reference field of U6
+    @(160.2750 mm, 81.9000 mm): Pad 2 [/GND] of J3 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(124.5000 mm, 81.0520 mm): Reference field of TP6
-    @(124.5000 mm, 80.0000 mm): Pad 1 [/UART_RX] of TP5 on B.Cu
+    @(167.3000 mm, 79.5300 mm): Reference field of R11
+    @(166.3500 mm, 78.6375 mm): Pad 1 [/LED_AIM_EN] of Q3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.3000 mm, 80.9300 mm): Reference field of R12
+    @(166.7900 mm, 80.7000 mm): Pad 1 [/CAM_2V8_EN] of R11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.3000 mm, 79.5300 mm): Reference field of R11
+    @(168.2500 mm, 78.6375 mm): Pad 2 [/GND] of Q3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.5000 mm, 78.0300 mm): Reference field of R15
+    @(169.9900 mm, 77.8000 mm): Pad 1 [/CAM_2V8] of R14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.5000 mm, 78.0300 mm): Reference field of R15
+    @(171.0100 mm, 77.8000 mm): Pad 2 [/CAM_SCL] of R14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.3000 mm, 80.9300 mm): Reference field of R12
+    @(167.8100 mm, 80.7000 mm): Pad 2 [/GND] of R11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.5000 mm, 82.2400 mm): Reference field of C15
+    @(170.9800 mm, 82.0000 mm): Pad 2 [/GND] of C13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.5000 mm, 82.2400 mm): Reference field of C15
+    @(170.0200 mm, 82.0000 mm): Pad 1 [/CAM_2V8] of C13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.5000 mm, 80.8400 mm): Reference field of C13
+    @(169.9900 mm, 80.6000 mm): Pad 1 [/CAM_XCLK_M] of R16 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.5000 mm, 79.4300 mm): Reference field of R16
+    @(169.9900 mm, 79.2000 mm): Pad 1 [/CAM_2V8] of R15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.5000 mm, 79.4300 mm): Reference field of R16
+    @(171.0100 mm, 79.2000 mm): Pad 2 [/CAM_AF_VDD] of R15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.2000 mm, 76.6300 mm): Reference field of R6
+    @(146.7200 mm, 76.4000 mm): Pad 1 [/+3V3] of C9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.2000 mm, 76.6300 mm): Reference field of R6
+    @(147.6800 mm, 76.4000 mm): Pad 2 [/GND] of C9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.5000 mm, 77.5000 mm): Reference field of SW1
+    @(152.7125 mm, 76.5000 mm): Pad 1 [/GND] of D1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.7000 mm, 76.6400 mm): Reference field of C19
+    @(150.1800 mm, 76.4000 mm): Pad 2 [/GND] of C17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.7000 mm, 76.6400 mm): Reference field of C19
+    @(149.2200 mm, 76.4000 mm): Pad 1 [/VBAT_ADC] of C17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.7000 mm, 78.0300 mm): Reference field of R23
+    @(149.2200 mm, 77.8000 mm): Pad 1 [/+3V3] of C19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.7000 mm, 78.0300 mm): Reference field of R23
+    @(150.1800 mm, 77.8000 mm): Pad 2 [/GND] of C19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.2000 mm, 78.0400 mm): Reference field of C10
+    @(146.6900 mm, 77.8000 mm): Pad 1 [/+3V3] of R6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.2000 mm, 78.0400 mm): Reference field of C10
+    @(147.7100 mm, 77.8000 mm): Pad 2 [/ESP_EN] of R6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(164.9000 mm, 77.7000 mm): Reference field of Q3
+    @(164.3500 mm, 78.8375 mm): Pad 3 [/CAM_2V8_EN] of U5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(164.9000 mm, 77.7000 mm): Reference field of Q3
+    @(164.3500 mm, 76.5625 mm): Pad 4 [unconnected-(U5-NC-Pad4)] of U5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.3000 mm, 82.3400 mm): Reference field of C18
+    @(167.8100 mm, 82.1000 mm): Pad 2 [/CAM_1V5_EN] of R12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(167.3000 mm, 82.3400 mm): Reference field of C18
+    @(166.7900 mm, 82.1000 mm): Pad 1 [/CAM_2V8] of R12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.7000 mm, 79.4300 mm): Reference field of R24
+    @(149.1900 mm, 79.2000 mm): Pad 1 [/+3V3] of R23 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.7000 mm, 79.4300 mm): Reference field of R24
+    @(150.2100 mm, 79.2000 mm): Pad 2 [/IMU_SDA] of R23 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.7000 mm, 80.8300 mm): Reference field of R21
+    @(149.1900 mm, 80.6000 mm): Pad 1 [/+3V3] of R24 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.7000 mm, 80.8300 mm): Reference field of R21
+    @(150.2100 mm, 80.6000 mm): Pad 2 [/IMU_SCL] of R24 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.2000 mm, 80.8300 mm): Reference field of R8
+    @(147.7100 mm, 80.6000 mm): Pad 2 [/BOOT_N] of R7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.2000 mm, 79.4300 mm): Reference field of R7
+    @(146.7200 mm, 79.2000 mm): Pad 1 [/ESP_EN] of C10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.2000 mm, 79.4300 mm): Reference field of R7
+    @(147.6800 mm, 79.2000 mm): Pad 2 [/GND] of C10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.2000 mm, 80.8300 mm): Reference field of R8
+    @(146.6900 mm, 80.6000 mm): Pad 1 [/+3V3] of R7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.2000 mm, 82.2300 mm): Reference field of R20
+    @(147.7100 mm, 82.0000 mm): Pad 2 [/RF_UFL] of R8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.7000 mm, 82.2300 mm): Reference field of R22
+    @(149.1900 mm, 82.0000 mm): Pad 1 [/VSYS] of R21 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.7000 mm, 82.2300 mm): Reference field of R22
+    @(150.2100 mm, 82.0000 mm): Pad 2 [/LED_AIM_A] of R21 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(147.2000 mm, 82.2300 mm): Reference field of R20
+    @(146.6900 mm, 82.0000 mm): Pad 1 [/RF_ANT] of R8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.5000 mm, 76.6300 mm): Reference field of R14
+    @(169.9900 mm, 76.4000 mm): Pad 1 [/CAM_2V8] of R13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.5000 mm, 76.6300 mm): Reference field of R14
+    @(171.0100 mm, 76.4000 mm): Pad 2 [/CAM_SDA] of R13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.5000 mm, 80.8400 mm): Reference field of C13
+    @(171.0100 mm, 80.6000 mm): Pad 2 [/CAM_XCLK] of R16 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.3000 mm, 81.0300 mm): Reference field of R9
+    @(151.8000 mm, 80.0000 mm): Pad 1 [/BTN_RAW] of SW1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.7000 mm, 81.0300 mm): Reference field of R25
+    @(155.2000 mm, 80.0000 mm): Pad 2 [/GND] of SW1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(155.6000 mm, 81.9000 mm): Reference field of J3
+    @(155.2100 mm, 82.2000 mm): Pad 2 [/BTN_CAP] of R25 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.7000 mm, 82.4300 mm): Reference field of R10
+    @(155.2100 mm, 82.2000 mm): Pad 2 [/BTN_CAP] of R25 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(154.7000 mm, 82.4300 mm): Reference field of R10
+    @(154.1900 mm, 82.2000 mm): Pad 1 [/BTN_RAW] of R25 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.3000 mm, 82.4400 mm): Reference field of C11
+    @(151.7900 mm, 82.2000 mm): Pad 1 [/+3V3] of R9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.3000 mm, 82.4400 mm): Reference field of C11
+    @(152.8100 mm, 82.2000 mm): Pad 2 [/BTN_RAW] of R9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6000 mm, 80.8300 mm): Reference field of R4
+    @(136.0900 mm, 80.6000 mm): Pad 1 [/CHG_PROG] of R3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6000 mm, 80.8300 mm): Reference field of R4
+    @(137.1100 mm, 80.6000 mm): Pad 2 [/GND] of R3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6000 mm, 82.2300 mm): Reference field of R19
+    @(136.0900 mm, 82.0000 mm): Pad 1 [/VBUS] of R4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6000 mm, 82.2300 mm): Reference field of R19
+    @(137.1100 mm, 82.0000 mm): Pad 2 [/CHG_LED_A] of R4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.7000 mm, 81.8700 mm): Reference field of C14
+    @(132.9250 mm, 81.5000 mm): Pad 1 [/CAM_2V8] of C12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.2000 mm, 79.2700 mm): Reference field of C1
+    @(129.4125 mm, 78.8000 mm): Pad 1 [/CHG_N] of D3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.2000 mm, 79.2700 mm): Reference field of C1
+    @(130.9875 mm, 78.8000 mm): Pad 2 [/CHG_LED_A] of D3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.7000 mm, 80.0700 mm): Reference field of C12
+    @(132.9250 mm, 79.8000 mm): Pad 1 [/+3V3] of C6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.7000 mm, 80.0700 mm): Reference field of C12
+    @(134.4750 mm, 79.8000 mm): Pad 2 [/GND] of C6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.7000 mm, 81.8700 mm): Reference field of C14
+    @(134.4750 mm, 81.5000 mm): Pad 2 [/GND] of C12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6000 mm, 79.4300 mm): Reference field of R3
+    @(136.1200 mm, 79.2000 mm): Pad 1 [/+3V3] of C8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6000 mm, 79.4300 mm): Reference field of R3
+    @(137.0800 mm, 79.2000 mm): Pad 2 [/GND] of C8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6000 mm, 78.0400 mm): Reference field of C8
+    @(136.1200 mm, 77.8000 mm): Pad 1 [/+3V3] of C7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6000 mm, 78.0400 mm): Reference field of C8
+    @(137.0800 mm, 77.8000 mm): Pad 2 [/GND] of C7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6000 mm, 76.6400 mm): Reference field of C7
+    @(137.0800 mm, 76.4000 mm): Pad 2 [/GND] of C5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.6000 mm, 76.6400 mm): Reference field of C7
+    @(136.1200 mm, 76.4000 mm): Pad 1 [/+3V3] of C5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.1200 mm, 80.0000 mm): Reference field of U4
+    @(146.6900 mm, 80.6000 mm): Pad 1 [/+3V3] of R7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.3000 mm, 79.4300 mm): Reference field of R17
+    @(115.8100 mm, 79.2000 mm): Pad 2 [/GND] of R5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.3000 mm, 78.0300 mm): Reference field of R5
+    @(115.8100 mm, 77.8000 mm): Pad 2 [/GND] of R2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(116.1000 mm, 77.7000 mm): Reference field of U2
+    @(115.8100 mm, 77.8000 mm): Pad 2 [/GND] of R2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.2000 mm, 81.1700 mm): Reference field of C2
+    @(129.4250 mm, 80.7000 mm): Pad 1 [/VBUS] of C1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.2000 mm, 81.1700 mm): Reference field of C2
+    @(130.9750 mm, 80.7000 mm): Pad 2 [/GND] of C1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.3000 mm, 80.8300 mm): Reference field of R18
+    @(115.8100 mm, 80.6000 mm): Pad 2 [/DW_VCC] of R17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.9500 mm, 80.0000 mm): Reference field of Q2
+    @(119.4500 mm, 81.0625 mm): Pad 4 [unconnected-(U7-TD-Pad4)] of U7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(119.9500 mm, 80.0000 mm): Reference field of Q2
+    @(119.4500 mm, 78.8375 mm): Pad 3 [/VBAT] of U2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(124.0000 mm, 77.7000 mm): Reference field of Q1
+    @(123.3750 mm, 77.1375 mm): Pad 5 [/DW_OC] of Q2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(124.0000 mm, 82.2000 mm): Reference field of U3
+    @(123.3750 mm, 82.8625 mm): Pad 4 [/DW_OD] of Q2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.3000 mm, 79.4300 mm): Reference field of R17
+    @(114.7900 mm, 79.2000 mm): Pad 1 [/VBUS] of R5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.3000 mm, 80.8300 mm): Reference field of R18
+    @(114.7900 mm, 80.6000 mm): Pad 1 [/VBAT] of R17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.3000 mm, 78.0300 mm): Reference field of R5
+    @(114.7900 mm, 77.8000 mm): Pad 1 [/CC2] of R2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.3000 mm, 76.6300 mm): Reference field of R2
+    @(115.8100 mm, 76.4000 mm): Pad 2 [/GND] of R1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.3000 mm, 76.6300 mm): Reference field of R2
+    @(114.7900 mm, 76.4000 mm): Pad 1 [/CC1] of R1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.3000 mm, 82.2400 mm): Reference field of C16
+    @(114.7900 mm, 82.0000 mm): Pad 1 [/DW_CS] of R18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.3000 mm, 82.2400 mm): Reference field of C16
+    @(115.8100 mm, 82.0000 mm): Pad 2 [/GND] of R18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(116.1000 mm, 82.2000 mm): Reference field of U7
+    @(115.8100 mm, 82.0000 mm): Pad 2 [/GND] of R18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.7000 mm, 76.6700 mm): Reference field of C4
+    @(132.9250 mm, 76.4000 mm): Pad 1 [/VSYS] of C3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.7000 mm, 76.6700 mm): Reference field of C4
+    @(134.4750 mm, 76.4000 mm): Pad 2 [/GND] of C3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.7000 mm, 78.3700 mm): Reference field of C6
+    @(132.9250 mm, 78.1000 mm): Pad 1 [/+3V3] of C4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(133.7000 mm, 78.3700 mm): Reference field of C6
+    @(134.4750 mm, 78.1000 mm): Pad 2 [/GND] of C4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.2000 mm, 77.3700 mm): Reference field of D3
+    @(129.1500 mm, 76.7000 mm): Pad 1 [/VSYS] of D2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.2000 mm, 77.3700 mm): Reference field of D3
+    @(131.2500 mm, 76.7000 mm): Pad 2 [/VBUS] of D2 on F.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(127.5000 mm, 78.5520 mm): Reference field of TP5
+    @(125.0000 mm, 78.5520 mm): Reference field of TP2
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.0000 mm, 77.5000 mm): Circle of TP1 on B.Silkscreen
+    @(125.0000 mm, 78.5520 mm): Reference field of TP2
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(127.5000 mm, 81.0520 mm): Reference field of TP6
+    @(127.5000 mm, 80.0000 mm): Circle of TP5 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(125.0000 mm, 81.0520 mm): Reference field of TP3
+    @(125.0000 mm, 80.0000 mm): Circle of TP2 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: configuration des contraintes de la sérigraphie; warning
+    @(127.5000 mm, 78.5520 mm): Reference field of TP5
+    @(127.5000 mm, 77.5000 mm): Circle of TP4 on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(125.0000 mm, 78.5520 mm): Reference field of TP2
+    @(125.0000 mm, 77.5000 mm): Pad 1 [/+3V3] of TP1 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(127.5000 mm, 81.0520 mm): Reference field of TP6
+    @(127.5000 mm, 80.0000 mm): Pad 1 [/UART_RX] of TP5 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(125.0000 mm, 81.0520 mm): Reference field of TP3
+    @(125.0000 mm, 80.0000 mm): Pad 1 [/BOOT_N] of TP2 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(127.5000 mm, 78.5520 mm): Reference field of TP5
+    @(127.5000 mm, 77.5000 mm): Pad 1 [/UART_TX] of TP4 on B.Cu
 
-** Found 176 unconnected pads **
+** Found 179 unconnected pads **
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(112.0900 mm, 76.4000 mm): Pad 1 [/+3V3] of R24 on F.Cu
-    @(122.0000 mm, 77.5000 mm): Pad 1 [/+3V3] of TP1 on B.Cu
+    @(125.0000 mm, 77.5000 mm): Pad 1 [/+3V3] of TP1 on B.Cu
+    @(125.4500 mm, 81.0625 mm): Pad 5 [/+3V3] of U3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(122.4500 mm, 81.0625 mm): Pad 5 [/+3V3] of U3 on F.Cu
-    @(122.0000 mm, 77.5000 mm): Pad 1 [/+3V3] of TP1 on B.Cu
+    @(132.9250 mm, 79.8000 mm): Pad 1 [/+3V3] of C6 on F.Cu
+    @(132.9250 mm, 78.1000 mm): Pad 1 [/+3V3] of C4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(129.7250 mm, 78.1000 mm): Pad 1 [/+3V3] of C4 on F.Cu
-    @(132.9200 mm, 77.8000 mm): Pad 1 [/+3V3] of C7 on F.Cu
+    @(132.9250 mm, 79.8000 mm): Pad 1 [/+3V3] of C6 on F.Cu
+    @(125.4500 mm, 81.0625 mm): Pad 5 [/+3V3] of U3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(129.7250 mm, 79.8000 mm): Pad 1 [/+3V3] of C6 on F.Cu
-    @(129.7250 mm, 78.1000 mm): Pad 1 [/+3V3] of C4 on F.Cu
+    @(136.1200 mm, 76.4000 mm): Pad 1 [/+3V3] of C5 on F.Cu
+    @(136.1200 mm, 77.8000 mm): Pad 1 [/+3V3] of C7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(129.7250 mm, 79.8000 mm): Pad 1 [/+3V3] of C6 on F.Cu
-    @(122.4500 mm, 81.0625 mm): Pad 5 [/+3V3] of U3 on F.Cu
+    @(136.1200 mm, 77.8000 mm): Pad 1 [/+3V3] of C7 on F.Cu
+    @(136.1200 mm, 79.2000 mm): Pad 1 [/+3V3] of C8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(132.9200 mm, 76.4000 mm): Pad 1 [/+3V3] of C5 on F.Cu
-    @(132.9200 mm, 77.8000 mm): Pad 1 [/+3V3] of C7 on F.Cu
+    @(136.1200 mm, 77.8000 mm): Pad 1 [/+3V3] of C7 on F.Cu
+    @(132.9250 mm, 78.1000 mm): Pad 1 [/+3V3] of C4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(132.9200 mm, 77.8000 mm): Pad 1 [/+3V3] of C7 on F.Cu
-    @(132.9200 mm, 79.2000 mm): Pad 1 [/+3V3] of C8 on F.Cu
+    @(138.6375 mm, 79.4000 mm): Pad 20 [/+3V3] of U4 on F.Cu
+    @(136.1200 mm, 79.2000 mm): Pad 1 [/+3V3] of C8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(132.9200 mm, 79.2000 mm): Pad 1 [/+3V3] of C8 on F.Cu
-    @(135.3375 mm, 79.4000 mm): Pad 20 [/+3V3] of U4 on F.Cu
+    @(143.7000 mm, 76.7375 mm): Pad 3 [/+3V3] of U4 on F.Cu
+    @(138.6375 mm, 79.4000 mm): Pad 20 [/+3V3] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(135.3375 mm, 79.4000 mm): Pad 20 [/+3V3] of U4 on F.Cu
-    @(140.4000 mm, 76.7375 mm): Pad 3 [/+3V3] of U4 on F.Cu
+    @(144.1000 mm, 76.7375 mm): Pad 2 [/+3V3] of U4 on F.Cu
+    @(143.7000 mm, 76.7375 mm): Pad 3 [/+3V3] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(140.4000 mm, 76.7375 mm): Pad 3 [/+3V3] of U4 on F.Cu
-    @(140.8000 mm, 76.7375 mm): Pad 2 [/+3V3] of U4 on F.Cu
+    @(145.1625 mm, 77.4000 mm): Pad 56 [/+3V3] of U4 on F.Cu
+    @(144.1000 mm, 76.7375 mm): Pad 2 [/+3V3] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(140.8000 mm, 76.7375 mm): Pad 2 [/+3V3] of U4 on F.Cu
-    @(141.8625 mm, 77.4000 mm): Pad 56 [/+3V3] of U4 on F.Cu
+    @(145.1625 mm, 77.8000 mm): Pad 55 [/+3V3] of U4 on F.Cu
+    @(145.1625 mm, 77.4000 mm): Pad 56 [/+3V3] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(141.8625 mm, 77.8000 mm): Pad 55 [/+3V3] of U4 on F.Cu
-    @(141.8625 mm, 77.4000 mm): Pad 56 [/+3V3] of U4 on F.Cu
+    @(145.1625 mm, 77.8000 mm): Pad 55 [/+3V3] of U4 on F.Cu
+    @(146.6900 mm, 77.8000 mm): Pad 1 [/+3V3] of R6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(141.8625 mm, 77.8000 mm): Pad 55 [/+3V3] of U4 on F.Cu
-    @(143.3900 mm, 77.8000 mm): Pad 1 [/+3V3] of R6 on F.Cu
+    @(145.1625 mm, 81.4000 mm): Pad 46 [/+3V3] of U4 on F.Cu
+    @(146.6900 mm, 80.6000 mm): Pad 1 [/+3V3] of R7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(141.8625 mm, 81.4000 mm): Pad 46 [/+3V3] of U4 on F.Cu
-    @(143.3900 mm, 83.4000 mm): Pad 1 [/+3V3] of R9 on F.Cu
+    @(146.7200 mm, 76.4000 mm): Pad 1 [/+3V3] of C9 on F.Cu
+    @(146.6900 mm, 77.8000 mm): Pad 1 [/+3V3] of R6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(143.3900 mm, 80.6000 mm): Pad 1 [/+3V3] of R7 on F.Cu
-    @(141.8625 mm, 81.4000 mm): Pad 46 [/+3V3] of U4 on F.Cu
+    @(149.1900 mm, 79.2000 mm): Pad 1 [/+3V3] of R23 on F.Cu
+    @(149.1900 mm, 80.6000 mm): Pad 1 [/+3V3] of R24 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(143.3900 mm, 80.6000 mm): Pad 1 [/+3V3] of R7 on F.Cu
-    @(143.3900 mm, 77.8000 mm): Pad 1 [/+3V3] of R6 on F.Cu
+    @(149.1900 mm, 80.6000 mm): Pad 1 [/+3V3] of R24 on F.Cu
+    @(146.6900 mm, 80.6000 mm): Pad 1 [/+3V3] of R7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(143.3900 mm, 83.4000 mm): Pad 1 [/+3V3] of R9 on F.Cu
-    @(145.7900 mm, 83.4000 mm): Pad 1 [/+3V3] of R23 on F.Cu
+    @(149.2200 mm, 77.8000 mm): Pad 1 [/+3V3] of C19 on F.Cu
+    @(149.1900 mm, 79.2000 mm): Pad 1 [/+3V3] of R23 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(143.4200 mm, 76.4000 mm): Pad 1 [/+3V3] of C9 on F.Cu
-    @(143.3900 mm, 77.8000 mm): Pad 1 [/+3V3] of R6 on F.Cu
+    @(149.2200 mm, 77.8000 mm): Pad 1 [/+3V3] of C19 on F.Cu
+    @(146.6900 mm, 77.8000 mm): Pad 1 [/+3V3] of R6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(145.8200 mm, 82.0000 mm): Pad 1 [/+3V3] of C19 on F.Cu
-    @(145.7900 mm, 83.4000 mm): Pad 1 [/+3V3] of R23 on F.Cu
+    @(151.7900 mm, 82.2000 mm): Pad 1 [/+3V3] of R9 on F.Cu
+    @(149.1900 mm, 80.6000 mm): Pad 1 [/+3V3] of R24 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(145.8200 mm, 82.0000 mm): Pad 1 [/+3V3] of C19 on F.Cu
-    @(154.4000 mm, 78.4125 mm): Pad 5 [/+3V3] of U8 on F.Cu
+    @(158.3000 mm, 78.4125 mm): Pad 5 [/+3V3] of U8 on F.Cu
+    @(160.0625 mm, 78.1500 mm): Pad 8 [/+3V3] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(154.4000 mm, 78.4125 mm): Pad 5 [/+3V3] of U8 on F.Cu
-    @(156.1625 mm, 78.1500 mm): Pad 8 [/+3V3] of U8 on F.Cu
+    @(158.3000 mm, 78.4125 mm): Pad 5 [/+3V3] of U8 on F.Cu
+    @(151.7900 mm, 82.2000 mm): Pad 1 [/+3V3] of R9 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(156.1625 mm, 78.1500 mm): Pad 8 [/+3V3] of U8 on F.Cu
-    @(155.4000 mm, 76.3875 mm): Pad 12 [/+3V3] of U8 on F.Cu
+    @(160.0625 mm, 78.1500 mm): Pad 8 [/+3V3] of U8 on F.Cu
+    @(159.3000 mm, 76.3875 mm): Pad 12 [/+3V3] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(102.8750 mm, 84.3200 mm): PTH pad SH [/GND] of J1
@@ -737,215 +881,227 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107.0550 mm, 84.3200 mm): PTH pad SH [/GND] of J1
-    @(107.6800 mm, 83.2000 mm): Pad B1 [/GND] of J1 on F.Cu
+    @(107.6800 mm, 83.2000 mm): Pad A12 [/GND] of J1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(110.0625 mm, 80.0000 mm): Pad 2 [/GND] of U1 on F.Cu
-    @(110.9100 mm, 76.4000 mm): Pad 2 [/GND] of R1 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(110.0625 mm, 80.0000 mm): Pad 2 [/GND] of U1 on F.Cu
-    @(110.9100 mm, 83.6000 mm): Pad 2 [/GND] of R2 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(110.9100 mm, 76.4000 mm): Pad 2 [/GND] of R1 on F.Cu
     @(107.6800 mm, 76.8000 mm): Pad A1 [/GND] of J1 on F.Cu
+    @(113.2000 mm, 77.4000 mm): Pad 2 [/GND] of SW2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(110.9100 mm, 83.6000 mm): Pad 2 [/GND] of R2 on F.Cu
-    @(107.6800 mm, 83.2000 mm): Pad B1 [/GND] of J1 on F.Cu
+    @(110.3625 mm, 82.0000 mm): Pad 2 [/GND] of U1 on F.Cu
+    @(107.6800 mm, 83.2000 mm): Pad A12 [/GND] of J1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(115.5000 mm, 78.8375 mm): Pad 2 [/GND] of U2 on F.Cu
-    @(119.1750 mm, 77.1375 mm): Pad 7 [/GND] of Q2 on F.Cu
+    @(113.2000 mm, 77.4000 mm): Pad 2 [/GND] of SW2 on F.Cu
+    @(115.8100 mm, 77.8000 mm): Pad 2 [/GND] of R2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(115.5000 mm, 78.8375 mm): Pad 2 [/GND] of U2 on F.Cu
-    @(110.9100 mm, 76.4000 mm): Pad 2 [/GND] of R1 on F.Cu
+    @(113.2000 mm, 77.4000 mm): Pad 2 [/GND] of SW2 on F.Cu
+    @(110.3625 mm, 82.0000 mm): Pad 2 [/GND] of U1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(119.1750 mm, 77.1375 mm): Pad 7 [/GND] of Q2 on F.Cu
-    @(119.8250 mm, 77.1375 mm): Pad 6 [/GND] of Q2 on F.Cu
+    @(115.8100 mm, 77.8000 mm): Pad 2 [/GND] of R2 on F.Cu
+    @(115.8100 mm, 76.4000 mm): Pad 2 [/GND] of R1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(119.8250 mm, 77.1375 mm): Pad 6 [/GND] of Q2 on F.Cu
-    @(124.5000 mm, 82.5000 mm): Pad 1 [/GND] of TP6 on B.Cu
+    @(115.8100 mm, 77.8000 mm): Pad 2 [/GND] of R2 on F.Cu
+    @(115.8100 mm, 79.2000 mm): Pad 2 [/GND] of R5 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(123.4000 mm, 83.3375 mm): Pad 2 [/GND] of U3 on F.Cu
-    @(124.5000 mm, 82.5000 mm): Pad 1 [/GND] of TP6 on B.Cu
+    @(115.8100 mm, 79.2000 mm): Pad 2 [/GND] of R5 on F.Cu
+    @(118.5000 mm, 78.8375 mm): Pad 2 [/GND] of U2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(124.5000 mm, 82.5000 mm): Pad 1 [/GND] of TP6 on B.Cu
-    @(127.8750 mm, 82.6000 mm): Pad 2 [/GND] of C2 on F.Cu
+    @(115.8100 mm, 79.2000 mm): Pad 2 [/GND] of R5 on F.Cu
+    @(115.8100 mm, 82.0000 mm): Pad 2 [/GND] of R18 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(127.8750 mm, 82.6000 mm): Pad 2 [/GND] of C2 on F.Cu
-    @(127.8750 mm, 80.7000 mm): Pad 2 [/GND] of C1 on F.Cu
+    @(118.5000 mm, 78.8375 mm): Pad 2 [/GND] of U2 on F.Cu
+    @(122.0750 mm, 77.1375 mm): Pad 7 [/GND] of Q2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(131.2750 mm, 76.4000 mm): Pad 2 [/GND] of C3 on F.Cu
-    @(131.2750 mm, 78.1000 mm): Pad 2 [/GND] of C4 on F.Cu
+    @(122.0750 mm, 77.1375 mm): Pad 7 [/GND] of Q2 on F.Cu
+    @(122.7250 mm, 77.1375 mm): Pad 6 [/GND] of Q2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(131.2750 mm, 78.1000 mm): Pad 2 [/GND] of C4 on F.Cu
-    @(131.2750 mm, 79.8000 mm): Pad 2 [/GND] of C6 on F.Cu
+    @(122.7250 mm, 77.1375 mm): Pad 6 [/GND] of Q2 on F.Cu
+    @(127.5000 mm, 82.5000 mm): Pad 1 [/GND] of TP6 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(131.2750 mm, 81.5000 mm): Pad 2 [/GND] of C12 on F.Cu
-    @(131.2750 mm, 79.8000 mm): Pad 2 [/GND] of C6 on F.Cu
+    @(126.4000 mm, 83.3375 mm): Pad 2 [/GND] of U3 on F.Cu
+    @(127.5000 mm, 82.5000 mm): Pad 1 [/GND] of TP6 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(131.2750 mm, 81.5000 mm): Pad 2 [/GND] of C12 on F.Cu
-    @(131.2750 mm, 83.3000 mm): Pad 2 [/GND] of C14 on F.Cu
+    @(130.9750 mm, 82.6000 mm): Pad 2 [/GND] of C2 on F.Cu
+    @(130.9750 mm, 80.7000 mm): Pad 2 [/GND] of C1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(131.2750 mm, 81.5000 mm): Pad 2 [/GND] of C12 on F.Cu
-    @(133.9100 mm, 82.0000 mm): Pad 2 [/GND] of R18 on F.Cu
+    @(130.9750 mm, 82.6000 mm): Pad 2 [/GND] of C2 on F.Cu
+    @(127.5000 mm, 82.5000 mm): Pad 1 [/GND] of TP6 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(131.2750 mm, 83.3000 mm): Pad 2 [/GND] of C14 on F.Cu
-    @(127.8750 mm, 82.6000 mm): Pad 2 [/GND] of C2 on F.Cu
+    @(130.9750 mm, 82.6000 mm): Pad 2 [/GND] of C2 on F.Cu
+    @(134.4750 mm, 83.3000 mm): Pad 2 [/GND] of C14 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(133.8800 mm, 76.4000 mm): Pad 2 [/GND] of C5 on F.Cu
-    @(133.8800 mm, 77.8000 mm): Pad 2 [/GND] of C7 on F.Cu
+    @(134.4750 mm, 76.4000 mm): Pad 2 [/GND] of C3 on F.Cu
+    @(134.4750 mm, 78.1000 mm): Pad 2 [/GND] of C4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(133.8800 mm, 76.4000 mm): Pad 2 [/GND] of C5 on F.Cu
-    @(131.2750 mm, 76.4000 mm): Pad 2 [/GND] of C3 on F.Cu
+    @(134.4750 mm, 76.4000 mm): Pad 2 [/GND] of C3 on F.Cu
+    @(137.0800 mm, 76.4000 mm): Pad 2 [/GND] of C5 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(133.8800 mm, 79.2000 mm): Pad 2 [/GND] of C8 on F.Cu
-    @(133.8800 mm, 77.8000 mm): Pad 2 [/GND] of C7 on F.Cu
+    @(134.4750 mm, 78.1000 mm): Pad 2 [/GND] of C4 on F.Cu
+    @(134.4750 mm, 79.8000 mm): Pad 2 [/GND] of C6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(138.6000 mm, 80.0000 mm): Pad 57 [/GND] of U4 on F.Cu
-    @(133.8800 mm, 79.2000 mm): Pad 2 [/GND] of C8 on F.Cu
+    @(134.4750 mm, 81.5000 mm): Pad 2 [/GND] of C12 on F.Cu
+    @(134.4750 mm, 79.8000 mm): Pad 2 [/GND] of C6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(138.6000 mm, 80.0000 mm): Pad 57 [/GND] of U4 on F.Cu
-    @(144.3800 mm, 79.2000 mm): Pad 2 [/GND] of C10 on F.Cu
+    @(134.4750 mm, 81.5000 mm): Pad 2 [/GND] of C12 on F.Cu
+    @(134.4750 mm, 83.3000 mm): Pad 2 [/GND] of C14 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(146.7800 mm, 77.8000 mm): Pad 2 [/GND] of C11 on F.Cu
-    @(146.8100 mm, 79.2000 mm): Pad 2 [/GND] of R20 on F.Cu
+    @(137.0800 mm, 77.8000 mm): Pad 2 [/GND] of C7 on F.Cu
+    @(137.0800 mm, 76.4000 mm): Pad 2 [/GND] of C5 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(146.7800 mm, 77.8000 mm): Pad 2 [/GND] of C11 on F.Cu
-    @(144.3800 mm, 76.4000 mm): Pad 2 [/GND] of C9 on F.Cu
+    @(137.0800 mm, 79.2000 mm): Pad 2 [/GND] of C8 on F.Cu
+    @(137.0800 mm, 77.8000 mm): Pad 2 [/GND] of C7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(146.7800 mm, 82.0000 mm): Pad 2 [/GND] of C19 on F.Cu
-    @(146.7800 mm, 80.6000 mm): Pad 2 [/GND] of C17 on F.Cu
+    @(137.1100 mm, 80.6000 mm): Pad 2 [/GND] of R3 on F.Cu
+    @(137.0800 mm, 79.2000 mm): Pad 2 [/GND] of C8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(146.8100 mm, 79.2000 mm): Pad 2 [/GND] of R20 on F.Cu
-    @(146.7800 mm, 80.6000 mm): Pad 2 [/GND] of C17 on F.Cu
+    @(141.9000 mm, 80.0000 mm): Pad 57 [/GND] of U4 on F.Cu
+    @(137.1100 mm, 80.6000 mm): Pad 2 [/GND] of R3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(146.8100 mm, 79.2000 mm): Pad 2 [/GND] of R20 on F.Cu
-    @(144.3800 mm, 79.2000 mm): Pad 2 [/GND] of C10 on F.Cu
+    @(141.9000 mm, 80.0000 mm): Pad 57 [/GND] of U4 on F.Cu
+    @(147.6800 mm, 79.2000 mm): Pad 2 [/GND] of C10 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(148.7250 mm, 81.9000 mm): Pad 2 [/GND] of J3 on F.Cu
-    @(146.7800 mm, 82.0000 mm): Pad 2 [/GND] of C19 on F.Cu
+    @(147.6800 mm, 79.2000 mm): Pad 2 [/GND] of C10 on F.Cu
+    @(147.6800 mm, 76.4000 mm): Pad 2 [/GND] of C9 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(148.7250 mm, 81.9000 mm): Pad 2 [/GND] of J3 on F.Cu
-    @(151.6750 mm, 81.9000 mm): Pad 2 [/GND] of J3 on F.Cu
+    @(147.6800 mm, 79.2000 mm): Pad 2 [/GND] of C10 on F.Cu
+    @(147.7100 mm, 83.4000 mm): Pad 2 [/GND] of R20 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(151.9000 mm, 77.4000 mm): Pad 2 [/GND] of SW1 on F.Cu
-    @(153.6375 mm, 77.6500 mm): Pad 3 [/GND] of U8 on F.Cu
+    @(150.1800 mm, 76.4000 mm): Pad 2 [/GND] of C17 on F.Cu
+    @(150.1800 mm, 77.8000 mm): Pad 2 [/GND] of C19 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(151.9000 mm, 77.4000 mm): Pad 2 [/GND] of SW1 on F.Cu
-    @(151.6750 mm, 81.9000 mm): Pad 2 [/GND] of J3 on F.Cu
+    @(150.1800 mm, 76.4000 mm): Pad 2 [/GND] of C17 on F.Cu
+    @(147.6800 mm, 76.4000 mm): Pad 2 [/GND] of C9 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(153.6375 mm, 77.1500 mm): Pad 2 [/GND] of U8 on F.Cu
-    @(153.6375 mm, 76.6500 mm): Pad 1 [/GND] of U8 on F.Cu
+    @(150.2100 mm, 83.4000 mm): Pad 2 [/GND] of R22 on F.Cu
+    @(147.7100 mm, 83.4000 mm): Pad 2 [/GND] of R20 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(153.6375 mm, 77.6500 mm): Pad 3 [/GND] of U8 on F.Cu
-    @(153.6375 mm, 77.1500 mm): Pad 2 [/GND] of U8 on F.Cu
+    @(152.7125 mm, 76.5000 mm): Pad 1 [/GND] of D1 on F.Cu
+    @(150.1800 mm, 76.4000 mm): Pad 2 [/GND] of C17 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(153.9625 mm, 83.2500 mm): Pad 2 [/GND] of Q3 on F.Cu
-    @(151.6750 mm, 81.9000 mm): Pad 2 [/GND] of J3 on F.Cu
+    @(152.7800 mm, 83.6000 mm): Pad 2 [/GND] of C11 on F.Cu
+    @(150.2100 mm, 83.4000 mm): Pad 2 [/GND] of R22 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(154.9000 mm, 78.4125 mm): Pad 6 [/GND] of U8 on F.Cu
-    @(155.4000 mm, 78.4125 mm): Pad 7 [/GND] of U8 on F.Cu
+    @(155.2000 mm, 80.0000 mm): Pad 2 [/GND] of SW1 on F.Cu
+    @(157.3250 mm, 81.9000 mm): Pad 2 [/GND] of J3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(154.9000 mm, 78.4125 mm): Pad 6 [/GND] of U8 on F.Cu
-    @(153.6375 mm, 77.6500 mm): Pad 3 [/GND] of U8 on F.Cu
+    @(155.2000 mm, 80.0000 mm): Pad 2 [/GND] of SW1 on F.Cu
+    @(157.5375 mm, 77.6500 mm): Pad 3 [/GND] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(155.4000 mm, 78.4125 mm): Pad 7 [/GND] of U8 on F.Cu
-    @(159.0000 mm, 78.8375 mm): Pad 2 [/GND] of U5 on F.Cu
+    @(155.2000 mm, 80.0000 mm): Pad 2 [/GND] of SW1 on F.Cu
+    @(152.7125 mm, 76.5000 mm): Pad 1 [/GND] of D1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(159.0000 mm, 78.8375 mm): Pad 2 [/GND] of U5 on F.Cu
-    @(162.5100 mm, 79.2000 mm): Pad 2 [/GND] of R5 on F.Cu
+    @(157.5375 mm, 76.6500 mm): Pad 1 [/GND] of U8 on F.Cu
+    @(157.5375 mm, 77.1500 mm): Pad 2 [/GND] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(159.0000 mm, 83.3375 mm): Pad 2 [/GND] of U6 on F.Cu
-    @(162.5100 mm, 82.0000 mm): Pad 2 [/GND] of R22 on F.Cu
+    @(157.5375 mm, 77.6500 mm): Pad 3 [/GND] of U8 on F.Cu
+    @(157.5375 mm, 77.1500 mm): Pad 2 [/GND] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(162.5100 mm, 76.4000 mm): Pad 2 [/GND] of R3 on F.Cu
-    @(164.0125 mm, 76.4000 mm): Pad 1 [/GND] of D1 on F.Cu
+    @(157.5375 mm, 77.6500 mm): Pad 3 [/GND] of U8 on F.Cu
+    @(158.8000 mm, 78.4125 mm): Pad 6 [/GND] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(162.5100 mm, 76.4000 mm): Pad 2 [/GND] of R3 on F.Cu
-    @(162.5100 mm, 79.2000 mm): Pad 2 [/GND] of R5 on F.Cu
+    @(159.3000 mm, 78.4125 mm): Pad 7 [/GND] of U8 on F.Cu
+    @(158.8000 mm, 78.4125 mm): Pad 6 [/GND] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(162.5100 mm, 82.0000 mm): Pad 2 [/GND] of R22 on F.Cu
-    @(162.5100 mm, 79.2000 mm): Pad 2 [/GND] of R5 on F.Cu
+    @(159.3000 mm, 78.4125 mm): Pad 7 [/GND] of U8 on F.Cu
+    @(163.4000 mm, 78.8375 mm): Pad 2 [/GND] of U5 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(164.0125 mm, 76.4000 mm): Pad 1 [/GND] of D1 on F.Cu
-    @(167.9800 mm, 76.3000 mm): Pad 2 [/GND] of C13 on F.Cu
+    @(160.2750 mm, 81.9000 mm): Pad 2 [/GND] of J3 on F.Cu
+    @(157.3250 mm, 81.9000 mm): Pad 2 [/GND] of J3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(167.9800 mm, 76.3000 mm): Pad 2 [/GND] of C13 on F.Cu
-    @(170.1800 mm, 76.3000 mm): Pad 2 [/GND] of C15 on F.Cu
+    @(163.4000 mm, 83.3375 mm): Pad 2 [/GND] of U6 on F.Cu
+    @(160.2750 mm, 81.9000 mm): Pad 2 [/GND] of J3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(167.9800 mm, 76.3000 mm): Pad 2 [/GND] of C13 on F.Cu
-    @(168.1500 mm, 78.5000 mm): Pad 2 [/GND] of J4 on F.Cu
+    @(167.7800 mm, 83.5000 mm): Pad 2 [/GND] of C18 on F.Cu
+    @(170.9800 mm, 83.4000 mm): Pad 2 [/GND] of C15 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(172.3800 mm, 76.3000 mm): Pad 2 [/GND] of C18 on F.Cu
-    @(170.1800 mm, 76.3000 mm): Pad 2 [/GND] of C15 on F.Cu
+    @(167.7800 mm, 83.5000 mm): Pad 2 [/GND] of C18 on F.Cu
+    @(163.4000 mm, 83.3375 mm): Pad 2 [/GND] of U6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(174.6100 mm, 76.3000 mm): Pad 2 [/GND] of R11 on F.Cu
-    @(172.3800 mm, 76.3000 mm): Pad 2 [/GND] of C18 on F.Cu
+    @(167.8100 mm, 80.7000 mm): Pad 2 [/GND] of R11 on F.Cu
+    @(168.2500 mm, 78.6375 mm): Pad 2 [/GND] of Q3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(174.6500 mm, 78.5000 mm): Pad 15 [/GND] of J4 on F.Cu
-    @(174.6100 mm, 76.3000 mm): Pad 2 [/GND] of R11 on F.Cu
+    @(167.8100 mm, 80.7000 mm): Pad 2 [/GND] of R11 on F.Cu
+    @(167.7800 mm, 83.5000 mm): Pad 2 [/GND] of C18 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(146.8100 mm, 76.4000 mm): Pad 2 [/LED_STAT_A] of R10 on F.Cu
-    @(165.5875 mm, 76.4000 mm): Pad 2 [/LED_STAT_A] of D1 on F.Cu
+    @(170.9800 mm, 82.0000 mm): Pad 2 [/GND] of C13 on F.Cu
+    @(170.9800 mm, 83.4000 mm): Pad 2 [/GND] of C15 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(138.4000 mm, 76.7375 mm): Pad 8 [/VBAT_ADC] of U4 on F.Cu
-    @(133.9100 mm, 83.4000 mm): Pad 2 [/VBAT_ADC] of R19 on F.Cu
+    @(176.7500 mm, 76.7000 mm): Pad 2 [/GND] of J4 on F.Cu
+    @(170.9800 mm, 82.0000 mm): Pad 2 [/GND] of C13 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(145.7900 mm, 79.2000 mm): Pad 1 [/VBAT_ADC] of R20 on F.Cu
-    @(138.4000 mm, 76.7375 mm): Pad 8 [/VBAT_ADC] of U4 on F.Cu
+    @(183.2500 mm, 76.7000 mm): Pad 15 [/GND] of J4 on F.Cu
+    @(176.7500 mm, 76.7000 mm): Pad 2 [/GND] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(145.8200 mm, 80.6000 mm): Pad 1 [/VBAT_ADC] of C17 on F.Cu
-    @(145.7900 mm, 79.2000 mm): Pad 1 [/VBAT_ADC] of R20 on F.Cu
+    @(151.8000 mm, 80.0000 mm): Pad 1 [/BTN_RAW] of SW1 on F.Cu
+    @(152.8100 mm, 82.2000 mm): Pad 2 [/BTN_RAW] of R9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(152.8100 mm, 82.2000 mm): Pad 2 [/BTN_RAW] of R9 on F.Cu
+    @(151.8200 mm, 83.6000 mm): Pad 1 [/BTN_RAW] of C11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(154.1900 mm, 82.2000 mm): Pad 1 [/BTN_RAW] of R25 on F.Cu
+    @(152.8100 mm, 82.2000 mm): Pad 2 [/BTN_RAW] of R9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.6375 mm, 81.0000 mm): Pad 24 [/LED_AIM_EN] of U4 on F.Cu
+    @(149.1900 mm, 83.4000 mm): Pad 1 [/LED_AIM_EN] of R22 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.1900 mm, 83.4000 mm): Pad 1 [/LED_AIM_EN] of R22 on F.Cu
+    @(166.3500 mm, 78.6375 mm): Pad 1 [/LED_AIM_EN] of Q3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.3000 mm, 76.7625 mm): Pad 3 [/LED_AIM_K] of Q3 on F.Cu
+    @(189.2500 mm, 80.0000 mm): Pad 2 [/LED_AIM_K] of J5 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107.6300 mm, 77.6000 mm): Pad A4 [/VBUS] of J1 on F.Cu
@@ -953,263 +1109,223 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107.6300 mm, 82.4000 mm): Pad A9 [/VBUS] of J1 on F.Cu
-    @(112.3375 mm, 80.0000 mm): Pad 5 [/VBUS] of U1 on F.Cu
+    @(112.6375 mm, 82.0000 mm): Pad 5 [/VBUS] of U1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(112.3375 mm, 80.0000 mm): Pad 5 [/VBUS] of U1 on F.Cu
-    @(116.4500 mm, 76.5625 mm): Pad 4 [/VBUS] of U2 on F.Cu
+    @(112.6375 mm, 82.0000 mm): Pad 5 [/VBUS] of U1 on F.Cu
+    @(114.7900 mm, 79.2000 mm): Pad 1 [/VBUS] of R5 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(116.4500 mm, 76.5625 mm): Pad 4 [/VBUS] of U2 on F.Cu
-    @(122.4500 mm, 78.6375 mm): Pad 1 [/VBUS] of Q1 on F.Cu
+    @(119.4500 mm, 76.5625 mm): Pad 4 [/VBUS] of U2 on F.Cu
+    @(114.7900 mm, 79.2000 mm): Pad 1 [/VBUS] of R5 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(122.4500 mm, 78.6375 mm): Pad 1 [/VBUS] of Q1 on F.Cu
-    @(126.3250 mm, 80.7000 mm): Pad 1 [/VBUS] of C1 on F.Cu
+    @(119.4500 mm, 76.5625 mm): Pad 4 [/VBUS] of U2 on F.Cu
+    @(125.4500 mm, 78.6375 mm): Pad 1 [/VBUS] of Q1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(126.3250 mm, 80.7000 mm): Pad 1 [/VBUS] of C1 on F.Cu
-    @(128.1500 mm, 76.7000 mm): Pad 2 [/VBUS] of D2 on F.Cu
+    @(125.4500 mm, 78.6375 mm): Pad 1 [/VBUS] of Q1 on F.Cu
+    @(129.4250 mm, 80.7000 mm): Pad 1 [/VBUS] of C1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(161.4900 mm, 77.8000 mm): Pad 1 [/VBUS] of R4 on F.Cu
-    @(128.1500 mm, 76.7000 mm): Pad 2 [/VBUS] of D2 on F.Cu
+    @(129.4250 mm, 80.7000 mm): Pad 1 [/VBUS] of C1 on F.Cu
+    @(131.2500 mm, 76.7000 mm): Pad 2 [/VBUS] of D2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(161.4900 mm, 79.2000 mm): Pad 1 [/VBUS] of R5 on F.Cu
-    @(161.4900 mm, 77.8000 mm): Pad 1 [/VBUS] of R4 on F.Cu
+    @(129.4250 mm, 80.7000 mm): Pad 1 [/VBUS] of C1 on F.Cu
+    @(136.0900 mm, 82.0000 mm): Pad 1 [/VBUS] of R4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(153.9625 mm, 81.3500 mm): Pad 1 [/LED_AIM_EN] of Q3 on F.Cu
-    @(135.3375 mm, 81.0000 mm): Pad 24 [/LED_AIM_EN] of U4 on F.Cu
+    @(130.9875 mm, 78.8000 mm): Pad 2 [/CHG_LED_A] of D3 on F.Cu
+    @(137.1100 mm, 82.0000 mm): Pad 2 [/CHG_LED_A] of R4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(161.4900 mm, 82.0000 mm): Pad 1 [/LED_AIM_EN] of R22 on F.Cu
-    @(153.9625 mm, 81.3500 mm): Pad 1 [/LED_AIM_EN] of Q3 on F.Cu
+    @(132.9250 mm, 83.3000 mm): Pad 1 [/CAM_1V5] of C14 on F.Cu
+    @(162.4500 mm, 81.0625 mm): Pad 5 [/CAM_1V5] of U6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(127.8875 mm, 78.8000 mm): Pad 2 [/CHG_LED_A] of D3 on F.Cu
-    @(162.5100 mm, 77.8000 mm): Pad 2 [/CHG_LED_A] of R4 on F.Cu
+    @(162.4500 mm, 81.0625 mm): Pad 5 [/CAM_1V5] of U6 on F.Cu
+    @(170.0200 mm, 83.4000 mm): Pad 1 [/CAM_1V5] of C15 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(144.4100 mm, 82.0000 mm): Pad 2 [/RF_UFL] of R8 on F.Cu
-    @(150.2000 mm, 83.4250 mm): Pad 1 [/RF_UFL] of J3 on F.Cu
+    @(170.0200 mm, 83.4000 mm): Pad 1 [/CAM_1V5] of C15 on F.Cu
+    @(180.7500 mm, 76.7000 mm): Pad 10 [/CAM_1V5] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(140.0000 mm, 76.7375 mm): Pad 4 [/ESP_EN] of U4 on F.Cu
-    @(143.4200 mm, 79.2000 mm): Pad 1 [/ESP_EN] of C10 on F.Cu
+    @(132.9250 mm, 81.5000 mm): Pad 1 [/CAM_2V8] of C12 on F.Cu
+    @(162.4500 mm, 83.3375 mm): Pad 1 [/CAM_2V8] of U6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(140.0000 mm, 76.7375 mm): Pad 4 [/ESP_EN] of U4 on F.Cu
-    @(122.0000 mm, 82.5000 mm): Pad 1 [/ESP_EN] of TP3 on B.Cu
+    @(162.4500 mm, 76.5625 mm): Pad 5 [/CAM_2V8] of U5 on F.Cu
+    @(162.4500 mm, 83.3375 mm): Pad 1 [/CAM_2V8] of U6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(143.4200 mm, 79.2000 mm): Pad 1 [/ESP_EN] of C10 on F.Cu
-    @(144.4100 mm, 77.8000 mm): Pad 2 [/ESP_EN] of R6 on F.Cu
+    @(162.4500 mm, 83.3375 mm): Pad 1 [/CAM_2V8] of U6 on F.Cu
+    @(166.7900 mm, 82.1000 mm): Pad 1 [/CAM_2V8] of R12 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(112.0900 mm, 83.6000 mm): Pad 1 [/VBAT] of R17 on F.Cu
-    @(115.8500 mm, 80.0000 mm): Pad 1 [/VBAT] of J2 on B.Cu
+    @(169.9900 mm, 76.4000 mm): Pad 1 [/CAM_2V8] of R13 on F.Cu
+    @(177.7500 mm, 76.7000 mm): Pad 4 [/CAM_2V8] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(116.4500 mm, 78.8375 mm): Pad 3 [/VBAT] of U2 on F.Cu
-    @(115.8500 mm, 80.0000 mm): Pad 1 [/VBAT] of J2 on B.Cu
+    @(169.9900 mm, 77.8000 mm): Pad 1 [/CAM_2V8] of R14 on F.Cu
+    @(169.9900 mm, 79.2000 mm): Pad 1 [/CAM_2V8] of R15 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(123.4000 mm, 76.7625 mm): Pad 3 [/VBAT] of Q1 on F.Cu
-    @(116.4500 mm, 78.8375 mm): Pad 3 [/VBAT] of U2 on F.Cu
+    @(169.9900 mm, 77.8000 mm): Pad 1 [/CAM_2V8] of R14 on F.Cu
+    @(169.9900 mm, 76.4000 mm): Pad 1 [/CAM_2V8] of R13 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(126.3250 mm, 82.6000 mm): Pad 1 [/VBAT] of C2 on F.Cu
-    @(123.4000 mm, 76.7625 mm): Pad 3 [/VBAT] of Q1 on F.Cu
+    @(169.9900 mm, 79.2000 mm): Pad 1 [/CAM_2V8] of R15 on F.Cu
+    @(170.0200 mm, 82.0000 mm): Pad 1 [/CAM_2V8] of C13 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(132.8900 mm, 83.4000 mm): Pad 1 [/VBAT] of R19 on F.Cu
-    @(126.3250 mm, 82.6000 mm): Pad 1 [/VBAT] of C2 on F.Cu
+    @(170.0200 mm, 82.0000 mm): Pad 1 [/CAM_2V8] of C13 on F.Cu
+    @(166.7900 mm, 82.1000 mm): Pad 1 [/CAM_2V8] of R12 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(115.5000 mm, 81.0625 mm): Pad 5 [/DW_VCC] of U7 on F.Cu
-    @(113.1100 mm, 83.6000 mm): Pad 2 [/DW_VCC] of R17 on F.Cu
+    @(177.7500 mm, 76.7000 mm): Pad 4 [/CAM_2V8] of J4 on F.Cu
+    @(181.2500 mm, 76.7000 mm): Pad 11 [/CAM_2V8] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(132.9200 mm, 80.6000 mm): Pad 1 [/DW_VCC] of C16 on F.Cu
-    @(115.5000 mm, 81.0625 mm): Pad 5 [/DW_VCC] of U7 on F.Cu
+    @(164.3500 mm, 83.3375 mm): Pad 3 [/CAM_1V5_EN] of U6 on F.Cu
+    @(166.8200 mm, 83.5000 mm): Pad 1 [/CAM_1V5_EN] of C18 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.8200 mm, 83.5000 mm): Pad 1 [/CAM_1V5_EN] of C18 on F.Cu
+    @(167.8100 mm, 82.1000 mm): Pad 2 [/CAM_1V5_EN] of R12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.7900 mm, 80.6000 mm): Pad 1 [/VBAT] of R17 on F.Cu
+    @(119.3500 mm, 80.0000 mm): Pad 1 [/VBAT] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.4500 mm, 78.8375 mm): Pad 3 [/VBAT] of U2 on F.Cu
+    @(119.3500 mm, 80.0000 mm): Pad 1 [/VBAT] of J2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.4000 mm, 76.7625 mm): Pad 3 [/VBAT] of Q1 on F.Cu
+    @(119.4500 mm, 78.8375 mm): Pad 3 [/VBAT] of U2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.4250 mm, 82.6000 mm): Pad 1 [/VBAT] of C2 on F.Cu
+    @(126.4000 mm, 76.7625 mm): Pad 3 [/VBAT] of Q1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.4250 mm, 82.6000 mm): Pad 1 [/VBAT] of C2 on F.Cu
+    @(136.0900 mm, 83.4000 mm): Pad 1 [/VBAT] of R19 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.8100 mm, 80.6000 mm): Pad 2 [/DW_VCC] of R17 on F.Cu
+    @(114.8200 mm, 83.4000 mm): Pad 1 [/DW_VCC] of C16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.5000 mm, 81.0625 mm): Pad 5 [/DW_VCC] of U7 on F.Cu
+    @(115.8100 mm, 80.6000 mm): Pad 2 [/DW_VCC] of R17 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(117.5500 mm, 78.8375 mm): Pad 1 [/CHG_N] of U2 on F.Cu
+    @(129.4125 mm, 78.8000 mm): Pad 1 [/CHG_N] of D3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(117.5500 mm, 76.5625 mm): Pad 5 [/CHG_PROG] of U2 on F.Cu
+    @(136.0900 mm, 80.6000 mm): Pad 1 [/CHG_PROG] of R3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.1625 mm, 81.0000 mm): Pad 47 [/IMU_SCL] of U4 on F.Cu
+    @(150.2100 mm, 80.6000 mm): Pad 2 [/IMU_SCL] of R24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.2100 mm, 80.6000 mm): Pad 2 [/IMU_SCL] of R24 on F.Cu
+    @(158.8000 mm, 76.3875 mm): Pad 13 [/IMU_SCL] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107.6300 mm, 78.7500 mm): Pad A5 [/CC1] of J1 on F.Cu
-    @(109.8900 mm, 76.4000 mm): Pad 1 [/CC1] of R1 on F.Cu
+    @(114.7900 mm, 76.4000 mm): Pad 1 [/CC1] of R1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(122.4500 mm, 83.3375 mm): Pad 1 [/VSYS] of U3 on F.Cu
-    @(124.3500 mm, 83.3375 mm): Pad 3 [/VSYS] of U3 on F.Cu
+    @(171.0100 mm, 79.2000 mm): Pad 2 [/CAM_AF_VDD] of R15 on F.Cu
+    @(176.2500 mm, 76.7000 mm): Pad 1 [/CAM_AF_VDD] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(124.3500 mm, 78.6375 mm): Pad 2 [/VSYS] of Q1 on F.Cu
-    @(124.3500 mm, 83.3375 mm): Pad 3 [/VSYS] of U3 on F.Cu
+    @(171.0100 mm, 76.4000 mm): Pad 2 [/CAM_SDA] of R13 on F.Cu
+    @(141.3000 mm, 76.7375 mm): Pad 9 [/CAM_SDA] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(126.0500 mm, 76.7000 mm): Pad 1 [/VSYS] of D2 on F.Cu
-    @(124.3500 mm, 78.6375 mm): Pad 2 [/VSYS] of Q1 on F.Cu
+    @(177.2500 mm, 76.7000 mm): Pad 3 [/CAM_SDA] of J4 on F.Cu
+    @(171.0100 mm, 76.4000 mm): Pad 2 [/CAM_SDA] of R13 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(129.7250 mm, 76.4000 mm): Pad 1 [/VSYS] of C3 on F.Cu
-    @(126.0500 mm, 76.7000 mm): Pad 1 [/VSYS] of D2 on F.Cu
+    @(140.9000 mm, 76.7375 mm): Pad 10 [/CAM_SCL] of U4 on F.Cu
+    @(171.0100 mm, 77.8000 mm): Pad 2 [/CAM_SCL] of R14 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(154.3900 mm, 79.8000 mm): Pad 1 [/VSYS] of R21 on F.Cu
-    @(158.0500 mm, 78.8375 mm): Pad 1 [/VSYS] of U5 on F.Cu
+    @(171.0100 mm, 77.8000 mm): Pad 2 [/CAM_SCL] of R14 on F.Cu
+    @(178.2500 mm, 76.7000 mm): Pad 5 [/CAM_SCL] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(154.3900 mm, 79.8000 mm): Pad 1 [/VSYS] of R21 on F.Cu
-    @(129.7250 mm, 76.4000 mm): Pad 1 [/VSYS] of C3 on F.Cu
+    @(140.5000 mm, 76.7375 mm): Pad 11 [/CAM_RESET_N] of U4 on F.Cu
+    @(178.7500 mm, 76.7000 mm): Pad 6 [/CAM_RESET_N] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(139.6000 mm, 76.7375 mm): Pad 5 [/BOOT_N] of U4 on F.Cu
-    @(122.0000 mm, 80.0000 mm): Pad 1 [/BOOT_N] of TP2 on B.Cu
+    @(140.1000 mm, 76.7375 mm): Pad 12 [/CAM_VSYNC] of U4 on F.Cu
+    @(179.2500 mm, 76.7000 mm): Pad 7 [/CAM_VSYNC] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(144.4100 mm, 80.6000 mm): Pad 2 [/BOOT_N] of R7 on F.Cu
-    @(139.6000 mm, 76.7375 mm): Pad 5 [/BOOT_N] of U4 on F.Cu
+    @(138.6375 mm, 79.8000 mm): Pad 21 [/CAM_PWDN] of U4 on F.Cu
+    @(179.7500 mm, 76.7000 mm): Pad 8 [/CAM_PWDN] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(139.2000 mm, 76.7375 mm): Pad 6 [/BTN_CAP] of U4 on F.Cu
-    @(145.8200 mm, 77.8000 mm): Pad 1 [/BTN_CAP] of C11 on F.Cu
+    @(138.6375 mm, 80.2000 mm): Pad 22 [/CAM_HREF] of U4 on F.Cu
+    @(180.2500 mm, 76.7000 mm): Pad 9 [/CAM_HREF] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(145.8200 mm, 77.8000 mm): Pad 1 [/BTN_CAP] of C11 on F.Cu
-    @(144.4100 mm, 83.4000 mm): Pad 2 [/BTN_CAP] of R9 on F.Cu
+    @(139.7000 mm, 76.7375 mm): Pad 13 [/CAM_D7] of U4 on F.Cu
+    @(181.7500 mm, 76.7000 mm): Pad 12 [/CAM_D7] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(148.5000 mm, 77.4000 mm): Pad 1 [/BTN_CAP] of SW1 on F.Cu
-    @(145.8200 mm, 77.8000 mm): Pad 1 [/BTN_CAP] of C11 on F.Cu
+    @(171.0100 mm, 80.6000 mm): Pad 2 [/CAM_XCLK] of R16 on F.Cu
+    @(182.2500 mm, 76.7000 mm): Pad 13 [/CAM_XCLK] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(171.4200 mm, 76.3000 mm): Pad 1 [/CAM_1V5_EN] of C18 on F.Cu
-    @(159.9500 mm, 83.3375 mm): Pad 3 [/CAM_1V5_EN] of U6 on F.Cu
+    @(138.6375 mm, 77.4000 mm): Pad 15 [/CAM_D6] of U4 on F.Cu
+    @(182.7500 mm, 76.7000 mm): Pad 14 [/CAM_D6] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(176.8100 mm, 76.3000 mm): Pad 2 [/CAM_1V5_EN] of R12 on F.Cu
-    @(171.4200 mm, 76.3000 mm): Pad 1 [/CAM_1V5_EN] of C18 on F.Cu
+    @(138.6375 mm, 77.8000 mm): Pad 16 [/CAM_D5] of U4 on F.Cu
+    @(183.7500 mm, 76.7000 mm): Pad 16 [/CAM_D5] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(114.5500 mm, 83.3375 mm): Pad 1 [/DW_OD] of U7 on F.Cu
-    @(120.4750 mm, 82.8625 mm): Pad 4 [/DW_OD] of Q2 on F.Cu
+    @(138.6375 mm, 78.2000 mm): Pad 17 [/CAM_PCLK] of U4 on F.Cu
+    @(184.2500 mm, 76.7000 mm): Pad 17 [/CAM_PCLK] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(115.5000 mm, 83.3375 mm): Pad 2 [/DW_CS] of U7 on F.Cu
-    @(132.8900 mm, 82.0000 mm): Pad 1 [/DW_CS] of R18 on F.Cu
+    @(138.6375 mm, 78.6000 mm): Pad 18 [/CAM_D4] of U4 on F.Cu
+    @(184.7500 mm, 76.7000 mm): Pad 18 [/CAM_D4] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(116.4500 mm, 83.3375 mm): Pad 3 [/DW_OC] of U7 on F.Cu
-    @(120.4750 mm, 77.1375 mm): Pad 5 [/DW_OC] of Q2 on F.Cu
+    @(138.6375 mm, 79.0000 mm): Pad 19 [/CAM_D0] of U4 on F.Cu
+    @(185.2500 mm, 76.7000 mm): Pad 19 [/CAM_D0] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(114.1500 mm, 80.0000 mm): Pad 2 [/BAT_N] of J2 on B.Cu
-    @(114.5500 mm, 81.0625 mm): Pad 6 [/BAT_N] of U7 on F.Cu
+    @(138.6375 mm, 82.2000 mm): Pad 27 [/CAM_D3] of U4 on F.Cu
+    @(185.7500 mm, 76.7000 mm): Pad 20 [/CAM_D3] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(114.5500 mm, 81.0625 mm): Pad 6 [/BAT_N] of U7 on F.Cu
-    @(119.1750 mm, 82.8625 mm): Pad 2 [/BAT_N] of Q2 on F.Cu
+    @(145.1625 mm, 82.6000 mm): Pad 43 [/CAM_D1] of U4 on F.Cu
+    @(186.2500 mm, 76.7000 mm): Pad 21 [/CAM_D1] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(119.1750 mm, 82.8625 mm): Pad 2 [/BAT_N] of Q2 on F.Cu
-    @(119.8250 mm, 82.8625 mm): Pad 3 [/BAT_N] of Q2 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(119.8250 mm, 82.8625 mm): Pad 3 [/BAT_N] of Q2 on F.Cu
-    @(133.8800 mm, 80.6000 mm): Pad 2 [/BAT_N] of C16 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(129.7250 mm, 81.5000 mm): Pad 1 [/CAM_2V8] of C12 on F.Cu
-    @(158.0500 mm, 83.3375 mm): Pad 1 [/CAM_2V8] of U6 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(158.0500 mm, 83.3375 mm): Pad 1 [/CAM_2V8] of U6 on F.Cu
-    @(158.0500 mm, 76.5625 mm): Pad 5 [/CAM_2V8] of U5 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(167.0200 mm, 76.3000 mm): Pad 1 [/CAM_2V8] of C13 on F.Cu
-    @(158.0500 mm, 76.5625 mm): Pad 5 [/CAM_2V8] of U5 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(169.1500 mm, 78.5000 mm): Pad 4 [/CAM_2V8] of J4 on F.Cu
-    @(167.0200 mm, 76.3000 mm): Pad 1 [/CAM_2V8] of C13 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(172.6500 mm, 78.5000 mm): Pad 11 [/CAM_2V8] of J4 on F.Cu
-    @(169.1500 mm, 78.5000 mm): Pad 4 [/CAM_2V8] of J4 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(172.6500 mm, 78.5000 mm): Pad 11 [/CAM_2V8] of J4 on F.Cu
-    @(175.7900 mm, 76.3000 mm): Pad 1 [/CAM_2V8] of R12 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(177.9900 mm, 76.3000 mm): Pad 1 [/CAM_2V8] of R13 on F.Cu
-    @(175.7900 mm, 76.3000 mm): Pad 1 [/CAM_2V8] of R12 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(180.1900 mm, 76.3000 mm): Pad 1 [/CAM_2V8] of R14 on F.Cu
-    @(177.9900 mm, 76.3000 mm): Pad 1 [/CAM_2V8] of R13 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(182.2900 mm, 76.3000 mm): Pad 1 [/CAM_2V8] of R15 on F.Cu
-    @(180.1900 mm, 76.3000 mm): Pad 1 [/CAM_2V8] of R14 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(129.7250 mm, 83.3000 mm): Pad 1 [/CAM_1V5] of C14 on F.Cu
-    @(158.0500 mm, 81.0625 mm): Pad 5 [/CAM_1V5] of U6 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(169.2200 mm, 76.3000 mm): Pad 1 [/CAM_1V5] of C15 on F.Cu
-    @(158.0500 mm, 81.0625 mm): Pad 5 [/CAM_1V5] of U6 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(172.1500 mm, 78.5000 mm): Pad 10 [/CAM_1V5] of J4 on F.Cu
-    @(169.2200 mm, 76.3000 mm): Pad 1 [/CAM_1V5] of C15 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(135.3375 mm, 80.6000 mm): Pad 23 [/CAM_2V8_EN] of U4 on F.Cu
-    @(159.9500 mm, 78.8375 mm): Pad 3 [/CAM_2V8_EN] of U5 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(159.9500 mm, 78.8375 mm): Pad 3 [/CAM_2V8_EN] of U5 on F.Cu
-    @(173.5900 mm, 76.3000 mm): Pad 1 [/CAM_2V8_EN] of R11 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(141.8625 mm, 81.8000 mm): Pad 45 [/IMU_SDA] of U4 on F.Cu
-    @(146.8100 mm, 83.4000 mm): Pad 2 [/IMU_SDA] of R23 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(146.8100 mm, 83.4000 mm): Pad 2 [/IMU_SDA] of R23 on F.Cu
-    @(154.4000 mm, 76.3875 mm): Pad 14 [/IMU_SDA] of U8 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(136.0000 mm, 76.7375 mm): Pad 14 [/CAM_XCLK_M] of U4 on F.Cu
-    @(161.4900 mm, 80.6000 mm): Pad 1 [/CAM_XCLK_M] of R16 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(162.5100 mm, 80.6000 mm): Pad 2 [/CAM_XCLK] of R16 on F.Cu
-    @(173.6500 mm, 78.5000 mm): Pad 13 [/CAM_XCLK] of J4 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(155.4100 mm, 79.8000 mm): Pad 2 [/LED_AIM_A] of R21 on F.Cu
-    @(180.7500 mm, 80.0000 mm): Pad 1 [/LED_AIM_A] of J5 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(114.5500 mm, 78.8375 mm): Pad 1 [/CHG_N] of U2 on F.Cu
-    @(126.3125 mm, 78.8000 mm): Pad 1 [/CHG_N] of D3 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(114.5500 mm, 76.5625 mm): Pad 5 [/CHG_PROG] of U2 on F.Cu
-    @(161.4900 mm, 76.4000 mm): Pad 1 [/CHG_PROG] of R3 on F.Cu
+    @(145.1625 mm, 82.2000 mm): Pad 44 [/CAM_D2] of U4 on F.Cu
+    @(186.7500 mm, 76.7000 mm): Pad 22 [/CAM_D2] of J4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107.6300 mm, 79.7500 mm): Pad A6 [/USB_PORT_P] of J1 on F.Cu
     @(107.6300 mm, 80.7500 mm): Pad B6 [/USB_PORT_P] of J1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(110.0625 mm, 79.0500 mm): Pad 1 [/USB_PORT_P] of U1 on F.Cu
-    @(107.6300 mm, 79.7500 mm): Pad A6 [/USB_PORT_P] of J1 on F.Cu
+    @(107.6300 mm, 80.7500 mm): Pad B6 [/USB_PORT_P] of J1 on F.Cu
+    @(110.3625 mm, 81.0500 mm): Pad 1 [/USB_PORT_P] of U1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107.6300 mm, 79.2500 mm): Pad B7 [/USB_PORT_N] of J1 on F.Cu
@@ -1217,127 +1333,167 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107.6300 mm, 80.2500 mm): Pad A7 [/USB_PORT_N] of J1 on F.Cu
-    @(110.0625 mm, 80.9500 mm): Pad 3 [/USB_PORT_N] of U1 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(112.3375 mm, 80.9500 mm): Pad 4 [/USB_D_N] of U1 on F.Cu
-    @(135.3375 mm, 81.4000 mm): Pad 25 [/USB_D_N] of U4 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(112.3375 mm, 79.0500 mm): Pad 6 [/USB_D_P] of U1 on F.Cu
-    @(135.3375 mm, 81.8000 mm): Pad 26 [/USB_D_P] of U4 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(167.6500 mm, 78.5000 mm): Pad 1 [/CAM_AF_VDD] of J4 on F.Cu
-    @(183.3100 mm, 76.3000 mm): Pad 2 [/CAM_AF_VDD] of R15 on F.Cu
+    @(110.3625 mm, 82.9500 mm): Pad 3 [/USB_PORT_N] of U1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107.6300 mm, 81.7500 mm): Pad B5 [/CC2] of J1 on F.Cu
-    @(109.8900 mm, 83.6000 mm): Pad 1 [/CC2] of R2 on F.Cu
+    @(114.7900 mm, 77.8000 mm): Pad 1 [/CC2] of R2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(138.0000 mm, 76.7375 mm): Pad 9 [/CAM_SDA] of U4 on F.Cu
-    @(168.6500 mm, 78.5000 mm): Pad 3 [/CAM_SDA] of J4 on F.Cu
+    @(144.5000 mm, 76.7375 mm): Pad 1 [/RF_ANT] of U4 on F.Cu
+    @(146.6900 mm, 82.0000 mm): Pad 1 [/RF_ANT] of R8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(168.6500 mm, 78.5000 mm): Pad 3 [/CAM_SDA] of J4 on F.Cu
-    @(179.0100 mm, 76.3000 mm): Pad 2 [/CAM_SDA] of R13 on F.Cu
+    @(147.7100 mm, 82.0000 mm): Pad 2 [/RF_UFL] of R8 on F.Cu
+    @(158.8000 mm, 83.4250 mm): Pad 1 [/RF_UFL] of J3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(137.6000 mm, 76.7375 mm): Pad 10 [/CAM_SCL] of U4 on F.Cu
-    @(169.6500 mm, 78.5000 mm): Pad 5 [/CAM_SCL] of J4 on F.Cu
+    @(142.1000 mm, 76.7375 mm): Pad 7 [/IMU_INT1] of U4 on F.Cu
+    @(157.5375 mm, 78.1500 mm): Pad 4 [/IMU_INT1] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(169.6500 mm, 78.5000 mm): Pad 5 [/CAM_SCL] of J4 on F.Cu
-    @(181.2100 mm, 76.3000 mm): Pad 2 [/CAM_SCL] of R14 on F.Cu
+    @(150.2100 mm, 79.2000 mm): Pad 2 [/IMU_SDA] of R23 on F.Cu
+    @(145.1625 mm, 81.8000 mm): Pad 45 [/IMU_SDA] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(137.2000 mm, 76.7375 mm): Pad 11 [/CAM_RESET_N] of U4 on F.Cu
-    @(170.1500 mm, 78.5000 mm): Pad 6 [/CAM_RESET_N] of J4 on F.Cu
+    @(158.3000 mm, 76.3875 mm): Pad 14 [/IMU_SDA] of U8 on F.Cu
+    @(150.2100 mm, 79.2000 mm): Pad 2 [/IMU_SDA] of R23 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(136.8000 mm, 76.7375 mm): Pad 12 [/CAM_VSYNC] of U4 on F.Cu
-    @(170.6500 mm, 78.5000 mm): Pad 7 [/CAM_VSYNC] of J4 on F.Cu
+    @(112.6375 mm, 82.9500 mm): Pad 4 [/USB_D_N] of U1 on F.Cu
+    @(138.6375 mm, 81.4000 mm): Pad 25 [/USB_D_N] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(135.3375 mm, 79.8000 mm): Pad 21 [/CAM_PWDN] of U4 on F.Cu
-    @(171.1500 mm, 78.5000 mm): Pad 8 [/CAM_PWDN] of J4 on F.Cu
+    @(112.6375 mm, 81.0500 mm): Pad 6 [/USB_D_P] of U1 on F.Cu
+    @(138.6375 mm, 81.8000 mm): Pad 26 [/USB_D_P] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(135.3375 mm, 80.2000 mm): Pad 22 [/CAM_HREF] of U4 on F.Cu
-    @(171.6500 mm, 78.5000 mm): Pad 9 [/CAM_HREF] of J4 on F.Cu
+    @(115.7800 mm, 83.4000 mm): Pad 2 [/BAT_N] of C16 on F.Cu
+    @(117.5500 mm, 81.0625 mm): Pad 6 [/BAT_N] of U7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(136.4000 mm, 76.7375 mm): Pad 13 [/CAM_D7] of U4 on F.Cu
-    @(173.1500 mm, 78.5000 mm): Pad 12 [/CAM_D7] of J4 on F.Cu
+    @(117.5500 mm, 81.0625 mm): Pad 6 [/BAT_N] of U7 on F.Cu
+    @(122.0750 mm, 82.8625 mm): Pad 2 [/BAT_N] of Q2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(135.3375 mm, 77.4000 mm): Pad 15 [/CAM_D6] of U4 on F.Cu
-    @(174.1500 mm, 78.5000 mm): Pad 14 [/CAM_D6] of J4 on F.Cu
+    @(117.6500 mm, 80.0000 mm): Pad 2 [/BAT_N] of J2 on B.Cu
+    @(117.5500 mm, 81.0625 mm): Pad 6 [/BAT_N] of U7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(135.3375 mm, 77.8000 mm): Pad 16 [/CAM_D5] of U4 on F.Cu
-    @(175.1500 mm, 78.5000 mm): Pad 16 [/CAM_D5] of J4 on F.Cu
+    @(122.0750 mm, 82.8625 mm): Pad 2 [/BAT_N] of Q2 on F.Cu
+    @(122.7250 mm, 82.8625 mm): Pad 3 [/BAT_N] of Q2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(135.3375 mm, 78.2000 mm): Pad 17 [/CAM_PCLK] of U4 on F.Cu
-    @(175.6500 mm, 78.5000 mm): Pad 17 [/CAM_PCLK] of J4 on F.Cu
+    @(141.7000 mm, 76.7375 mm): Pad 8 [/VBAT_ADC] of U4 on F.Cu
+    @(137.1100 mm, 83.4000 mm): Pad 2 [/VBAT_ADC] of R19 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(135.3375 mm, 78.6000 mm): Pad 18 [/CAM_D4] of U4 on F.Cu
-    @(176.1500 mm, 78.5000 mm): Pad 18 [/CAM_D4] of J4 on F.Cu
+    @(146.6900 mm, 83.4000 mm): Pad 1 [/VBAT_ADC] of R20 on F.Cu
+    @(149.2200 mm, 76.4000 mm): Pad 1 [/VBAT_ADC] of C17 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(135.3375 mm, 79.0000 mm): Pad 19 [/CAM_D0] of U4 on F.Cu
-    @(176.6500 mm, 78.5000 mm): Pad 19 [/CAM_D0] of J4 on F.Cu
+    @(149.2200 mm, 76.4000 mm): Pad 1 [/VBAT_ADC] of C17 on F.Cu
+    @(141.7000 mm, 76.7375 mm): Pad 8 [/VBAT_ADC] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(135.3375 mm, 82.2000 mm): Pad 27 [/CAM_D3] of U4 on F.Cu
-    @(177.1500 mm, 78.5000 mm): Pad 20 [/CAM_D3] of J4 on F.Cu
+    @(114.7900 mm, 82.0000 mm): Pad 1 [/DW_CS] of R18 on F.Cu
+    @(118.5000 mm, 83.3375 mm): Pad 2 [/DW_CS] of U7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(141.8625 mm, 82.6000 mm): Pad 43 [/CAM_D1] of U4 on F.Cu
-    @(177.6500 mm, 78.5000 mm): Pad 21 [/CAM_D1] of J4 on F.Cu
+    @(125.4500 mm, 83.3375 mm): Pad 1 [/VSYS] of U3 on F.Cu
+    @(127.3500 mm, 83.3375 mm): Pad 3 [/VSYS] of U3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(141.8625 mm, 82.2000 mm): Pad 44 [/CAM_D2] of U4 on F.Cu
-    @(178.1500 mm, 78.5000 mm): Pad 22 [/CAM_D2] of J4 on F.Cu
+    @(127.3500 mm, 78.6375 mm): Pad 2 [/VSYS] of Q1 on F.Cu
+    @(127.3500 mm, 83.3375 mm): Pad 3 [/VSYS] of U3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(113.1100 mm, 76.4000 mm): Pad 2 [/IMU_SCL] of R24 on F.Cu
-    @(141.8625 mm, 81.0000 mm): Pad 47 [/IMU_SCL] of U4 on F.Cu
+    @(129.1500 mm, 76.7000 mm): Pad 1 [/VSYS] of D2 on F.Cu
+    @(127.3500 mm, 78.6375 mm): Pad 2 [/VSYS] of Q1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(141.8625 mm, 81.0000 mm): Pad 47 [/IMU_SCL] of U4 on F.Cu
-    @(154.9000 mm, 76.3875 mm): Pad 13 [/IMU_SCL] of U8 on F.Cu
+    @(132.9250 mm, 76.4000 mm): Pad 1 [/VSYS] of C3 on F.Cu
+    @(129.1500 mm, 76.7000 mm): Pad 1 [/VSYS] of D2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(138.8000 mm, 76.7375 mm): Pad 7 [/IMU_INT1] of U4 on F.Cu
-    @(153.6375 mm, 78.1500 mm): Pad 4 [/IMU_INT1] of U8 on F.Cu
+    @(132.9250 mm, 76.4000 mm): Pad 1 [/VSYS] of C3 on F.Cu
+    @(149.1900 mm, 82.0000 mm): Pad 1 [/VSYS] of R21 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(118.5250 mm, 77.1375 mm): Pad 8 [/PCM_DRAIN] of Q2 on F.Cu
-    @(118.5250 mm, 82.8625 mm): Pad 1 [/PCM_DRAIN] of Q2 on F.Cu
+    @(149.1900 mm, 82.0000 mm): Pad 1 [/VSYS] of R21 on F.Cu
+    @(162.4500 mm, 78.8375 mm): Pad 1 [/VSYS] of U5 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(141.8625 mm, 80.6000 mm): Pad 48 [/LED_STAT] of U4 on F.Cu
-    @(145.7900 mm, 76.4000 mm): Pad 1 [/LED_STAT] of R10 on F.Cu
+    @(164.3500 mm, 78.8375 mm): Pad 3 [/CAM_2V8_EN] of U5 on F.Cu
+    @(138.6375 mm, 80.6000 mm): Pad 23 [/CAM_2V8_EN] of U4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(141.2000 mm, 76.7375 mm): Pad 1 [/RF_ANT] of U4 on F.Cu
-    @(143.3900 mm, 82.0000 mm): Pad 1 [/RF_ANT] of R8 on F.Cu
+    @(166.7900 mm, 80.7000 mm): Pad 1 [/CAM_2V8_EN] of R11 on F.Cu
+    @(164.3500 mm, 78.8375 mm): Pad 3 [/CAM_2V8_EN] of U5 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(124.5000 mm, 77.5000 mm): Pad 1 [/UART_TX] of TP4 on B.Cu
-    @(141.8625 mm, 80.2000 mm): Pad 49 [/UART_TX] of U4 on F.Cu
+    @(121.4250 mm, 77.1375 mm): Pad 8 [/PCM_DRAIN] of Q2 on F.Cu
+    @(121.4250 mm, 82.8625 mm): Pad 1 [/PCM_DRAIN] of Q2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(124.5000 mm, 80.0000 mm): Pad 1 [/UART_RX] of TP5 on B.Cu
-    @(141.8625 mm, 79.8000 mm): Pad 50 [/UART_RX] of U4 on F.Cu
+    @(117.5500 mm, 83.3375 mm): Pad 1 [/DW_OD] of U7 on F.Cu
+    @(123.3750 mm, 82.8625 mm): Pad 4 [/DW_OD] of Q2 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(155.8375 mm, 82.3000 mm): Pad 3 [/LED_AIM_K] of Q3 on F.Cu
-    @(182.2500 mm, 80.0000 mm): Pad 2 [/LED_AIM_K] of J5 on B.Cu
+    @(119.4500 mm, 83.3375 mm): Pad 3 [/DW_OC] of U7 on F.Cu
+    @(123.3750 mm, 77.1375 mm): Pad 5 [/DW_OC] of Q2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.8000 mm, 77.4000 mm): Pad 1 [/ESP_EN] of SW2 on F.Cu
+    @(125.0000 mm, 82.5000 mm): Pad 1 [/ESP_EN] of TP3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.0000 mm, 82.5000 mm): Pad 1 [/ESP_EN] of TP3 on B.Cu
+    @(143.3000 mm, 76.7375 mm): Pad 4 [/ESP_EN] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143.3000 mm, 76.7375 mm): Pad 4 [/ESP_EN] of U4 on F.Cu
+    @(146.7200 mm, 79.2000 mm): Pad 1 [/ESP_EN] of C10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.7200 mm, 79.2000 mm): Pad 1 [/ESP_EN] of C10 on F.Cu
+    @(147.7100 mm, 77.8000 mm): Pad 2 [/ESP_EN] of R6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(154.2875 mm, 76.5000 mm): Pad 2 [/LED_STAT_A] of D1 on F.Cu
+    @(155.2100 mm, 83.6000 mm): Pad 2 [/LED_STAT_A] of R10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.2100 mm, 82.0000 mm): Pad 2 [/LED_AIM_A] of R21 on F.Cu
+    @(190.7500 mm, 80.0000 mm): Pad 1 [/LED_AIM_A] of J5 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.5000 mm, 76.7375 mm): Pad 6 [/BTN_CAP] of U4 on F.Cu
+    @(155.2100 mm, 82.2000 mm): Pad 2 [/BTN_CAP] of R25 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.1625 mm, 80.6000 mm): Pad 48 [/LED_STAT] of U4 on F.Cu
+    @(154.1900 mm, 83.6000 mm): Pad 1 [/LED_STAT] of R10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.9000 mm, 76.7375 mm): Pad 5 [/BOOT_N] of U4 on F.Cu
+    @(125.0000 mm, 80.0000 mm): Pad 1 [/BOOT_N] of TP2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.7100 mm, 80.6000 mm): Pad 2 [/BOOT_N] of R7 on F.Cu
+    @(142.9000 mm, 76.7375 mm): Pad 5 [/BOOT_N] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.3000 mm, 76.7375 mm): Pad 14 [/CAM_XCLK_M] of U4 on F.Cu
+    @(169.9900 mm, 80.6000 mm): Pad 1 [/CAM_XCLK_M] of R16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.5000 mm, 77.5000 mm): Pad 1 [/UART_TX] of TP4 on B.Cu
+    @(145.1625 mm, 80.2000 mm): Pad 49 [/UART_TX] of U4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.5000 mm, 80.0000 mm): Pad 1 [/UART_RX] of TP5 on B.Cu
+    @(145.1625 mm, 79.8000 mm): Pad 50 [/UART_RX] of U4 on F.Cu
 
 ** Found 0 Footprint errors **
 

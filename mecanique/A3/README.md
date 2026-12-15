@@ -16,8 +16,11 @@ Assemblage 3D paramétrique complet du **Stylo-Cam A3+ Option C** (`150,0 mm` de
 | [boitier-3-embout-camera.stl](boitier-3-embout-camera.stl) | **STL imprimable SLA** | Embout arrière + logement `OV5640 AF` (`8,75 × 8,75 mm`) + épaulement vitre (`Ø 9,2 mm`) + puits collimaté LED de visée. |
 | [boitier-4-bouton.stl](boitier-4-bouton.stl) | **STL imprimable SLA** | Touche bouton poussoir `SW1` affleurante avec collerette anti-éjection interne. |
 
-## Contrôle géométrique vérifié (par la CAO 3D réelle)
+## Contrôle géométrique vérifié (par la CAO 3D réelle — v2 corrigée)
 
-- **Longueur totale** : **150,0 mm** (quasi identique au BIC Cristal de 149 mm), avec pointe bille coaxiale et recharge D1 mini (`46 mm`).
-- **Empilement vertical `08570` + PCB A3+** : cellule cylindrique `08570` (`Ø 8,0 × 57,0 mm`) calée sous le PCB sur deux berceaux dédiés (`jeu 0,30 mm` sous le PCB), PCB glissé dans deux rails internes, port **USB-C** accessible en retirant le cône avant magnétique (`4× aimants néodyme Ø 2×2 mm`).
+- **Longueur totale** : **156,0 mm** (10 mm plus court qu'un Apple Pencil 166 mm), avec pointe bille coaxiale et recharge D1 mini (`45 mm`).
+- **Port USB-C dégagé (+2,0 mm)** : l'embase USB-C dépasse de `2,0 mm` devant le joint du corps principal (logée dans la chambre du cône avant fermé) → accepte n'importe quel câble USB-C une fois ouvert.
+- **Joint rigide en écriture** : manchon mâle porté à **9,0 mm** + **verrouillage baïonnette** (2 ergots/rainures) + 2 paires d'aimants néodyme `Ø 2 × 2 mm` pour reprendre 100 % des efforts de flexion.
+- **Bouton `SW1` centré (`Y = 0`) + RESET `SW2`** : touche centrée guidée par une cheminée interne anti-basculement de 1,8 mm + trou d'épingle d'accès au bouton `SW2` RESET juste derrière l'USB-C.
+- **Canal latéral FPC `+Y`** : rail PCB côté `+Y` interrompu avant `J4` et connecteur décalé vers `-Y` pour laisser un couloir libre au pli origami 45° de la nappe caméra **50–75 mm**.
 - **Imprimabilité** : les 4 pièces de boîtier sont orientées à la verticale pour impression **résine SLA** (type JLCPCB Black Resin / Imagine Black, ~5–8 € pièce).
