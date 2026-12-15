@@ -1,11 +1,12 @@
 // ============================================================================
-// Stylo Camera A3+ v2 (Option C: 08570 330mAh + OV5640 5MP AF + PCB 92.5x9-10.5mm)
-// Correctifs mecaniques appliques :
-//   1. Canal lateral +Y libre devant J4 pour le pli origami 45 deg de la nappe FPC
-//   2. Port USB-C depassant de +2.0 mm devant le joint (acces 100 % degage)
-//   3. Manchon d'emboitement rigide 9 mm + verrouillage baionnette + aimants
-//   4. Bouton SW1 centre sur l'axe Y=0 + cheminée de guidage anti-basculement
-//   5. Bouton RESET SW2 accessible derriere l'USB-C (encoche d'acces)
+// Stylo Camera A3+ v3 (Option C: 08570 330mAh + OV5640 5MP AF + PCB 92.0x9-10.5mm)
+// Upgrades A3+ v3 integres :
+//   1. PCM 1-puce XB5352A (SOT-23-5, supprime Q2 FS8205A TSSOP-8)
+//   2. Antenne ceramique 2.4 GHz Johanson 2450AT18A100 soudee (0 cable U.FL)
+//      placee a 16.6 mm de SW1 et 8.5 mm du clip dans une zone 100 % resine SLA
+//   3. Rail camera 3.0 V (RT9013-30GB) + ferrite AVDD (FB1 + C20)
+//   4. IMU QMI8658C, USB-C HRO TYPE-C-31-M-12 ($0 Extended), ADC 470k, R5=5.1k
+//   5. Canal +Y libre devant J4, USB-C +2 mm, baionnette 9 mm, SW1 centre Y=0
 // Unites : millimetres (mm)
 // ============================================================================
 
@@ -23,15 +24,15 @@ BARREL_H      = 15.40;   // Hauteur exterieure (axe Z)
 INNER_W       = BARREL_W - 2 * WALL; // 11.50 mm
 INNER_H       = BARREL_H - 2 * WALL; // 13.10 mm
 
-// Repartition axiale (axe X = 0 pointe -> 156 mm vitre arriere)
+// Repartition axiale (axe X = 0 pointe -> 155.5 mm vitre arriere)
 X_TIP_END     = 18.0;    // Fin du cone avant
 X_PCB_START   = 48.0;    // Debut PCB A3+ (tete USB-C depasse de +2.0 mm devant X_JOINT !)
 X_JOINT       = 50.0;    // Plan de separation corps avant / corps principal
 SPIGOT_LEN    = 9.0;     // Manchon d'emboitement rigide 9 mm (reprend les efforts d'ecriture)
-PCB_LEN       = 92.5;    // Longueur exacte PCB A3+ v2 (stylo-cam-a3.kicad_pcb)
+PCB_LEN       = 92.0;    // Longueur exacte PCB A3+ v3 (stylo-cam-a3.kicad_pcb)
 PCB_THK       = 0.80;    // Epaisseur FR-4 4 couches
 PCB_W_MAIN    = 9.00;    // Largeur nominale PCB
-PCB_W_USB     = 10.50;   // Largeur locale PCB au droit de l'USB-C
+PCB_W_USB     = 10.50;   // Largeur locale PCB au droit de l'USB-C HRO
 PCB_Z         = 1.95;    // Cote Z face inferieure PCB
 
 BAT_D         = 8.00;    // Cellule cylindrique 08570 (300-350 mAh)
@@ -42,8 +43,8 @@ BAT_Z         = -2.35;   // Z = -6.35 .. +1.65 mm (jeu 0.30 mm sous PCB)
 D1_D          = 2.30;    // Recharge encre D1 mini
 D1_LEN        = 45.0;    // Dans le cone avant (X = 0..45)
 
-X_REAR_JOINT  = 145.0;   // Debut embout optique arriere (laisse 4.5 mm derriere PCB pour nappe)
-X_TOTAL       = 156.0;   // Longueur totale (10 mm plus court qu'un Apple Pencil 166 mm)
+X_REAR_JOINT  = 144.5;   // Debut embout optique arriere (laisse 4.5 mm derriere PCB pour nappe)
+X_TOTAL       = 155.5;   // Longueur totale (10.5 mm plus court qu'un Apple Pencil 166 mm)
 
 CAM_BOX       = 8.50;    // Module OV5640 5 MP AF (8.5 x 8.5 mm)
 GLASS_D       = 9.20;
@@ -51,12 +52,12 @@ GLASS_THK     = 0.80;
 MAG_D         = 2.00;
 MAG_H         = 2.00;
 
-// Positions exactes issues du PCB A3+ v2 (KiCad X - 100, Y - 80)
-SW1_X         = X_PCB_START + 53.5;  // 101.5 mm -> CENTRE SUR Y = 0 !
+// Positions exactes issues du PCB A3+ v3 (KiCad X - 100, Y - 80)
+SW1_X         = X_PCB_START + 34.50; // 82.5 mm -> CENTRE SUR Y = 0, a 16.6 mm d'ANT1 !
 SW1_Y         = 0.00;
-SW2_X         = X_PCB_START + 11.5;  // 59.5 mm -> RESET juste derriere l'USB-C
-SW2_Y         = -2.60;
-LED_STAT_X    = X_PCB_START + 53.5;  // Juste a cote de SW1
+SW2_X         = X_PCB_START + 12.10; // 60.1 mm -> RESET juste derriere l'USB-C
+SW2_Y         = -2.65;
+LED_STAT_X    = X_PCB_START + 34.50; // Juste a cote de SW1
 LED_STAT_Y    = -3.50;
 
 // ============================================================================
@@ -216,10 +217,10 @@ module part_rear_cap() {
         }
 
         // Passage arriere pour la nappe FPC 24p
-        extrude_x(X_REAR_JOINT - 4.5, 149.2) outer_profile_2d(WALL + 1.15);
+        extrude_x(X_REAR_JOINT - 4.5, X_REAR_JOINT + 4.2) outer_profile_2d(WALL + 1.15);
 
         // Logement carre precis OV5640 AF (8.5 x 8.5 -> 8.75 mm)
-        translate([149.0, -4.375, -3.50])
+        translate([X_REAR_JOINT + 4.0, -4.375, -3.50])
             cube([5.8, CAM_BOX + 0.25, CAM_BOX + 0.25]);
 
         // Epaulement vitre de protection arriere
@@ -227,7 +228,7 @@ module part_rear_cap() {
             rotate([0, 90, 0]) cylinder(d = GLASS_D + 0.20, h = GLASS_THK + 1.0);
 
         // Puits collimate pour la micro-LED blanche de visee (sous l'objectif)
-        translate([148.5, 0, -4.75])
+        translate([X_REAR_JOINT + 3.5, 0, -4.75])
             rotate([0, 90, 0]) cylinder(d = 2.1, h = 8.0);
     }
 }
@@ -255,62 +256,63 @@ module hw_d1_refill() {
     translate([0.5, 0, 0]) rotate([0, 90, 0]) cylinder(d1 = 0.7, d2 = D1_D, h = 4.2);
 }
 
-// PCB A3+ v2 exact (92.5 x 9.0 / 10.5 mm, SW1 centre, SW2 RESET, J4 decale -Y)
+// PCB A3+ v3 exact (92.0 x 9.0 / 10.5 mm, XB5352A, ANT1 ceramique, QMI8658C, SW1 centre)
 module hw_pcb_a3() {
     translate([X_PCB_START, 0, PCB_Z]) {
         color([0.08, 0.36, 0.17])
         linear_extrude(height = PCB_THK)
             polygon(points = [
-                [0.0, -5.25], [7.8, -5.25], [9.0, -4.50], [PCB_LEN, -4.50],
-                [PCB_LEN, 4.50], [9.0, 4.50], [7.8, 5.25], [0.0, 5.25]
+                [0.0, -5.25], [8.5, -5.25], [9.8, -4.50], [PCB_LEN, -4.50],
+                [PCB_LEN, 4.50], [9.8, 4.50], [8.5, 5.25], [0.0, 5.25]
             ]);
 
-        // J1 : Port USB-C depassant de +2.0 mm devant X_JOINT
+        // J1 : Port USB-C HRO TYPE-C-31-M-12 depassant de +2.0 mm devant X_JOINT
         color([0.75, 0.78, 0.82])
-        translate([0.2, -4.5, PCB_THK]) cube([7.45, 9.0, 3.20]);
+        translate([0.5, -4.5, PCB_THK]) cube([7.4, 9.0, 3.20]);
 
-        // SW2 : Bouton RESET accessible derriere USB-C (X=11.5, Y=-2.6)
+        // SW2 : Bouton RESET accessible derriere USB-C (X=12.1, Y=-2.65)
         color([0.85, 0.40, 0.35])
-        translate([10.0, -3.85, PCB_THK]) cube([3.0, 2.5, 1.55]);
+        translate([10.6, -3.9, PCB_THK]) cube([3.0, 2.5, 1.55]);
 
-        // U1, U2, U7, Q2, Q1, U3
+        // U1 USBLC6, U2 TP4054, U7 XB5352A (1-puce PCM !), Q1 AO3401A, U3 TLV75533
         color([0.15, 0.16, 0.18]) {
-            translate([10.6,  0.5, PCB_THK]) cube([1.7, 3.0, 1.0]);   // U1 USBLC6
-            translate([17.0, -3.5, PCB_THK]) cube([3.0, 1.7, 1.1]);   // U2 TP4054
-            translate([17.0,  1.2, PCB_THK]) cube([3.0, 1.7, 1.1]);   // U7 DW01A
-            translate([20.8, -2.2, PCB_THK]) cube([3.1, 4.5, 1.0]);   // Q2 FS8205A
-            translate([24.9, -3.5, PCB_THK]) cube([3.0, 1.5, 1.0]);   // Q1 AO3401A
-            translate([24.9,  1.2, PCB_THK]) cube([3.0, 1.7, 1.1]);   // U3 TLV75533
+            translate([10.25,  1.70, PCB_THK]) cube([3.0, 1.7, 1.0]); // U1 USBLC6
+            translate([15.30, -3.50, PCB_THK]) cube([3.0, 1.7, 1.1]); // U2 TP4054
+            translate([16.25,  1.70, PCB_THK]) cube([3.0, 1.7, 1.1]); // U7 XB5352A
+            translate([22.80, -3.50, PCB_THK]) cube([3.0, 1.5, 1.0]); // Q1 AO3401A
+            translate([26.45,  1.70, PCB_THK]) cube([3.0, 1.7, 1.1]); // U3 TLV75533
         }
 
-        // U4 : ESP32-S3-PICO-1-N8R8 (X=41.9)
-        color([0.12, 0.13, 0.15])
-        translate([38.4, -3.5, PCB_THK]) cube([7.0, 7.0, 0.95]);
-
-        // SW1 : Bouton scan CENTRE sur Y = 0 (X=53.5)
+        // SW1 : Bouton scan CENTRE sur Y = 0 (X=34.5 -> 16.6 mm devant ANT1 !)
         color([0.88, 0.88, 0.90])
-        translate([52.0, -1.25, PCB_THK]) cube([3.0, 2.5, 1.6]);
+        translate([33.0, -1.25, PCB_THK]) cube([3.0, 2.5, 1.6]);
 
-        // D1 : LED statut verte juste a cote de SW1 (X=53.5, Y=-3.5)
+        // D1 : LED statut verte juste a cote de SW1 (X=34.5, Y=-3.5)
         color([0.15, 0.85, 0.35])
-        translate([52.7, -3.9, PCB_THK]) cube([1.6, 0.8, 0.8]);
+        translate([33.7, -3.9, PCB_THK]) cube([1.6, 0.8, 0.8]);
 
-        // U8 IMU (X=58.8, Y=-2.6) + J3 Coax U.FL (X=58.8, Y=+1.9)
+        // U4 : ESP32-S3-PICO-1-N8R8 (X=43.45)
+        color([0.12, 0.13, 0.15])
+        translate([39.95, -3.5, PCB_THK]) cube([7.0, 7.0, 0.95]);
+
+        // ANT1 : Antenne ceramique 2.4 GHz Johanson 2450AT18A100 (bord +Y libre !)
+        color([0.92, 0.90, 0.84])
+        translate([49.5, 2.4, PCB_THK]) cube([3.2, 1.6, 1.3]);
+
+        // U8 : IMU 6-axes QMI8658C (X=50.7, Y=-2.7)
         color([0.18, 0.19, 0.22])
-        translate([57.3, -3.85, PCB_THK]) cube([3.0, 2.5, 0.9]);
-        color([0.85, 0.70, 0.22])
-        translate([57.3, 0.4, PCB_THK]) cube([3.0, 3.0, 1.25]);
+        translate([49.2, -3.95, PCB_THK]) cube([3.0, 2.5, 0.9]);
 
-        // U5 & U6 LDO camera (X=63.4) + Q3 LED visee (X=67.3)
+        // U5 (3.0V) & U6 (1.5V) LDO camera + Q3 LED visee
         color([0.15, 0.16, 0.18]) {
-            translate([61.9, -3.5, PCB_THK]) cube([3.0, 1.7, 1.1]);
-            translate([61.9,  1.2, PCB_THK]) cube([3.0, 1.7, 1.1]);
-            translate([65.8, -3.5, PCB_THK]) cube([3.0, 1.5, 1.0]);
+            translate([54.3,  1.70, PCB_THK]) cube([3.0, 1.7, 1.1]); // U5 RT9013-30GB
+            translate([55.6, -3.50, PCB_THK]) cube([3.0, 1.7, 1.1]); // U6 RT9013-15GB
+            translate([61.65,-3.50, PCB_THK]) cube([3.0, 1.5, 1.0]); // Q3 AO3400A
         }
 
-        // J4 : Connecteur FPC 24p decale vers -Y (Y = -2.7..+1.9 -> canal +Y 100 % libre !)
+        // J4 : Connecteur FPC 24p decale vers -Y (canal +Y 100 % libre !)
         color([0.92, 0.92, 0.90])
-        translate([72.3, -2.7, PCB_THK]) cube([19.4, 4.6, 1.9]);
+        translate([71.95, -2.7, PCB_THK]) cube([19.4, 4.6, 1.9]);
     }
 }
 
@@ -324,33 +326,24 @@ module hw_battery_08570() {
 }
 
 module hw_camera_ov5640() {
-    // Boitier capteur OV5640 AF (X = 149.2..153.6)
-    translate([149.2, -CAM_BOX / 2, -3.375]) {
+    // Boitier capteur OV5640 AF
+    translate([X_REAR_JOINT + 4.2, -CAM_BOX / 2, -3.375]) {
         color([0.10, 0.11, 0.13]) cube([4.4, CAM_BOX, CAM_BOX]);
     }
-    translate([153.6, 0, 0.875]) {
+    translate([X_REAR_JOINT + 8.6, 0, 0.875]) {
         color([0.08, 0.09, 0.11]) rotate([0, 90, 0]) cylinder(d = 6.2, h = 1.2);
         color([0.18, 0.35, 0.55]) translate([1.0, 0, 0]) rotate([0, 90, 0]) cylinder(d = 3.8, h = 0.35);
     }
     // Nappe FPC Kapton sortant du cote +Y de J4 -> pli origami 45 deg dans le canal +Y -> capteur arriere
     color([0.82, 0.45, 0.10]) {
-        // Sortie laterale +Y depuis la fente de J4
-        translate([124.0, 1.9, PCB_Z + PCB_THK + 0.5]) cube([12.0, 2.4, 0.20]);
-        // Segment plie longeant le canal +Y vers l'arriere
-        translate([133.0, 4.1, PCB_Z + PCB_THK - 1.5]) cube([13.5, 0.22, 6.2]);
-        // Virage arriere vers le dos du capteur OV5640
-        translate([146.3, -3.2, -1.2]) cube([0.22, 7.5, 4.8]);
-        translate([146.3, -3.2, -1.2]) cube([3.1, 6.4, 0.22]);
+        translate([123.6, 1.9, PCB_Z + PCB_THK + 0.5]) cube([12.0, 2.4, 0.20]);
+        translate([132.5, 4.1, PCB_Z + PCB_THK - 1.5]) cube([13.5, 0.22, 6.2]);
+        translate([145.8, -3.2, -1.2]) cube([0.22, 7.5, 4.8]);
+        translate([145.8, -3.2, -1.2]) cube([3.1, 6.4, 0.22]);
     }
     // Micro-LED blanche de visee dans son puits collimate
     color([0.98, 0.96, 0.82])
-    translate([149.5, 0, -4.75]) rotate([0, 90, 0]) cylinder(d = 1.8, h = 1.2);
-}
-
-module hw_antenna_ufl() {
-    color([0.14, 0.14, 0.16])
-    translate([112.0, -2.5, BARREL_H / 2 - WALL - 0.55])
-        cube([26.0, 5.0, 0.35]);
+    translate([X_REAR_JOINT + 4.5, 0, -4.75]) rotate([0, 90, 0]) cylinder(d = 1.8, h = 1.2);
 }
 
 module hw_rear_glass() {
@@ -377,7 +370,6 @@ module full_assembly(exp = 0) {
     translate([0, 0,  exp * 0.6]) part_button_cap();
     translate([0, 0,  exp * 0.3]) hw_pcb_a3();
     translate([0, 0, -exp * 0.5]) hw_battery_08570();
-    translate([0, 0,  exp * 0.9]) hw_antenna_ufl();
     translate([exp * 0.9, 0, 0])  hw_camera_ov5640();
     translate([exp * 1.5, 0, 0])  part_rear_cap();
     translate([exp * 2.1, 0, 0])  hw_rear_glass();
@@ -402,7 +394,6 @@ if (MODE == 0) {
     hw_pcb_a3();
     hw_battery_08570();
     hw_camera_ov5640();
-    hw_antenna_ufl();
     hw_rear_glass();
     hw_magnets();
 } else if (MODE == 3) {

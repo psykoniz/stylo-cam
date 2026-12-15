@@ -46,3 +46,12 @@ Si le Radxa utilise son Wi-Fi pour accéder à Internet + Tailscale (partage 4G 
 | **NextPCB Standard PCBA** | Remise auto jusqu'à `200 $` sur le SMT (1–10 PCBA turnkey FR-4, sans contrôle d'impédance payant) | **~55–85 € TTC** *(garde `ESP32-S3-PICO-1`)* | **~85–120 € TTC** |
 | **PCBWay** | Pose promo `29 $` + coupon `-10 $` (seuil 12e anniv. / codes créateurs) | **~110–125 € TTC** | **~140–160 € TTC** |
 | **Seeed Fusion (sponsoring)** | Campagne open-source 2 PCBA gratuits (dépôt GitHub public) | **0 €** *(sur acceptation)* | **~30–40 € TTC** |
+
+## 6. Améliorations intégrées dans la révision A3+ v3 (actuelle)
+
+1. **Power-Path fiable à chaud** : `R5` abaissée de `100 kΩ` à **`5,1 kΩ`** (`C25905` Basic) avec conservation de la Schottky `1 A` **`1N5819WS`** (`C191023` Basic — préférée à la `BAT54WS` limitée à `200 mA` face aux pics `500–600 mA` sous USB-C) → grille `Q1` verrouillée même à 60 °C.
+2. **Caméra OV5640 `3,0 V` + isolation `AVDD`** : `U5` passé à **`RT9013-30GB`** (`3,0 V`, `C3031664`) pour respecter strictement `VIH ≤ DOVDD + 0,3 V` avec l'ESP32-S3 (`3,3 V`), et ajout de la perle ferrite **`FB1`** (`BLM15AG121SN1D`, Basic `C1015`) + **`C20 = 10 µF`** isolant le rail analogique `CAM_AVDD` du bruit numérique et du moteur AF.
+3. **Protection batterie 1-puce `XB5352A`** (`C154943`, SOT-23-5) : remplace `DW01A` + `FS8205A` (TSSOP-8 encombrant) + `R18`, avec MOSFETs intégrés (~45 mΩ).
+4. **Antenne céramique `Johanson 2450AT18A100`** (`ANT1`, `C127691`) : supprime le connecteur `U.FL` et le câble coaxial fragile dans le tube (~4 € économisés), placée en bordure `+Y` à **`16,6 mm`** de `SW1` (zéro désaccord RF par le pouce).
+5. **IMU `QMI8658C`** (`C2842242`, ~0,42 $) : remplace `LSM6DS3TR-C` (~0,95 $), broche 10 `RESV` strictement laissée flottante (`NC`).
+6. **USB-C JLCPCB `$0` frais + ADC `470 kΩ`** : embase HRO **`TYPE-C-31-M-12`** (`C165948`, Preferred Extended, jeu NPTH `0,395 mm > 0,25 mm`) et pont batterie **`2× 470 kΩ`** (`C25790` Basic → fuite permanente divisée par 5 à **`4,4 µA`**).
