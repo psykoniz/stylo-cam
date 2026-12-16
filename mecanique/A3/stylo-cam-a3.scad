@@ -32,14 +32,14 @@ X_PCB_START   = 48.0;    // Debut PCB A3+ v3 (tete USB-C depasse de +2.0 mm deva
 X_JOINT       = 50.0;    // Plan de separation corps avant / corps principal (cache par bague chromee)
 SPIGOT_LEN    = 9.0;     // Manchon d'emboitement rigide 9 mm + baionnette + aimants
 PCB_LEN       = 93.2;    // Longueur exacte PCB A3+ v3 4 couches route 100% (stylo-cam-a3.kicad_pcb)
-PCB_THK       = 0.80;    // Epaisseur FR-4 4 couches
+PCB_THK       = 1.00;    // Epaisseur FR-4 4 couches 1.0 mm (debloque JLCPCB Economic PCBA !)
 PCB_W_MAIN    = 9.00;    // Largeur nominale PCB
-PCB_Z         = 1.30;    // Cote Z face inferieure PCB (USB-C top = 5.30 mm -> r = 6.95 < 7.05 mm !)
+PCB_Z         = 1.20;    // Cote Z face inferieure PCB (USB-C top = 5.40 mm -> r = 7.03 < 7.05 mm !)
 
 BAT_D         = 8.00;    // Cellule cylindrique 08570 (300-350 mAh)
 BAT_LEN       = 57.00;
 BAT_X_START   = 60.5;    // Derriere le manchon + USB-C
-BAT_Z         = -2.85;   // Z = -6.85 .. +1.15 mm (0.20 mm sous paroi, 0.15 mm sous PCB)
+BAT_Z         = -2.95;   // Z = -6.95 .. +1.05 mm (0.10 mm sous paroi, 0.15 mm sous PCB)
 
 D1_D          = 2.30;    // Recharge encre D1 mini
 D1_LEN        = 45.0;    // Dans le cone avant (X = 0..45)
