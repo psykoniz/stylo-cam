@@ -36,10 +36,11 @@ PCB_THK       = 1.00;    // Epaisseur FR-4 4 couches 1.0 mm (debloque JLCPCB Eco
 PCB_W_MAIN    = 9.00;    // Largeur nominale PCB
 PCB_Z         = 1.20;    // Cote Z face inferieure PCB (USB-C top = 5.40 mm -> r = 7.03 < 7.05 mm !)
 
-BAT_D         = 8.00;    // Cellule cylindrique 08570 (300-350 mAh)
-BAT_LEN       = 57.00;
+BAT_W         = 10.20;   // Batterie LiPo plate 401030 (4 x 10 x 32 mm, 130 mAh x1 ou x2 en parallele = 260 mAh)
+BAT_H         = 4.20;
+BAT_LEN       = 65.00;   // Logement prevu pour 1x (32 mm) ou 2x 401030 bout-a-bout (64 mm) !
 BAT_X_START   = 60.5;    // Derriere le manchon + USB-C
-BAT_Z         = -2.95;   // Z = -6.95 .. +1.05 mm (0.10 mm sous paroi, 0.15 mm sous PCB)
+BAT_Z_TOP     = 1.00;    // 0.20 mm sous le PCB (Z = -3.20 .. +1.00 mm -> coins r = 5.95 < 7.05 mm !)
 
 D1_D          = 2.30;    // Recharge encre D1 mini
 D1_LEN        = 45.0;    // Dans le cone avant (X = 0..45)
@@ -209,12 +210,13 @@ module part_main_barrel() {
             cube([57.0, 0.85, 0.65]);
     }
 
-    // 2 berceaux de maintien accu cylindrique 08570
+    // 2 berceaux de maintien batterie LiPo plate 401030 (1x 32 mm ou 2x bout-a-bout 64 mm)
     color([0.22, 0.25, 0.32])
     for (bx = [68, 110]) {
         difference() {
             cyl_x(bx, bx + 2.0, INNER_D_MAIN, INNER_D_MAIN);
-            translate([bx - 0.5, 0, BAT_Z]) rotate([0, 90, 0]) cylinder(d = BAT_D + 0.35, h = 3.0);
+            translate([bx - 0.5, -BAT_W / 2 - 0.15, BAT_Z_TOP - BAT_H - 0.15])
+                cube([3.0, BAT_W + 0.30, BAT_H + 0.40]);
             translate([bx - 0.5, -6.8, PCB_Z - 0.2]) cube([3.0, 13.6, 8.0]);
         }
     }
@@ -330,11 +332,14 @@ module hw_pcb_a3() {
 }
 
 module hw_battery_08570() {
-    translate([BAT_X_START, 0, BAT_Z]) {
-        color([0.72, 0.76, 0.82])
-        rotate([0, 90, 0]) cylinder(d = BAT_D, h = BAT_LEN);
-        color([0.85, 0.70, 0.20])
-        translate([-1.2, 0, 0]) rotate([0, 90, 0]) cylinder(d = 3.2, h = 1.2);
+    // 2x LiPo plates 401030 (4 x 10 x 32 mm) bout-a-bout = 260 mAh (ou 1 seule = 130 mAh)
+    color([0.76, 0.78, 0.82]) {
+        translate([BAT_X_START,        -5.0, BAT_Z_TOP - 4.0]) cube([32.0, 10.0, 4.0]);
+        translate([BAT_X_START + 33.0, -5.0, BAT_Z_TOP - 4.0]) cube([32.0, 10.0, 4.0]);
+    }
+    color([0.85, 0.68, 0.15]) {
+        translate([BAT_X_START - 1.0,  -4.8, BAT_Z_TOP - 3.8]) cube([1.0, 9.6, 3.6]);
+        translate([BAT_X_START + 32.0, -4.8, BAT_Z_TOP - 3.8]) cube([1.0, 9.6, 3.6]);
     }
 }
 
