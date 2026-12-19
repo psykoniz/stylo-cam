@@ -11,10 +11,11 @@ Conception électronique (KiCad 10) et mécanique d'un **stylo caméra au format
 | **A0** | Gabarit 65 × 9–11 mm | Schéma initial ESP32-S3 + NAND 4 Go Zetta + OV2640 + BQ24074 | Archive / revue | [electronique/README.md](electronique/README.md) |
 | **A1** | 72 × 11–13 mm | Première implantation PCB 4 couches | Archive | [electronique/A1/README.md](electronique/A1/README.md) |
 | **A2** | 72,05 × 14,55 mm | USB-C corrigé, 19 connexions restantes (format marqueur Ø 17–18 mm) | Travail A2 | [electronique/A2/README.md](electronique/A2/README.md) |
-| **A3+ v3** *(prêt usine)* | **93,2 × 9,0 mm** (`10,5 mm` USB-C), **4 couches 0,80 mm** | **Option C `08570` 330 mAh**, **OV5640 5 MP AF** (`3,0 V` + ferrite `AVDD`), **PCM 1-puce `XB5352A`**, **antenne céramique `2450AT18A100` + Pi DNP**, **IMU `QMI8658C`**, USB-C HRO `$0` fee, `SW1` centré + `SW2` caché, LED visée | **100 % routé · ERC = 0 · DRC = 0 · 0 via-in-pad · Gerbers/BOM/CPL prêts** | [electronique/A3/README.md](electronique/A3/README.md) |
+| **A3+ v3** *(prêt usine)* | **93,2 × 9,0 mm** (`10,5 mm` USB-C), **4 couches 1,0 mm** | **LiPo plate `401030` 4×10×32 mm 130 mAh (Amazon FR, PCM intégré)**, **OV5640 5 MP AF** (`3,0 V` + ferrite `AVDD`), **PCM 1-puce `XB5352A`**, **antenne céramique `2450AT18A100` + Pi DNP**, **IMU `QMI8658C`**, USB-C HRO `$0` fee, `SW1` centré + `SW2` caché, LED visée | **100 % routé · ERC = 0 · DRC = 0 · 0 via-in-pad · Gerbers/BOM/CPL prêts** | [electronique/A3/README.md](electronique/A3/README.md) |
 
 ## Modélisation 3D & vues mécaniques
 
+- **Comparatif échelle des 3 options batterie** : [a3-comparatif-echelle-batteries.jpg](docs/visuels/a3-comparatif-echelle-batteries.jpg) · specs : [SPECS.md](SPECS.md)
 - **Rendu studio stylo classique rond (USB-C invisible)** : [a3-stylo-classique-rond.jpg](docs/visuels/a3-stylo-classique-rond.jpg)
 - **Assemblage 3D complet & STL imprimables SLA (OpenSCAD + KiCad STEP/GLB)** : [mecanique/A3/README.md](mecanique/A3/README.md) · [stylo-cam-a3.scad](mecanique/A3/stylo-cam-a3.scad) · [pcb-a3.step](mecanique/A3/pcb-a3.step)
 - **Coupe longitudinale A3 Slim** : [a3-coupe-longitudinale.jpg](docs/visuels/a3-coupe-longitudinale.jpg)

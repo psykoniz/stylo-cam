@@ -1,0 +1,12 @@
+A3+ v3 — fichiers de devis, à vérifier avant fabrication
+BOM adaptées à partir de la BOM de fabrication A3; quantités par PCB.
+Les substitutions du script sont proposées pour devis et doivent être validées.
+Contrôler les références, empreintes, brochages et rotations avant production.
+U8: BOM source C2842242; proposition devis C2842151, équivalence à confirmer.
+Dimensions du devis: 93,2 x 10,5 mm maximum; 4 couches; 1,0 mm; 2 PCBA.
+SHA-256 des fichiers sources:
+739c87d11e0ebba9213f01bf2351cf12bbcf63b666a4d652924e5243565b0c5d  stylo-cam-a3.kicad_sch
+4b1b45573018458803b69912c1a4dc2ab73a21dfc4abc3806623af322353a58f  stylo-cam-a3.kicad_pcb
+a4a91ba925885d268a2c297e95a31b22a396b1d98fbc3b3f82054f2f10dd9a8a  fabrication/BOM-JLCPCB-a3.csv
+2fdc1b3c31ab1f231f9e0e7e71cda8bf194d0461bb9934491ec3ed557109d167  fabrication/CPL-JLCPCB-a3.csv
+8c7cdb2d8867c5463139e5145667c51f93fc00712dc3ec2667e9744e005f1a7f  fabrication/stylo-cam-a3-gerbers-4L.zip
