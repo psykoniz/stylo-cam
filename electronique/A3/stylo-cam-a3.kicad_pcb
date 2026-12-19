@@ -11596,7 +11596,7 @@
 				)
 			)
 		)
-		(property "Value" "5.1k"
+		(property "Value" "10k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11642,7 +11642,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-075K1L"
+		(property "MPN" "RC0402FR-0710KL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11654,7 +11654,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25905"
+		(property "LCSC" "C25744"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
