@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.8"
     },
-    "CreationDate": "2026-12-21T16:11:21+01:00"
+    "CreationDate": "2026-12-21T17:02:04+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "stylo-cam-a3",
       "GUID": "7374796c-6f2d-4636-916d-2d61332e6b69",
-      "Revision": "rev?"
+      "Revision": "3.2.1"
     },
     "Size": {
       "X": 93.3,

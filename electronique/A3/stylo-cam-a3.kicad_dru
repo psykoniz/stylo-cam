@@ -1,0 +1,13 @@
+(version 1)
+(rule "JLC pad to track 0.10 mm"
+ (condition "A.Type == 'Pad' && B.Type == 'Track'")
+ (constraint clearance (min 0.1mm)))
+(rule "JLC track to pad 0.10 mm"
+ (condition "A.Type == 'Track' && B.Type == 'Pad'")
+ (constraint clearance (min 0.1mm)))
+(rule "Clock and USB pad clearances"
+ (condition "(A.Type == 'Track' && B.Type == 'Pad' || A.Type == 'Pad' && B.Type == 'Track') && (A.NetClass == 'Cam_Clk' || B.NetClass == 'Cam_Clk' || A.NetClass == 'USB_Diff' || B.NetClass == 'USB_Diff')")
+ (constraint clearance (min 0.12mm)))
+(rule "RF pad clearances"
+ (condition "(A.Type == 'Track' && B.Type == 'Pad' || A.Type == 'Pad' && B.Type == 'Track') && (A.NetClass == 'RF_50R' || B.NetClass == 'RF_50R')")
+ (constraint clearance (min 0.14mm)))

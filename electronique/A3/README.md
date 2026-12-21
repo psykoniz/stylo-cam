@@ -1,37 +1,61 @@
-# Stylo caméra — révision A3+ v3.2 (4 couches `1,0 mm` `JLC04101H-7628` · OV5640 `2,8 V` + `SN74LVC1G17` · `In1.Cu` 100 % GND · RF Johanson `6,5 × 6,5 mm`)
+# Stylo Cam A3+ v3.2.1
 
-**Révision A3+ v3.2 100 % routée en 4 couches (ERC = 0 · DRC = 0 erreur · 0 piste ouverte · `In1.Cu` = `0,0 mm` de piste signal · 0 *via-in-pad* hors pad thermique · parité BOM ↔ CPL = 100 %). Tous les points bloquants et orange de l'audit v3.1 sont corrigés.**
+Révision de routage et de fabrication issue de `fb23b26`. Le contour, les points de fixation des connecteurs, la nomenclature montée et les connexions électriques sont conservés. Les contrôles portent sur les fichiers de conception. Les essais électriques et le contrôle de production JLCPCB restent à faire.
 
-- [Projet KiCad](stylo-cam-a3.kicad_pro) · [Schéma](stylo-cam-a3.kicad_sch) · [PCB 4 couches routé](stylo-cam-a3.kicad_pcb)
-- **Dossier fabrication usine** : [Gerbers 4L + Perçages ZIP](fabrication/stylo-cam-a3-gerbers-4L.zip) · [BOM JLCPCB](fabrication/BOM-JLCPCB-a3.csv) · [BOM PCBWay](fabrication/BOM-PCBWay-a3.csv) · [CPL JLCPCB](fabrication/CPL-JLCPCB-a3.csv)
-- [Vue d'implantation & routage 4L](implantation-a3.svg) · [Nomenclature chiffrée](nomenclature-a3.csv) · [Architecture & limites](architecture-et-limites.md)
-- [Rapport DRC](verification-pcb-a3.json) · [Rapport ERC](verification-schema-a3.json)
+## Les trois fichiers à charger ensemble
 
-## Correctifs majeurs intégrés en A3+ v3.2 (vs v3.1)
+1. [Gerbers et perçages 4 couches](fabrication/stylo-cam-a3-gerbers-4L.zip)
+2. [BOM JLCPCB](fabrication/BOM-JLCPCB-a3.csv) — 30 références, 66 composants par carte
+3. [CPL JLCPCB](fabrication/CPL-JLCPCB-a3.csv) — 66 positions, face supérieure
 
-| Point d'audit v3.1 | Correction vérifiée en A3+ v3.2 |
+**Remplacer le CPL de la v3.2.** C9, C18, C24, R12 et R16 changent de position. U9 passe de −90° à +90°. C21 est déplacé mais reste non monté. Le contenu de la BOM régénérée est identique à celui de la v3.2. J2 et J5 sont des pastilles de câblage. Les points de test et les composants non montés U8, C19, R23, R24, C21 et C22 sont exclus du placement.
+
+## Réglages pour le devis
+
+| Champ | Choix à contrôler |
 |---|---|
-| `R16` à `330 Ω` (`C25104`) et partagée avec `R21` | **`R16 = 33 Ω` (`C25105`, Basic)** isolée sur `CAM_XCLK` ; **`R21 = 100 Ω` (`C25076`, Basic, `28,9 mW < 62,5 mW`)** dédiée à la LED de visée `J5`. |
-| Alimentation caméra `3,0 V ±2 %` à la limite haute + niveaux `3,3 V` | **`U5 = ME6211C28M5G-N` (`2,8 V ±2 %`, `C53099`)** + **`U6 = ME6211C15M5G-N` (`1,5 V`, `C53100`)**. Buffer **`U9 = SN74LVC1G17DBVR` (`C7836`, isolation `Ioff` anti-back-powering)** sur `CAM_XCLK`, ponts diviseurs `1 kΩ / 5,1 kΩ` (`R26–R29`) sur `RESET`/`PWDN`, I²C pull-up `2,8 V`, broches `J4` renommées dans `StyloCam.kicad_sym`. |
-| `U5` sans condensateur d'entrée local (`29 mm`) | **`C23 = 1 µF` (`C52923`)** placé à **`1,57 mm`** de `U5/VIN` avec piste `VSYS` directe `0,30 mm`. |
-| Plan de masse `In1.Cu` coupé par `PCLK` et signaux | **`In1.Cu` = `0,0 mm` de piste signal** (plan GND 100 % continu). **`XCLK` et `PCLK` 100 % sur couches externes (`F.Cu`/`B.Cu`)**. |
-| Zone keepout RF Johanson trop petite (`4,1 × 2,6 mm`) & piste RF sans masse | **Keepout RF complet `6,50 × 6,50 mm` (`X = 150,70..157,20`, `Y = 78,00..84,50`) sur les 4 couches** + barrière de 3 vias GND (`X = 150,25`) + piste microstrip `50 Ω` (`0,34 mm` pour `JLC04101H-7628`) 100 % sur `F.Cu` au-dessus de `In1.Cu` GND jusqu'à la frontière antenne (`6,44 / 7,67 mm` hors zone antenne). |
-| Paire USB déséquilibrée (`10,63 mm` d'écart) | Paire différentielle `90 Ω` (`0,18 mm`, couche `B.Cu`) appariée : **`D+ = 40,00 mm`**, **`D- = 40,50 mm`** (**skew = `0,50 mm`**). |
-| `ESP32-S3` : 1 seul via de masse | **Grille `3×3` de 9 vias GND (`0,20 / 0,40 mm`)** dans le pad thermique `U4` (Pad 57) + **57/57 pads GND** raccordés directement à `In1.Cu`. |
-| `XB5352A` `R17 = 1 kΩ` & `ESP32 EN` `C10 = 100 nF` | **`R17 = 100 Ω` (`C25076`)** conforme datasheet `XB5352A` ; **`C10 = 1 µF` (`C52923`)** conforme guidelines Espressif. |
-| `U8` (`QMI8658C`), `J4`, `U3` désynchronisés dans la BOM | `U8/C19/R23/R24` marqués **DNP** (face `B.Cu`, 0 coût), `J4 = C3167938`, `U3 = C404027`, `U4 = C7545129`, `ANT1 = C17430588`, `SW1/SW2 = C231329` tous synchronisés dans le schéma, le PCB et la BOM (`30` lignes / `66` composants Top-side). |
-| Vias `0,20 mm` vs commande JLCPCB réglée à `0,30 mm` | Tous les **`173` vias** sont uniformément en **`0,20 mm` perçage / `0,40 mm` pastille** (capacité 4 couches standard JLCPCB `$0`). |
+| PCB | FR-4, quatre couches, 1,0 mm, 93,2 × 9,0 mm avec élargissement à 10,5 mm |
+| Empilage | Demander JLC04101H-7628 et confirmer les impédances avant fabrication |
+| Perçage et diamètre des vias | 0,20 / 0,40 mm, 171 vias traversants |
+| Via Covering | **Epoxy Filled & Capped (POFV)** à chiffrer. Exiger une surface plane sur le pad 57 de U4 |
+| PCBA | Standard, Top Side, deux cartes assemblées |
+| Contrôle | Activer Confirm Production File et Confirm Parts Placement |
+| Rails | Prévoir la séparation avant livraison et vérifier le contour final |
 
-## Paramètres obligatoires à sélectionner lors de la commande JLCPCB
+Le ZIP seul ne garantit pas le traitement des vias. Voir les [finitions JLCPCB](https://jlcpcb.com/help/article/pcb-via-covering) et les [règles de fabrication](https://jlcpcb.com/capabilities/pcb-capabilities).
 
-1. **Layers** : `4 Layers` · **PCB Thickness** : `1.0 mm` · **Layer Order / Stackup** : **`JLC04101H-7628`** (impédance microstrip `50 Ω` = `0,34 mm` sur `F.Cu`/`In1.Cu`).
-2. **Min Via Hole Size / Diameter** : **`0.2mm / (0.3/0.35/0.4mm)`** (`$0` en 4 couches — indispensable pour correspondre aux `173` vias `0,20 / 0,40 mm`).
-3. **PCBA Type** : `Standard` (requis pour `ESP32-S3-PICO-1-N8R8`), **Assembly Side** : **`Top Side`** uniquement (`66` composants CMS), **PCBA Qty** : `2`.
-4. **Confirm Parts Placement** : **`Yes`** (obligatoire pour contrôler visuellement l'orientation de `U4`, `J4`, `J1`, `U5`, `U6`, `U9`, `ANT1` avant brasage).
-5. **Edge Rails / Tooling Holes** : activer la **découpe des rails avant livraison** (*Remove Breakaway Rails / V-Cut / Routing*) pour recevoir les cartes aux cotes exactes `93,2 × 9,0 / 10,5 mm`.
+![Repères des composants et pochoir](reperes-assemblage-a3.svg)
 
-## Vérifications KiCad 10 (v3.2)
+Contrôler le repère physique de la broche 1 dans le [placement de production](https://jlcpcb.com/help/article/how-to-check-and-confirm-parts-placement-before-assembly). USB à gauche, U9 a sa broche 1 en bas à gauche et sa sortie 4 en haut à droite vers R16. U4 a sa broche 1 en bas à droite, près de R8. J4 a ses broches 1 et 24 respectivement à gauche et à droite. Vérifier la face de contact de la nappe et la variante AF avant alimentation.
 
-- **ERC schéma** : **0 erreur, 0 avertissement** ([verification-schema-a3.json](verification-schema-a3.json)).
-- **DRC PCB 4 couches** : **0 erreur**, **0 connexion non routée**, **0 *via-in-pad* hors pad thermique `U4`**, **0 via flottant**, uniquement 5 avertissements cosmétiques `lib_footprint_mismatch` (sérigraphie bord déplacée sur `F.Fab`) ([verification-pcb-a3.json](verification-pcb-a3.json)).
-- **Compatibilité mécanique boîtier 3D** : contour `93,2 × 9,0 / 10,5 mm` et positions de `J1`, `SW2`, `SW1`, `D1`, `U4`, `J4` **strictement inchangées** (0 modification sur `mecanique/A3/stylo-cam-a3.scad`).
+## Contrôles effectués avec KiCad 10.0.8
+
+| Contrôle | Résultat |
+|---|---|
+| [ERC](verification-schema-a3.json) | 0 erreur, 0 avertissement |
+| [DRC](verification-pcb-a3.json) après remplissage, toutes erreurs de pistes, parité avec le schéma | 0 erreur, 0 connexion ouverte, 0 divergence |
+| Contrôle complémentaire sur copie avec les seuils de l’audit v3.2 | 97 paires initialement signalées, 0 restante |
+| Perçage vers piste et vers pastille d’un autre réseau | Seuil de 0,20 mm. Minima mesurés après arrondi Excellon de 0,2015 mm dans les deux cas sur les géométries standard |
+| Pastille vers piste d’un autre réseau | Seuil de 0,10 mm. Minimum mesuré de 0,1019 mm sur les géométries standard |
+| ZIP | 14 fichiers conformes à un second export, hors horodatages. 171 positions de via vérifiées dans le fichier de perçage |
+| U4 | 9 vias de masse sur le pad de 4 × 4 mm. 16 ouvertures de pâte couvrant 56,6 % de sa surface sans recouvrement nominal des trous |
+| Couche In1.Cu | Plan GND d’un seul tenant, aucune piste de signal |
+| BOM et CPL | Concordance avec les valeurs, références LCSC, positions et rotations KiCad |
+
+Les cinq avertissements `lib_footprint_mismatch` concernent Q3, U2, U6, U9 et ANT1. La comparaison avec les bibliothèques installées a confirmé la géométrie des pastilles. Le contrôle complémentaire de distance par géométrie standard exclut les deux pattes mécaniques de forme personnalisée de J4, qui restent contrôlées par le DRC KiCad. Le fichier [de règles](stylo-cam-a3.kicad_dru) doit rester avec le projet.
+
+## Découplage et horloges
+
+Les distances de découplage sont mesurées entre centres de pastilles. Les longueurs de pistes ne comprennent ni les traversées verticales ni la nappe.
+
+| Mesure | v3.2 | v3.2.1 |
+|---|---:|---:|
+| U4.3 vers C9.1 | 7,92 mm | 1,11 mm |
+| U9.5 vers C24.1 | 5,04 mm | 1,66 mm |
+| U9.4 vers R16.1 | 11,53 mm et 2 vias | 1,81 mm et 0 via |
+| PCLK sur B.Cu | 43,15 mm | 14,34 mm |
+| XCLK avant U9 sur B.Cu | 23,74 mm | 3,19 mm |
+
+Le reste du routage des horloges passe sur les faces externes. Le signal XCLK après R16 conserve 13,86 mm sur B.Cu. In2.Cu reste fragmenté. Les références de retour des portions sur B.Cu, les impédances USB et RF, l’accord d’antenne et les marges temporelles DVP restent à valider. Sur les prototypes, contrôler les alimentations sous charge, le démarrage caméra, les fronts XCLK et PCLK, les images reçues, l’USB dans les deux sens et la portée BLE en boîtier.
+
+[Projet KiCad](stylo-cam-a3.kicad_pro) · [Schéma](stylo-cam-a3.kicad_sch) · [PCB](stylo-cam-a3.kicad_pcb) · [Implantation](implantation-a3.svg) · [Spécifications](../../SPECS.md)

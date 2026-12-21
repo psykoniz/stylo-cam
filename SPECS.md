@@ -1,13 +1,18 @@
-﻿# Specs actuelles — Stylo Cam A3+ v3.2
+# Stylo Cam A3+ v3.2.1
 
-| Élément | Choix retenu (v3.2 — vérifié ERC = 0 · DRC = 0 · 0 piste ouverte) |
+| Élément | Définition du prototype |
 |---|---|
-| Stylo | Rond classique, Ø 16,2 → 14,8 mm, 155,5 mm, USB-C caché derrière bague chrome, bouton `SW1` discret (mécanique 100 % compatible v3.1, 0 modification de boîtier) |
-| PCB | **4 couches `1,00 mm` FR-4 (`JLC04101H-7628`)**, `93,2 × 9,0/10,5 mm`, **`In1.Cu` 100 % plan de masse GND ininterrompu (`0,0 mm` piste signal)**, 173 vias uniformes `0,20 / 0,40 mm`, 9 vias thermiques `3×3` dans le pad `U4`, 0 *via-in-pad* hors pad thermique, 100 % CMS Top-side |
-| MCU & RF | `ESP32-S3-PICO-1-N8R8` (`C7545129`) + `C10 = 1 µF` (`C52923`) sur `EN` + antenne céramique Johanson `2450AT18A0100001E` (`C17430588`), **keepout RF complet `6,5 × 6,5 mm` sur les 4 couches**, microstrip `50 Ω` (`0,34 mm`) 100 % sur `F.Cu` au-dessus du plan `In1.Cu` GND + barrière de vias GND |
-| Caméra & Adaptation 2,8 V | `OV5640` 5 MP AF, nappe 78 mm, 24 pins (`F32R-1A7H1-11024`, `C3167938`). Rail **`2,8 V` (`ME6211C28M5G-N`, `C53099`)** avec capa d'entrée locale **`C23 = 1 µF` à `1,57 mm` de `U5/VIN`**, `FB1` + `10 µF` sur `AVDD`, rail **`1,5 V` (`ME6211C15M5G-N`, `C53100`)** séquencé RC (`R12/C18`). **Adaptation de niveaux `3,3 V → 2,8 V` sans back-powering** : buffer `SN74LVC1G17DBVR` (`U9`, `C7836`, isolation `Ioff`) + **`R16 = 33 Ω` (`C25105`)** sur `XCLK`, ponts diviseurs `1 kΩ / 5,1 kΩ` (`R26–R29`) sur `RESET`/`PWDN`, I²C open-drain pull-up `2,8 V`. Horloges `XCLK`/`PCLK` 100 % sur couches externes (`0,0 mm` sur `In1.Cu`/`In2.Cu`). |
-| USB-C | HRO `TYPE-C-31-M-12` (`C165948`) + `USBLC6-2SC6` (`C7519`), paire différentielle `90 Ω` (`D+ = 40,00 mm`, `D- = 40,50 mm`, **skew `0,50 mm`**) |
-| Batterie & PCM | LiPo `401030` (`4×10×32 mm`, `130 mAh`, PCM intégré) Amazon FR `B0CLR34DFG`. Logement prévu pour 1× ou 2× **en parallèle uniquement (`1S 3,7 V` — ne JAMAIS brancher en série / `2S` / `8,4 V`)**. PCM `XB5352A` (`U7`) avec **`R17 = 100 Ω` (`C25076`)** conforme datasheet. |
-| Charge & LED visée | `TP4054` (`U2`), `R3 = 10 kΩ` (`100 mA`, ~0,77C — vérifier le courant de charge max de la cellule). LED de visée `Q3` + **`R21 = 100 Ω` (`C25076`, `28,9 mW < 62,5 mW`)** séparée de `R16`. |
-| IMU | `U8` (`QMI8658C`) + `C19/R23/R24` en **DNP** sur face `B.Cu` (0 coût, 100 % PCBA simple face Top) |
-| Fab & Réglages JLCPCB | `electronique/A3/fabrication/` : `stylo-cam-a3-gerbers-4L.zip`, `BOM-JLCPCB-a3.csv` (30 lignes, 66 composants), `CPL-JLCPCB-a3.csv` (66 composants Top-side). **Options obligatoires JLCPCB** : `4 Layers`, `1.0 mm`, empilage **`JLC04101H-7628`**, **`Min Via Hole Size: 0.2mm`** (`$0` en 4L), **`Confirm Parts Placement: Yes`**, **`Remove Edge Rails (Breakaway Tabs): Yes`**. |
+| Boîtier | Stylo rond, Ø 16,2 → 14,8 mm, longueur 155,5 mm. Contour PCB, positions USB, boutons et J4 inchangés par rapport à `fb23b26` |
+| PCB | FR-4, quatre couches, 1,00 mm, 93,2 × 9,0/10,5 mm. Empilage demandé JLC04101H-7628. In1.Cu réservé à GND, In2.Cu mixte. 171 vias de 0,20 / 0,40 mm |
+| MCU | ESP32-S3-PICO-1-N8R8 (C7545129). C10 = 1 µF sur EN. C9 à 1,11 mm de U4.3. Pad thermique 57 avec neuf vias GND remplis et métallisés à demander, seize ouvertures de pochoir |
+| RF | Johanson 2450AT18A0100001E (C17430588), réserve de 6,5 × 6,5 mm avec entrée de ligne sur la face supérieure, trois vias GND en bordure, piste principale de 0,34 mm. Objectif de 50 Ω à confirmer sur l’empilage réel |
+| Caméra | OV5640 AF 5 MP DVP 24 broches, nappe 78 mm, J4 F32R-1A7H1-11024 (C3167938) à contacts inférieurs. Broche 23 à la masse, broche 24 à 2,8 V par R15. Confirmer le brochage et les tensions du module livré |
+| Alimentation caméra | U5 ME6211C28M5G-N (C53099) à 2,8 V, C23 = 1 µF à 1,57 mm de VIN, FB1 et 10 µF sur AVDD. U6 ME6211C15M5G-N (C53100) à 1,5 V avec R12/C18. Mesurer la séquence réelle DOVDD, AVDD, DVDD au démarrage |
+| Interface | U9 SN74LVC1G17DBVR (C7836) à +90°, C24 à 1,66 mm de VCC. R16 = 33 Ω (C25105) à 1,81 mm de piste de la sortie du buffer. I²C tiré à 2,8 V. Diviseurs 1 kΩ / 5,1 kΩ sur RESET et PWDN. Ne pas piloter ces entrées au niveau haut lorsque la caméra est hors tension |
+| USB-C | HRO TYPE-C-31-M-12 (C165948), USBLC6-2SC6 (C7519). D+ 40,00 mm et D− 40,50 mm entre U1 et U4 uniquement. Impédance différentielle cible 90 Ω à vérifier |
+| Batterie | LiPo 401030, 4 × 10 × 32 mm, 130 mAh avec PCM, référence envisagée B0CLR34DFG. Alimentation électrique **1S uniquement**. Ne jamais connecter un pack 2S. XB5352A et R17 = 100 Ω (C25076) |
+| Charge et éclairage | TP4054, R3 = 10 kΩ, courant nominal de 100 mA. Vérifier la limite de la cellule avant charge. Q3 et R21 = 100 Ω (C25076) pour la LED de visée externe |
+| Non montés | U8 QMI8658C, C19, R23 et R24 au dos. C21 et C22 réservés à l’accord d’antenne |
+| Fabrication | 30 références, 66 composants par carte, Top Side, 2 PCBA. Activer Epoxy Filled & Capped, Confirm Production File et Confirm Parts Placement. Faire retirer les rails avant livraison |
+
+[Accéder aux exports, aux repères et aux contrôles de la v3.2.1](electronique/A3/README.md)
