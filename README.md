@@ -11,7 +11,7 @@ Conception électronique (KiCad 10) et mécanique d'un **stylo caméra au format
 | **A0** | Gabarit 65 × 9–11 mm | Schéma initial ESP32-S3 + NAND 4 Go Zetta + OV2640 + BQ24074 | Archive / revue | [electronique/README.md](electronique/README.md) |
 | **A1** | 72 × 11–13 mm | Première implantation PCB 4 couches | Archive | [electronique/A1/README.md](electronique/A1/README.md) |
 | **A2** | 72,05 × 14,55 mm | USB-C corrigé, 19 connexions restantes (format marqueur Ø 17–18 mm) | Travail A2 | [electronique/A2/README.md](electronique/A2/README.md) |
-| **A3+ v3** *(prêt usine)* | **93,2 × 9,0 mm** (`10,5 mm` USB-C), **4 couches 1,0 mm** | **LiPo plate `401030` 4×10×32 mm 130 mAh (Amazon FR, PCM intégré)**, **OV5640 5 MP AF** (`3,0 V` + ferrite `AVDD`), **PCM 1-puce `XB5352A`**, **antenne céramique `2450AT18A100` + Pi DNP**, **IMU `QMI8658C`**, USB-C HRO `$0` fee, `SW1` centré + `SW2` caché, LED visée | **100 % routé · ERC = 0 · DRC = 0 · 0 via-in-pad · Gerbers/BOM/CPL prêts** | [electronique/A3/README.md](electronique/A3/README.md) |
+| **A3+ v3.2** *(prêt usine)* | **93,2 × 9,0 mm** (`10,5 mm` USB-C), **4 couches `1,0 mm` (`JLC04101H-7628`)** | **LiPo `401030` 1S 3,7 V (130 mAh)**, **OV5640 5 MP AF en `2,8 V` (`ME6211C28` + `C23` à `1,57 mm`) + `1,5 V` (`ME6211C15`)**, **buffer `SN74LVC1G17` (`Ioff`) + `R16 = 33 Ω` (`C25105`)**, **`In1.Cu` 100 % GND ininterrompu (`0,0 mm` signal)**, **keepout RF Johanson `6,5 × 6,5 mm`**, **USB `90 Ω` skew `0,50 mm`**, **9 vias thermiques `U4`**, `R17/R21 = 100 Ω`, `C10 = 1 µF`, IMU `U8` DNP | **100 % routé · ERC = 0 · DRC = 0 erreur · 0 piste ouverte · 0 *via-in-pad* · Gerbers/BOM/CPL prêts** | [electronique/A3/README.md](electronique/A3/README.md) |
 
 ## Modélisation 3D & vues mécaniques
 

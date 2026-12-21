@@ -1,37 +1,37 @@
-# Stylo caméra — révision A3+ v3 Option C (`08570` 330 mAh · OV5640 5 MP AF · XB5352A · QMI8658C · Antenne céramique)
+# Stylo caméra — révision A3+ v3.2 (4 couches `1,0 mm` `JLC04101H-7628` · OV5640 `2,8 V` + `SN74LVC1G17` · `In1.Cu` 100 % GND · RF Johanson `6,5 × 6,5 mm`)
 
-**Révision A3+ v3 100 % routée en 4 couches (ERC = 0 · DRC = 0 erreur · 0 piste ouverte · 0 *via-in-pad* · parité = 0). Dossier de fabrication usine prêt !**
+**Révision A3+ v3.2 100 % routée en 4 couches (ERC = 0 · DRC = 0 erreur · 0 piste ouverte · `In1.Cu` = `0,0 mm` de piste signal · 0 *via-in-pad* hors pad thermique · parité BOM ↔ CPL = 100 %). Tous les points bloquants et orange de l'audit v3.1 sont corrigés.**
 
 - [Projet KiCad](stylo-cam-a3.kicad_pro) · [Schéma](stylo-cam-a3.kicad_sch) · [PCB 4 couches routé](stylo-cam-a3.kicad_pcb)
-- **Dossier fabrication usine** : [Gerbers 4L + Perçages ZIP](fabrication/stylo-cam-a3-gerbers-4L.zip) · [BOM JLCPCB](fabrication/BOM-JLCPCB-a3.csv) · [CPL JLCPCB](fabrication/CPL-JLCPCB-a3.csv)
+- **Dossier fabrication usine** : [Gerbers 4L + Perçages ZIP](fabrication/stylo-cam-a3-gerbers-4L.zip) · [BOM JLCPCB](fabrication/BOM-JLCPCB-a3.csv) · [BOM PCBWay](fabrication/BOM-PCBWay-a3.csv) · [CPL JLCPCB](fabrication/CPL-JLCPCB-a3.csv)
 - [Vue d'implantation & routage 4L](implantation-a3.svg) · [Nomenclature chiffrée](nomenclature-a3.csv) · [Architecture & limites](architecture-et-limites.md)
 - [Rapport DRC](verification-pcb-a3.json) · [Rapport ERC](verification-schema-a3.json)
 
-## Configuration figée — A3+ v3 Option C (`08570`, 93,2 × 9,0 / 10,5 mm, 4 couches 0,80 mm)
+## Correctifs majeurs intégrés en A3+ v3.2 (vs v3.1)
 
-| Bloc | Choix A3+ v3 Option C | Détail clé |
-|---|---|---|
-| **PCB 4 couches** | **93,2 × 9,0 mm** (`10,5 mm` sur 8,5 mm pour l'USB-C), **ép. `0,80 mm`**, **`F.Cu / In1.Cu GND / In2.Cu +3V3 / B.Cu`** | **100 % CMS simple face (Top)** — `1 001` pistes, `134` vias (`0,40 / 0,20 mm`, **0 *via-in-pad***), zone *keep-out* RF 4 couches sous `ANT1`, canal `+Y` dégagé devant `J4`. |
-| **USB-C & ESD** | **HRO `TYPE-C-31-M-12` (`J1`, `C165948` Preferred Extended = 0 $ frais)** + `USBLC6-2SC6` (`U1`) | Empreinte native KiCad 10 (jeu perçage `0,395 mm > 0,25 mm`), 0 erreur DRC, dépasse de `+2 mm` au raccord. |
-| **Batterie** | **Cylindrique `08570`** (`Ø 8 × 57 mm`, **280–350 mAh** high-drain 5C) | **~2 000 à 2 500 scans BLE** / charge (~1–2 semaines d'usage), faible ESR anti-*brownout*. |
-| **Protection PCM 1-puce** | **`XB5352A` (`U7`, `C154943`, SOT-23-5)** + `R17 = 1 kΩ` + `C16 = 100 nF` | Remplace `DW01A` + `FS8205A` (TSSOP-8) + `R18` : MOSFETs intégrés (~45 mΩ), protection sur-charge/sur-décharge/court-circuit/thermique en 1 seule puce SOT-23-5. |
-| **Charge & Power-Path** | **`TP4054` (`U2`) à 196 mA** (`R3 = 5,1 kΩ`) + **`AO3401A` (`Q1`) + `1N5819WS` (`D2`, 1 A Basic) + `R5 = 5,1 kΩ`** | `R5` abaissée de `100 kΩ` à **`5,1 kΩ`** (bloque toute dérive de grille par fuite inverse Schottky à chaud jusqu'à 60 °C, tout en gardant une tenue `1 A` sur USB-C). |
-| **Rail 3,3 V & Jauge** | **`TLV75533` (`U3`, dropout ~100 mV)** + **`3× 22 µF`** (`C3, C4, C6`) + **pont `2× 470 kΩ` ADC (`GPIO3`)** | Fuite permanente du pont batterie divisée par 5 (**`4,4 µA`** au lieu de `20 µA` → >2 ans en deep-sleep). |
-| **MCU & Radio RF** | **`ESP32-S3-PICO-1-N8R8` (`U4`)** + **antenne céramique `Johanson 2450AT18A100` (`ANT1`, `C127691`)** + **réseau Pi RF DNP (`C21`, `C22`)** | **0 connecteur U.FL, 0 câble coax fragile** (~4 € économisés), placée en bordure `+Y` sous résine SLA libre à `16,6 mm` du pouce (`SW1`). 2 empreintes 0402 DNP (0 €) pour accord fin si besoin. Liaison **BLE 5.0 / ESP-NOW → Radxa → Tailscale → PC/IA**. |
-| **IMU 6 axes** | **`QMI8658C` (`U8`, `C2842242`, LGA-14 `3 × 2,5 mm`, ~0,42 $)** sur I²C `+3V3` dédié (`GPIO40/41`) + **`INT1` sur `GPIO2` (RTC)** | Divise par 2 le coût IMU (broche 10 `RESV` laissée flottante `NC`). Réveil silencieux, anti-flou, auto-rotation vers le Radxa. |
-| **Bouton & Visée** | **`SW1` (`B3U-1000P`) centré sur `Y = 0`** (`GPIO1` RTC + `R25 = 1 kΩ` ESD) + **`SW2` RESET** + **`Q3` (`AO3400A`) + `J5`** (LED blanche déportée) | Clic centré anti-basculement, redémarrage physique accessible à l'avant, halo de visée + AF. |
-| **Caméra arrière** | **`OV5640 5 MP Autofocus`** (`8,5 × 8,5 mm`, nappe 50–75 mm sur `J4`) | `U5` **`RT9013-30GB` (`3,0 V`, `C3031664`)** respectant strictement `VIH ≤ DOVDD + 0,3 V` avec l'ESP32-S3 `3,3 V` + **perle ferrite `FB1` (`BLM15AG121SN1D`, Basic `C1015`) + `C20 = 10 µF`** isolant `CAM_AVDD` du bruit numérique/AF + `U6` **`RT9013-15GB` (`1,50 V`)** séquencé par RC 1 ms (`R12/C18`). |
+| Point d'audit v3.1 | Correction vérifiée en A3+ v3.2 |
+|---|---|
+| `R16` à `330 Ω` (`C25104`) et partagée avec `R21` | **`R16 = 33 Ω` (`C25105`, Basic)** isolée sur `CAM_XCLK` ; **`R21 = 100 Ω` (`C25076`, Basic, `28,9 mW < 62,5 mW`)** dédiée à la LED de visée `J5`. |
+| Alimentation caméra `3,0 V ±2 %` à la limite haute + niveaux `3,3 V` | **`U5 = ME6211C28M5G-N` (`2,8 V ±2 %`, `C53099`)** + **`U6 = ME6211C15M5G-N` (`1,5 V`, `C53100`)**. Buffer **`U9 = SN74LVC1G17DBVR` (`C7836`, isolation `Ioff` anti-back-powering)** sur `CAM_XCLK`, ponts diviseurs `1 kΩ / 5,1 kΩ` (`R26–R29`) sur `RESET`/`PWDN`, I²C pull-up `2,8 V`, broches `J4` renommées dans `StyloCam.kicad_sym`. |
+| `U5` sans condensateur d'entrée local (`29 mm`) | **`C23 = 1 µF` (`C52923`)** placé à **`1,57 mm`** de `U5/VIN` avec piste `VSYS` directe `0,30 mm`. |
+| Plan de masse `In1.Cu` coupé par `PCLK` et signaux | **`In1.Cu` = `0,0 mm` de piste signal** (plan GND 100 % continu). **`XCLK` et `PCLK` 100 % sur couches externes (`F.Cu`/`B.Cu`)**. |
+| Zone keepout RF Johanson trop petite (`4,1 × 2,6 mm`) & piste RF sans masse | **Keepout RF complet `6,50 × 6,50 mm` (`X = 150,70..157,20`, `Y = 78,00..84,50`) sur les 4 couches** + barrière de 3 vias GND (`X = 150,25`) + piste microstrip `50 Ω` (`0,34 mm` pour `JLC04101H-7628`) 100 % sur `F.Cu` au-dessus de `In1.Cu` GND jusqu'à la frontière antenne (`6,44 / 7,67 mm` hors zone antenne). |
+| Paire USB déséquilibrée (`10,63 mm` d'écart) | Paire différentielle `90 Ω` (`0,18 mm`, couche `B.Cu`) appariée : **`D+ = 40,00 mm`**, **`D- = 40,50 mm`** (**skew = `0,50 mm`**). |
+| `ESP32-S3` : 1 seul via de masse | **Grille `3×3` de 9 vias GND (`0,20 / 0,40 mm`)** dans le pad thermique `U4` (Pad 57) + **57/57 pads GND** raccordés directement à `In1.Cu`. |
+| `XB5352A` `R17 = 1 kΩ` & `ESP32 EN` `C10 = 100 nF` | **`R17 = 100 Ω` (`C25076`)** conforme datasheet `XB5352A` ; **`C10 = 1 µF` (`C52923`)** conforme guidelines Espressif. |
+| `U8` (`QMI8658C`), `J4`, `U3` désynchronisés dans la BOM | `U8/C19/R23/R24` marqués **DNP** (face `B.Cu`, 0 coût), `J4 = C3167938`, `U3 = C404027`, `U4 = C7545129`, `ANT1 = C17430588`, `SW1/SW2 = C231329` tous synchronisés dans le schéma, le PCB et la BOM (`30` lignes / `66` composants Top-side). |
+| Vias `0,20 mm` vs commande JLCPCB réglée à `0,30 mm` | Tous les **`173` vias** sont uniformément en **`0,20 mm` perçage / `0,40 mm` pastille** (capacité 4 couches standard JLCPCB `$0`). |
 
-## Vérifications KiCad 10 (Fabrication Ready)
+## Paramètres obligatoires à sélectionner lors de la commande JLCPCB
+
+1. **Layers** : `4 Layers` · **PCB Thickness** : `1.0 mm` · **Layer Order / Stackup** : **`JLC04101H-7628`** (impédance microstrip `50 Ω` = `0,34 mm` sur `F.Cu`/`In1.Cu`).
+2. **Min Via Hole Size / Diameter** : **`0.2mm / (0.3/0.35/0.4mm)`** (`$0` en 4 couches — indispensable pour correspondre aux `173` vias `0,20 / 0,40 mm`).
+3. **PCBA Type** : `Standard` (requis pour `ESP32-S3-PICO-1-N8R8`), **Assembly Side** : **`Top Side`** uniquement (`66` composants CMS), **PCBA Qty** : `2`.
+4. **Confirm Parts Placement** : **`Yes`** (obligatoire pour contrôler visuellement l'orientation de `U4`, `J4`, `J1`, `U5`, `U6`, `U9`, `ANT1` avant brasage).
+5. **Edge Rails / Tooling Holes** : activer la **découpe des rails avant livraison** (*Remove Breakaway Rails / V-Cut / Routing*) pour recevoir les cartes aux cotes exactes `93,2 × 9,0 / 10,5 mm`.
+
+## Vérifications KiCad 10 (v3.2)
 
 - **ERC schéma** : **0 erreur, 0 avertissement** ([verification-schema-a3.json](verification-schema-a3.json)).
-- **Parité schéma ↔ PCB** : **0 écart** (**73 empreintes** dont 2 DNP RF `C21`/`C22`, **87 réseaux**).
-- **DRC complet 4 couches** : **0 erreur**, **0 connexion non routée (177/177)**, **0 *via-in-pad***, 4 avertissements cosmétiques mineurs de sérigraphie bord USB-C ([verification-pcb-a3.json](verification-pcb-a3.json)).
-- **Dossier de fabrication prêt à charger (JLCPCB / NextPCB / Seeed Fusion)** : [stylo-cam-a3-gerbers-4L.zip](fabrication/stylo-cam-a3-gerbers-4L.zip) + [BOM-JLCPCB-a3.csv](fabrication/BOM-JLCPCB-a3.csv) + [CPL-JLCPCB-a3.csv](fabrication/CPL-JLCPCB-a3.csv). *(Vérifier les orientations CPL dans l'aperçu 3D JLCPCB/NextPCB et le sens des contacts de la nappe OV5640 AF avant paiement final.)*
-
-## Coût estimé détaillé (2 prototypes complets livrés en France, TTC)
-
-- **BOM CMS exacte sur PCB** : **`6,29 $` (~5,80 €) / carte** (`51` Basic Parts, `1` Preferred Extended `TYPE-C-31-M-12`, `9` Extended uniques, `1` `ESP32-S3-PICO-1-N8R8`, `2` DNP RF `0 $`).
-- **2× PCBA assemblés (4 couches, simple face, livrés TTC)** : **`~45–65 €`** via NextPCB (promo SMT 1er proto) · **`~78–92 €`** via JLCPCB Standard (`~58–70 €` si Economic + coupon `-10 $`) · **`0–15 €`** via sponsoring open-source Seeed Fusion.
-- **Pièces externes pour 2 stylos** : 2× OV5640 AF (`~10–14 €`) + 2× `08570` (`~6–9 €`) + 2× boîtiers résine SLA (`~14–22 €`) + quincaillerie (D1, aimants, LEDs, vitres, clips métal récupérés : `~8 €`) = **`~38–53 € TTC`**.
-- **Budget total 2 stylos complets livrés** : **`~90–140 € TTC`** (`~45–70 €` / stylo), ou **`~45–65 € TTC`** avec sponsoring Seeed Fusion (~18–22 €/stylo en petite série de 10).
+- **DRC PCB 4 couches** : **0 erreur**, **0 connexion non routée**, **0 *via-in-pad* hors pad thermique `U4`**, **0 via flottant**, uniquement 5 avertissements cosmétiques `lib_footprint_mismatch` (sérigraphie bord déplacée sur `F.Fab`) ([verification-pcb-a3.json](verification-pcb-a3.json)).
+- **Compatibilité mécanique boîtier 3D** : contour `93,2 × 9,0 / 10,5 mm` et positions de `J1`, `SW2`, `SW1`, `D1`, `U4`, `J4` **strictement inchangées** (0 modification sur `mecanique/A3/stylo-cam-a3.scad`).

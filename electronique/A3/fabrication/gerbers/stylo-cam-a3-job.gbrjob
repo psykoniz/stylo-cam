@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.8"
     },
-    "CreationDate": "2026-12-20T19:02:27+01:00"
+    "CreationDate": "2026-12-21T16:11:21+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -24,74 +24,74 @@
   "DesignRules": [
     {
       "Layers": "Outer",
-      "PadToPad": 0.1,
-      "PadToTrack": 0.1,
-      "TrackToTrack": 0.1,
-      "MinLineWidth": 0.1
+      "PadToPad": 0.095,
+      "PadToTrack": 0.095,
+      "TrackToTrack": 0.095,
+      "MinLineWidth": 0.095
     },
     {
       "Layers": "Inner",
       "PadToPad": 0.0,
       "PadToTrack": 0.0,
-      "TrackToTrack": 0.1,
-      "MinLineWidth": 0.1,
-      "TrackToRegion": 0.2,
-      "RegionToRegion": 0.2
+      "TrackToTrack": 0.095,
+      "MinLineWidth": 0.095,
+      "TrackToRegion": 0.18,
+      "RegionToRegion": 0.18
     }
   ],
   "FilesAttributes": [
     {
-      "Path": "stylo-cam-a3-F_Cu.gbr",
+      "Path": "stylo-cam-a3-F_Cu.gtl",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stylo-cam-a3-In1_Cu.gbr",
+      "Path": "stylo-cam-a3-In1_Cu.g1",
       "FileFunction": "Copper,L2,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stylo-cam-a3-In2_Cu.gbr",
+      "Path": "stylo-cam-a3-In2_Cu.g2",
       "FileFunction": "Copper,L3,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stylo-cam-a3-B_Cu.gbr",
+      "Path": "stylo-cam-a3-B_Cu.gbl",
       "FileFunction": "Copper,L4,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stylo-cam-a3-F_Paste.gbr",
+      "Path": "stylo-cam-a3-F_Paste.gtp",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stylo-cam-a3-B_Paste.gbr",
+      "Path": "stylo-cam-a3-B_Paste.gbp",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stylo-cam-a3-F_Silkscreen.gbr",
+      "Path": "stylo-cam-a3-F_Silkscreen.gto",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stylo-cam-a3-B_Silkscreen.gbr",
+      "Path": "stylo-cam-a3-B_Silkscreen.gbo",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stylo-cam-a3-F_Mask.gbr",
+      "Path": "stylo-cam-a3-F_Mask.gts",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "stylo-cam-a3-B_Mask.gbr",
+      "Path": "stylo-cam-a3-B_Mask.gbs",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "stylo-cam-a3-Edge_Cuts.gbr",
+      "Path": "stylo-cam-a3-Edge_Cuts.gm1",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }

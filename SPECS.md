@@ -1,14 +1,13 @@
-﻿# Specs actuelles — Stylo Cam A3+ v3
+﻿# Specs actuelles — Stylo Cam A3+ v3.2
 
-| Élément | Choix retenu |
+| Élément | Choix retenu (v3.2 — vérifié ERC = 0 · DRC = 0 · 0 piste ouverte) |
 |---|---|
-| Stylo | Rond classique, Ø 16,2 → 14,8 mm, 155,5 mm, USB-C caché derrière bague chrome, bouton SW1 discret |
-| PCB | 4 couches, 1,0 mm, 93,2 × 9,0/10,5 mm, 100 % routé, ERC/DRC = 0 |
-| MCU | ESP32-S3-PICO-1-N8R8 (C7545129), BLE 5 vers Radxa puis Tailscale vers PC/IA |
-| Caméra | OV5640 AF, nappe 78 mm, 24 pins (AliExpress 1005007298394579) |
-| Batterie | LiPo 401030 (4×10×32 mm, 130 mAh, PCM) Amazon FR B0CLR34DFG. Logement prévu pour 2 en série bout à bout. |
-| Charge | TP4054, R3 = 10 kΩ, soit 100 mA (~0,77C) |
-| Alternatives étudiées | 401240 (introuvable en FR), BetaFPV 300 mAh 67,3×11,8×6,1 mm (stylo Ø 18,2 mm) |
-| Fab | electronique/A3/fabrication : Gerbers 4L, BOM, CPL |
-| Devis | Surcoût dû au setup PCBA Standard (ESP32-S3 Standard Only sur JLCPCB), pièces Extended et livraison. QMI8658C hors stock chez JLCPCB, peut passer en DNP. |
-| Coupons | Seeed -50 \$ PCBA nouveau client, JLCPCB 20 \$/15 \$, PCBWay 5 \$, NextPCB Rev 0 / Accelerator |
+| Stylo | Rond classique, Ø 16,2 → 14,8 mm, 155,5 mm, USB-C caché derrière bague chrome, bouton `SW1` discret (mécanique 100 % compatible v3.1, 0 modification de boîtier) |
+| PCB | **4 couches `1,00 mm` FR-4 (`JLC04101H-7628`)**, `93,2 × 9,0/10,5 mm`, **`In1.Cu` 100 % plan de masse GND ininterrompu (`0,0 mm` piste signal)**, 173 vias uniformes `0,20 / 0,40 mm`, 9 vias thermiques `3×3` dans le pad `U4`, 0 *via-in-pad* hors pad thermique, 100 % CMS Top-side |
+| MCU & RF | `ESP32-S3-PICO-1-N8R8` (`C7545129`) + `C10 = 1 µF` (`C52923`) sur `EN` + antenne céramique Johanson `2450AT18A0100001E` (`C17430588`), **keepout RF complet `6,5 × 6,5 mm` sur les 4 couches**, microstrip `50 Ω` (`0,34 mm`) 100 % sur `F.Cu` au-dessus du plan `In1.Cu` GND + barrière de vias GND |
+| Caméra & Adaptation 2,8 V | `OV5640` 5 MP AF, nappe 78 mm, 24 pins (`F32R-1A7H1-11024`, `C3167938`). Rail **`2,8 V` (`ME6211C28M5G-N`, `C53099`)** avec capa d'entrée locale **`C23 = 1 µF` à `1,57 mm` de `U5/VIN`**, `FB1` + `10 µF` sur `AVDD`, rail **`1,5 V` (`ME6211C15M5G-N`, `C53100`)** séquencé RC (`R12/C18`). **Adaptation de niveaux `3,3 V → 2,8 V` sans back-powering** : buffer `SN74LVC1G17DBVR` (`U9`, `C7836`, isolation `Ioff`) + **`R16 = 33 Ω` (`C25105`)** sur `XCLK`, ponts diviseurs `1 kΩ / 5,1 kΩ` (`R26–R29`) sur `RESET`/`PWDN`, I²C open-drain pull-up `2,8 V`. Horloges `XCLK`/`PCLK` 100 % sur couches externes (`0,0 mm` sur `In1.Cu`/`In2.Cu`). |
+| USB-C | HRO `TYPE-C-31-M-12` (`C165948`) + `USBLC6-2SC6` (`C7519`), paire différentielle `90 Ω` (`D+ = 40,00 mm`, `D- = 40,50 mm`, **skew `0,50 mm`**) |
+| Batterie & PCM | LiPo `401030` (`4×10×32 mm`, `130 mAh`, PCM intégré) Amazon FR `B0CLR34DFG`. Logement prévu pour 1× ou 2× **en parallèle uniquement (`1S 3,7 V` — ne JAMAIS brancher en série / `2S` / `8,4 V`)**. PCM `XB5352A` (`U7`) avec **`R17 = 100 Ω` (`C25076`)** conforme datasheet. |
+| Charge & LED visée | `TP4054` (`U2`), `R3 = 10 kΩ` (`100 mA`, ~0,77C — vérifier le courant de charge max de la cellule). LED de visée `Q3` + **`R21 = 100 Ω` (`C25076`, `28,9 mW < 62,5 mW`)** séparée de `R16`. |
+| IMU | `U8` (`QMI8658C`) + `C19/R23/R24` en **DNP** sur face `B.Cu` (0 coût, 100 % PCBA simple face Top) |
+| Fab & Réglages JLCPCB | `electronique/A3/fabrication/` : `stylo-cam-a3-gerbers-4L.zip`, `BOM-JLCPCB-a3.csv` (30 lignes, 66 composants), `CPL-JLCPCB-a3.csv` (66 composants Top-side). **Options obligatoires JLCPCB** : `4 Layers`, `1.0 mm`, empilage **`JLC04101H-7628`**, **`Min Via Hole Size: 0.2mm`** (`$0` en 4L), **`Confirm Parts Placement: Yes`**, **`Remove Edge Rails (Breakaway Tabs): Yes`**. |
