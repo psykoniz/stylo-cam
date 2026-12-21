@@ -1,3 +1,11 @@
+# Mise à jour A3+ v3.2.2
+
+La variante de fabrication comporte 125 vias de 0,20 / 0,40 mm et 46 vias de 0,30 / 0,50 mm. Les neuf vias thermiques de U4 restent à 0,20 / 0,40 mm. U9 est le 74LVC1G17W5-7 (C151394). Le devis doit être recalculé avec un perçage minimal de 0,20 mm. Le gain de 34,34 $ reste à confirmer.
+
+[Fabrication et vérifications](electronique/A3/README.md)
+
+## Historique de la v3.2.1
+
 # Stylo Cam A3+ v3.2.1
 
 | Élément | Définition du prototype |

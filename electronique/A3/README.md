@@ -1,3 +1,29 @@
+# Stylo Cam A3+ v3.2.2 — vias mixtes
+
+Variante de la v3.2.1 avec 46 vias agrandis à 0,30 mm de perçage / 0,50 mm de cuivre. Les 125 autres restent à 0,20 / 0,40 mm, dont les neuf vias du pad thermique de U4. Les positions des composants sont conservées.
+
+## Fabrication JLCPCB
+
+Charger ensemble les trois fichiers de fabrication
+
+- [Gerbers et perçages](fabrication/stylo-cam-a3-gerbers-4L.zip)
+- [BOM](fabrication/BOM-JLCPCB-a3.csv)
+- [CPL](fabrication/CPL-JLCPCB-a3.csv)
+
+Demander quatre couches, 1,0 mm, assemblage Standard Top Side, deux cartes. Le perçage minimal reste 0,20 mm. Demander un remplissage métallisé adapté aux neuf vias sous U4 et confirmer le procédé avec JLCPCB. Confirmer le placement et le fichier de production. Le traitement peut entraîner des frais.
+
+**Économie de 34,34 $ non confirmée.** Les petits vias restants peuvent maintenir le supplément. Comparer les devis complets à options identiques avant paiement.
+
+## Vérifications
+
+Le DRC avec remplissage des zones et parité schéma donne zéro erreur, zéro connexion ouverte et zéro divergence. Cinq avertissements de bibliothèque restent présents. L’ERC donne zéro erreur et zéro avertissement. Le ZIP contient 14 fichiers et les perçages 0,20 et 0,30 mm. La BOM et le CPL conservent 66 composants montés.
+
+U9 utilise désormais 74LVC1G17W5-7 de Diodes Incorporated, C151394, conformément à la BOM. Vérifier son orientation sur le placement JLCPCB. La compatibilité électrique et les impédances doivent être validées sur prototype.
+
+[Projet KiCad](stylo-cam-a3.kicad_pro) · [Rapport DRC](verification-pcb-a3.json) · [Rapport ERC](verification-schema-a3.json) · [Repères de montage](reperes-assemblage-a3.svg)
+
+## Historique de la v3.2.1
+
 # Stylo Cam A3+ v3.2.1
 
 Révision de routage et de fabrication issue de `fb23b26`. Le contour, les points de fixation des connecteurs, la nomenclature montée et les connexions électriques sont conservés. Les contrôles portent sur les fichiers de conception. Les essais électriques et le contrôle de production JLCPCB restent à faire.
